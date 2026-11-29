@@ -21,6 +21,8 @@ $$
 
 Then $F$ is a **distribution function** associated with the measure $\mu$. Thus it is equivalent to work with the original measure $\mu$ or with $F$.
 
+The distribution function is also called the **cumulative distribution function** (CDF), because $F(x)$ gives the probability accumulated up to $x$. In this note, "distribution function" always means the CDF. It is not the probability mass function (PMF) of a discrete distribution or the probability density function (PDF) of a continuous distribution. These are different functions that come from $F$ (see 6.2.2 and 6.2.3).
+
 As a distribution function, $F$ has the following properties.
 
 **Increasing (non-decreasing)**
@@ -162,10 +164,40 @@ $$
 P(x_n) = F(x_n) - F(x_n^-)
 $$
 
-which gives a probability to each value $x_n \in D$, is the **probability mass function**, and
+which gives a probability to each value $x_n \in D$, is the **probability mass function** (PMF), and
 
 $$
 F(x) = \sum_{x_n \le x} P(x_n)
 $$
 
 Each $P(x_n)$ is the size of the jump of $F$ at $x_n$, so $F$ is a step function that increases only at the points of $D$. Thus $F = F_d$ in the decomposition of 6.2.1, with $\alpha = 1$, and $\sum_{n \in I} P(x_n) = 1$.
+
+The PMF and the distribution function are different functions. The PMF $P(x_n)$ gives the probability of one point, and the CDF $F(x)$ adds the values of the PMF up to $x$.
+
+### 6.2.3 Absolutely Continuous Distribution Function
+
+**Definition (absolutely continuous distribution function).** A distribution function $F$ is **absolutely continuous** if there is an integrable function $f \ge 0$ such that
+
+$$
+F(x) = \int_{-\infty}^{x} f(t) \ dt \quad \text{for all } x \in \mathbb{R}
+$$
+
+In this case, $f$ is the **probability density function** (PDF), and
+
+$$
+\int_{-\infty}^{\infty} f(t) \ dt = 1
+$$
+
+At each point $x$ where $f$ is continuous, $f(x) = F'(x)$. Thus the PDF is the derivative of the CDF, and the CDF is the integral of the PDF.
+
+$F$ has no jumps, so each point has probability $P(\lbrace x \rbrace) = F(x) - F(x^-) = 0$. Thus $F = F_c$ in the decomposition of 6.2.1, with $\alpha = 0$, and the four intervals with ends $a < b$ have the same probability (see 6.1.3).
+
+$$
+P((a, b]) = P((a, b)) = P([a, b]) = P([a, b)) = F(b) - F(a) = \int_{a}^{b} f(t) \ dt
+$$
+
+The value $f(x)$ is a density, not a probability, so it can be larger than $1$. For example, the uniform distribution on $[0, 1/2]$ has $f(x) = 2$ on that interval. A probability comes only from the integral of $f$ over a set.
+
+The name "continuous distribution" usually means an absolutely continuous one. A continuous $F$ is not always absolutely continuous, because the Cantor function is continuous but has no density (see 6.2.1).
+
+The PDF and the distribution function are different functions. The PDF $f(x)$ gives the density at $x$, and the CDF $F(x)$ integrates the PDF up to $x$.
