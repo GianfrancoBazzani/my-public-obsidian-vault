@@ -7,9 +7,7 @@
 A measure $\mu$ on $\mathbb{R}$ is a **Lebesgue-Stieltjes measure** if it has two properties.
 
 - **Finite on bounded sets.** $\mu(I) < \infty$ for every bounded set $I \subset \mathbb{R}$.
-- **Complete.** Every subset of a set of measure zero is measurable, that is, it is in the σ-algebra.
-
-In symbols, the second property says that if $N \in \Sigma$, $\mu(N) = 0$ and $A \subseteq N$, then $A \in \Sigma$ and $\mu(A) = 0$.
+- **Complete.** Every subset of a set of measure zero is measurable, that is, it is in the σ-algebra $\Sigma$. If $N \in \Sigma$, $\mu(N) = 0$ and $A \subseteq N$, then $A \in \Sigma$ and $\mu(A) = 0$.
 
 ### 6.1.2 Distribution Function of a Lebesgue-Stieltjes Measure
 
@@ -21,7 +19,7 @@ $$
 
 Then $F$ is a **distribution function** associated with the measure $\mu$. Thus it is equivalent to work with the original measure $\mu$ or with $F$.
 
-The distribution function is also called the **cumulative distribution function** (CDF), because $F(x)$ gives the probability accumulated up to $x$. In this note, "distribution function" always means the CDF. It is not the probability mass function (PMF) of a discrete distribution or the probability density function (PDF) of a continuous distribution. These are different functions that come from $F$ (see 6.2.2 and 6.2.3).
+The distribution function is also called the **cumulative distribution function** (CDF), because $F(x)$ gives the probability accumulated up to $x$. It is not the probability mass function (PMF) of a discrete distribution or the probability density function (PDF) of a continuous distribution. These are different functions that come from $F$.
 
 As a distribution function, $F$ has the following properties.
 
@@ -33,7 +31,7 @@ $$
 
 This follows from $F(x_2) - F(x_1) = \mu((x_1, x_2]) \ge 0$. The inequality is not strict, because $\mu((x_1, x_2])$ can be $0$.
 
-Thus, when $F$ accumulates probability from left to right, the accumulated probability increases or stays constant, and it never decreases.
+Thus the probability that $F$ accumulates from left to right never decreases.
 
 **Right-continuous**
 
@@ -55,9 +53,9 @@ $$
 \lim_{x \to -\infty} F(x) = 0 \quad \text{and} \quad \lim_{x \to \infty} F(x) = 1
 $$
 
-This property is specific to probability measures. A general Lebesgue-Stieltjes measure can have $\mu(\mathbb{R}) = \infty$, such as the length $\lambda$, with $F(x) = x$. If $\mu = P$ is a probability measure, then $F(x) = P((-\infty, x])$. When $x \to -\infty$, the sets $(-\infty, x]$ decrease to $\emptyset$, so $F(x) \to P(\emptyset) = 0$. When $x \to \infty$, they increase to $\mathbb{R}$, so $F(x) \to P(\mathbb{R}) = 1$.
+A general Lebesgue-Stieltjes measure can have $\mu(\mathbb{R}) = \infty$, such as the length $\lambda$, with $F(x) = x$. If $\mu = P$ is a probability measure, then $F(x) = P((-\infty, x])$. When $x \to -\infty$, the sets $(-\infty, x]$ decrease to $\emptyset$, so $F(x) \to P(\emptyset) = 0$. When $x \to \infty$, they increase to $\mathbb{R}$, so $F(x) \to P(\mathbb{R}) = 1$.
 
-Thus, if we include all the values of $\mathbb{R}$, the maximum probability that $F$ can accumulate is $1$, which $F$ approaches when $x \to \infty$.
+Thus $1$ is the maximum probability that $F$ can accumulate.
 
 ### 6.1.3 Distribution Function of a Probability Measure
 
@@ -67,7 +65,7 @@ $$
 F(x) = P_F((-\infty, x]) \quad \text{for all } x \in \mathbb{R}
 $$
 
-Also, this relation is a **one-to-one correspondence** (a bijection). Each probability measure gives exactly one distribution function, and each function $F$ with the three properties of 6.1.2 gives exactly one probability measure $P_F$. Thus we can describe a probability measure on $\mathbb{R}$ only with its distribution function.
+Also, this relation is a **one-to-one correspondence** (a bijection). Each probability measure gives exactly one distribution function, and each function $F$ with the three properties of a distribution function gives exactly one probability measure $P_F$. Thus we can describe a probability measure on $\mathbb{R}$ only with its distribution function.
 
 With $F$, we can calculate the probability of every interval. Let $F(x^-) = \lim_{y \to x^-} F(y)$ be the left limit of $F$ at $x$. The sets $(-\infty, y]$ increase to $(-\infty, x)$ when $y$ increases to $x$, so $F(x^-) = P((-\infty, x))$. For $a < b$, the properties follow.
 
@@ -113,7 +111,7 @@ $$
 
 is also a distribution function, called a **mixture** of $F_1, F_2, \dots, F_n$.
 
-The mixture has the three properties of 6.1.2. A sum of non-decreasing functions with positive weights is non-decreasing, and a finite sum of right-continuous functions is right-continuous. At $-\infty$ every $F_i$ goes to $0$, so the mixture goes to $0$. At $\infty$ every $F_i$ goes to $1$, so the mixture goes to $\alpha_1 + \alpha_2 + \dots + \alpha_n = 1$.
+The mixture has the three properties of a distribution function. A sum of non-decreasing functions with positive weights is non-decreasing, and a finite sum of right-continuous functions is right-continuous. At $-\infty$ every $F_i$ goes to $0$, so the mixture goes to $0$. At $\infty$ every $F_i$ goes to $1$, so the mixture goes to $\alpha_1 + \alpha_2 + \dots + \alpha_n = 1$.
 
 ## 6.2 Types of Distribution Functions
 
@@ -142,7 +140,7 @@ $$
 
 The continuous part is not always absolutely continuous. For example, the Cantor function is continuous, but it increases only on the Cantor set, which has length $0$. A finer decomposition writes $F_c$ as the sum of an absolutely continuous part and a singular continuous part.
 
-In fact, $F$ is a mixture (see 6.1.4) of two distribution functions.
+In fact, $F$ is a mixture of two distribution functions.
 
 $$
 F = \alpha F_d^{\ast} + (1 - \alpha) F_c^{\ast}
@@ -170,9 +168,7 @@ $$
 F(x) = \sum_{x_n \le x} P(x_n)
 $$
 
-Each $P(x_n)$ is the size of the jump of $F$ at $x_n$, so $F$ is a step function that increases only at the points of $D$. Thus $F = F_d$ in the decomposition of 6.2.1, with $\alpha = 1$, and $\sum_{n \in I} P(x_n) = 1$.
-
-The PMF and the distribution function are different functions. The PMF $P(x_n)$ gives the probability of one point, and the CDF $F(x)$ adds the values of the PMF up to $x$.
+Each $P(x_n)$ is the size of the jump of $F$ at $x_n$, so $F$ is a step function that increases only at the points of $D$. Thus $F = F_d$ in the decomposition of $F$, with $\alpha = 1$, and $\sum_{n \in I} P(x_n) = 1$.
 
 ### 6.2.3 Absolutely Continuous Distribution Function
 
@@ -190,7 +186,7 @@ $$
 
 At each point $x$ where $f$ is continuous, $f(x) = F'(x)$. Thus the PDF is the derivative of the CDF, and the CDF is the integral of the PDF.
 
-$F$ has no jumps, so each point has probability $P(\lbrace x \rbrace) = F(x) - F(x^-) = 0$. Thus $F = F_c$ in the decomposition of 6.2.1, with $\alpha = 0$, and the four intervals with ends $a < b$ have the same probability (see 6.1.3).
+$F$ has no jumps, so each point has probability $P(\lbrace x \rbrace) = F(x) - F(x^-) = 0$. Thus $F = F_c$ in the decomposition of $F$, with $\alpha = 0$, and the four intervals with ends $a < b$ have the same probability.
 
 $$
 P((a, b]) = P((a, b)) = P([a, b]) = P([a, b)) = F(b) - F(a) = \int_{a}^{b} f(t) \ dt
@@ -198,6 +194,4 @@ $$
 
 The value $f(x)$ is a density, not a probability, so it can be larger than $1$. For example, the uniform distribution on $[0, 1/2]$ has $f(x) = 2$ on that interval. A probability comes only from the integral of $f$ over a set.
 
-The name "continuous distribution" usually means an absolutely continuous one. A continuous $F$ is not always absolutely continuous, because the Cantor function is continuous but has no density (see 6.2.1).
-
-The PDF and the distribution function are different functions. The PDF $f(x)$ gives the density at $x$, and the CDF $F(x)$ integrates the PDF up to $x$.
+The name "continuous distribution" usually means an absolutely continuous one, but a continuous $F$, such as the Cantor function, can have no density.
