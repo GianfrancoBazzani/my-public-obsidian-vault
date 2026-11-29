@@ -214,6 +214,8 @@ In the table, the PMF and the PDF are $0$ outside the given values of $k$ or $x$
 | Poisson $(\lambda)$ | $P(k) = \frac{\lambda^k e^{-\lambda}}{k!}, \ k = 0, 1, 2, \dots$ | Discrete | $\lambda$ | $\lambda$ |
 | Uniform $(a, b)$ | $f(x) = \frac{1}{b-a}, \ x \in [a, b]$ | Continuous | $\frac{a+b}{2}$ | $\frac{(b-a)^2}{12}$ |
 | Exponential $(\lambda)$ | $f(x) = \lambda e^{-\lambda x}, \ x \ge 0$ | Continuous | $\frac{1}{\lambda}$ | $\frac{1}{\lambda^2}$ |
+| Gamma $(\alpha, \lambda)$ | $f(x) = \frac{\lambda^\alpha x^{\alpha-1} e^{-\lambda x}}{\Gamma(\alpha)}, \ x > 0$ | Continuous | $\frac{\alpha}{\lambda}$ | $\frac{\alpha}{\lambda^2}$ |
+| Beta $(\alpha, \beta)$ | $f(x) = \frac{x^{\alpha-1} (1-x)^{\beta-1}}{B(\alpha, \beta)}, \ x \in (0, 1)$ | Continuous | $\frac{\alpha}{\alpha+\beta}$ | $\frac{\alpha \beta}{(\alpha+\beta)^2 (\alpha+\beta+1)}$ |
 | Normal $(\mu, \sigma^2)$ | $f(x) = \frac{1}{\sigma \sqrt{2\pi}} e^{-\frac{(x-\mu)^2}{2\sigma^2}}, \ x \in \mathbb{R}$ | Continuous | $\mu$ | $\sigma^2$ |
 
 The parameters and the meaning of each distribution follow.
@@ -224,4 +226,27 @@ The parameters and the meaning of each distribution follow.
 - **Poisson.** The number of events in a fixed interval, when the events occur independently at a mean rate $\lambda > 0$. It is the limit of the binomial distribution when $n \to \infty$ and $p \to 0$ with $np = \lambda$.
 - **Uniform.** The density is constant on $[a, b]$ with $a < b$, so the probability of an interval in $[a, b]$ is proportional to its length.
 - **Exponential.** The waiting time until the first event, when the events occur independently at a mean rate $\lambda > 0$. Its CDF is $F(x) = 1 - e^{-\lambda x}$ for $x \ge 0$.
+- **Gamma.** The shape is $\alpha > 0$ and the rate is $\lambda > 0$, with the gamma function $\Gamma(\alpha) = \int_{0}^{\infty} t^{\alpha-1} e^{-t} \ dt$. If $\alpha$ is an integer, it is the waiting time until the $\alpha$-th event, which is the sum of $\alpha$ independent exponential times. With $\alpha = 1$, it is the exponential distribution. Another convention uses the scale $\theta = \frac{1}{\lambda}$, with mean $\alpha \theta$ and variance $\alpha \theta^2$.
+- **Beta.** The two shapes are $\alpha > 0$ and $\beta > 0$, with the beta function $B(\alpha, \beta) = \int_{0}^{1} t^{\alpha-1} (1-t)^{\beta-1} \ dt = \frac{\Gamma(\alpha) \Gamma(\beta)}{\Gamma(\alpha+\beta)}$. It gives a model for a probability or a proportion, because its values are in $(0, 1)$. With $\alpha = \beta = 1$, it is the uniform distribution on $[0, 1]$.
 - **Normal.** The bell curve with center $\mu \in \mathbb{R}$ and spread $\sigma > 0$. The standard normal distribution has $\mu = 0$ and $\sigma = 1$.
+
+## 6.4 Singular Distributions
+
+Not every distribution function is the sum of a discrete (atomic) part and an absolutely continuous part. Some distributions are mixtures with a third part that has two properties.
+
+- **Continuous, but not absolutely continuous.** There is no function $f$ such that $F(x) = \int_{-\infty}^{x} f(t) \ dt$ for all $x \in \mathbb{R}$.
+- **Concentrated on a set of measure zero.** All of its probability is on a set $N$ with Lebesgue measure $\lambda(N) = 0$.
+
+These distributions are **singular distributions**. The second property gives the first one. If a density $f$ existed, then $P(N) = \int_N f(t) \ dt = 0$, because $\lambda(N) = 0$, but $P(N) = 1$.
+
+A singular $F$ has no jumps, so each point has probability $0$, as for an absolutely continuous $F$. But its probability is on a set of length $0$, as for a discrete $F$. Thus $F$ is neither discrete nor absolutely continuous.
+
+The Cantor function of the decomposition in 6.2.1 is a singular distribution function. It increases from $0$ to $1$ only on the Cantor set, which has length $0$, and $F'(x) = 0$ at almost every $x$. Thus the integral of $F'$ is $0$, not $1$, and $F'$ is not a density.
+
+With the singular part, the decomposition of 6.2.1 has three parts.
+
+$$
+F = F_d + F_{ac} + F_s
+$$
+
+Here $F_d$ is discrete, $F_{ac}$ is absolutely continuous and $F_s$ is singular, so the continuous part is $F_c = F_{ac} + F_s$. Each part can be $0$.
