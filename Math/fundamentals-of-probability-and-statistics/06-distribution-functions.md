@@ -184,12 +184,18 @@ $$
 \int_{-\infty}^{\infty} f(t) \ dt = 1
 $$
 
+For an interval $(a, b]$, the integral form of $F$ gives the probability as the area under $f$ between $a$ and $b$.
+
+$$
+P((a, b]) = F(b) - F(a) = \int_{-\infty}^{b} f(t) \ dt - \int_{-\infty}^{a} f(t) \ dt = \int_{a}^{b} f(t) \ dt
+$$
+
 At each point $x$ where $f$ is continuous, $f(x) = F'(x)$. Thus the PDF is the derivative of the CDF, and the CDF is the integral of the PDF.
 
 $F$ has no jumps, so each point has probability $P(\lbrace x \rbrace) = F(x) - F(x^-) = 0$. Thus $F = F_c$ in the decomposition of $F$, with $\alpha = 0$, and the four intervals with ends $a < b$ have the same probability.
 
 $$
-P((a, b]) = P((a, b)) = P([a, b]) = P([a, b)) = F(b) - F(a) = \int_{a}^{b} f(t) \ dt
+P((a, b]) = P((a, b)) = P([a, b]) = P([a, b)) = \int_{a}^{b} f(t) \ dt
 $$
 
 The value $f(x)$ is a density, not a probability, so it can be larger than $1$. For example, the uniform distribution on $[0, 1/2]$ has $f(x) = 2$ on that interval. A probability comes only from the integral of $f$ over a set.
@@ -198,7 +204,7 @@ The name "continuous distribution" usually means an absolutely continuous one, b
 
 ## 6.3 Essential Probability Distributions
 
-The table gives the PMF or the PDF, the type, the mean and the variance of the essential distributions. The PMF and the PDF are $0$ outside the given values of $k$ or $x$.
+In the table, the PMF and the PDF are $0$ outside the given values of $k$ or $x$.
 
 | Name | PMF / PDF | Type | Mean | Variance |
 | --- | --- | --- | --- | --- |
@@ -214,8 +220,8 @@ The parameters and the meaning of each distribution follow.
 
 - **Bernoulli.** One trial gives a success ($k = 1$) with probability $p \in [0, 1]$ and a failure ($k = 0$) with probability $1 - p$.
 - **Binomial.** The number of successes in $n$ independent Bernoulli trials with the same $p$.
-- **Geometric.** The number of independent Bernoulli trials until the first success. Another convention counts the failures before the first success, with $k = 0, 1, 2, \dots$, mean $\frac{1-p}{p}$ and the same variance.
+- **Geometric.** The number of independent Bernoulli trials until the first success, with $p \in (0, 1]$. Another convention counts the failures before the first success, with $k = 0, 1, 2, \dots$, mean $\frac{1-p}{p}$ and the same variance.
 - **Poisson.** The number of events in a fixed interval, when the events occur independently at a mean rate $\lambda > 0$. It is the limit of the binomial distribution when $n \to \infty$ and $p \to 0$ with $np = \lambda$.
 - **Uniform.** The density is constant on $[a, b]$ with $a < b$, so the probability of an interval in $[a, b]$ is proportional to its length.
-- **Exponential.** The waiting time until the first event, when the events occur at a mean rate $\lambda > 0$. Its CDF is $F(x) = 1 - e^{-\lambda x}$ for $x \ge 0$.
+- **Exponential.** The waiting time until the first event, when the events occur independently at a mean rate $\lambda > 0$. Its CDF is $F(x) = 1 - e^{-\lambda x}$ for $x \ge 0$.
 - **Normal.** The bell curve with center $\mu \in \mathbb{R}$ and spread $\sigma > 0$. The standard normal distribution has $\mu = 0$ and $\sigma = 1$.
