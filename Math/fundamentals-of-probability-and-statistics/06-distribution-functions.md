@@ -195,3 +195,27 @@ $$
 The value $f(x)$ is a density, not a probability, so it can be larger than $1$. For example, the uniform distribution on $[0, 1/2]$ has $f(x) = 2$ on that interval. A probability comes only from the integral of $f$ over a set.
 
 The name "continuous distribution" usually means an absolutely continuous one, but a continuous $F$, such as the Cantor function, can have no density.
+
+## 6.3 Essential Probability Distributions
+
+The table gives the PMF or the PDF, the type, the mean and the variance of the essential distributions. The PMF and the PDF are $0$ outside the given values of $k$ or $x$.
+
+| Name | PMF / PDF | Type | Mean | Variance |
+| --- | --- | --- | --- | --- |
+| Bernoulli $(p)$ | $P(k) = p^k (1-p)^{1-k}, \ k \in \lbrace 0, 1 \rbrace$ | Discrete | $p$ | $p(1-p)$ |
+| Binomial $(n, p)$ | $P(k) = \binom{n}{k} p^k (1-p)^{n-k}, \ k = 0, 1, \dots, n$ | Discrete | $np$ | $np(1-p)$ |
+| Geometric $(p)$ | $P(k) = (1-p)^{k-1} p, \ k = 1, 2, \dots$ | Discrete | $\frac{1}{p}$ | $\frac{1-p}{p^2}$ |
+| Poisson $(\lambda)$ | $P(k) = \frac{\lambda^k e^{-\lambda}}{k!}, \ k = 0, 1, 2, \dots$ | Discrete | $\lambda$ | $\lambda$ |
+| Uniform $(a, b)$ | $f(x) = \frac{1}{b-a}, \ x \in [a, b]$ | Continuous | $\frac{a+b}{2}$ | $\frac{(b-a)^2}{12}$ |
+| Exponential $(\lambda)$ | $f(x) = \lambda e^{-\lambda x}, \ x \ge 0$ | Continuous | $\frac{1}{\lambda}$ | $\frac{1}{\lambda^2}$ |
+| Normal $(\mu, \sigma^2)$ | $f(x) = \frac{1}{\sigma \sqrt{2\pi}} e^{-\frac{(x-\mu)^2}{2\sigma^2}}, \ x \in \mathbb{R}$ | Continuous | $\mu$ | $\sigma^2$ |
+
+The parameters and the meaning of each distribution follow.
+
+- **Bernoulli.** One trial gives a success ($k = 1$) with probability $p \in [0, 1]$ and a failure ($k = 0$) with probability $1 - p$.
+- **Binomial.** The number of successes in $n$ independent Bernoulli trials with the same $p$.
+- **Geometric.** The number of independent Bernoulli trials until the first success. Another convention counts the failures before the first success, with $k = 0, 1, 2, \dots$, mean $\frac{1-p}{p}$ and the same variance.
+- **Poisson.** The number of events in a fixed interval, when the events occur independently at a mean rate $\lambda > 0$. It is the limit of the binomial distribution when $n \to \infty$ and $p \to 0$ with $np = \lambda$.
+- **Uniform.** The density is constant on $[a, b]$ with $a < b$, so the probability of an interval in $[a, b]$ is proportional to its length.
+- **Exponential.** The waiting time until the first event, when the events occur at a mean rate $\lambda > 0$. Its CDF is $F(x) = 1 - e^{-\lambda x}$ for $x \ge 0$.
+- **Normal.** The bell curve with center $\mu \in \mathbb{R}$ and spread $\sigma > 0$. The standard normal distribution has $\mu = 0$ and $\sigma = 1$.
