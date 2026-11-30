@@ -210,22 +210,28 @@ In the table, the PMF and the PDF are $0$ outside the given values of $k$ or $x$
 | --- | --- | --- | --- | --- | --- | --- |
 | Bernoulli $(p)$ | $P(k) = p^k (1-p)^{1-k}, \ k \in \lbrace 0, 1 \rbrace$ | Discrete | $p$ | $p(1-p)$ | $0$ if $p < \frac{1}{2}$, $1$ if $p > \frac{1}{2}$ | $1 - p + p e^t$ |
 | Binomial $(n, p)$ | $P(k) = \binom{n}{k} p^k (1-p)^{n-k}, \ k = 0, 1, \dots, n$ | Discrete | $np$ | $np(1-p)$ | $\lfloor (n+1) p \rfloor$ | $(1 - p + p e^t)^n$ |
+| Hypergeometric $(N, K, n)$ | $P(k) = \frac{\binom{K}{k} \binom{N-K}{n-k}}{\binom{N}{n}}, \ k = \max(0, n+K-N), \dots, \min(n, K)$ | Discrete | $n \frac{K}{N}$ | $n \frac{K}{N} \frac{N-K}{N} \frac{N-n}{N-1}$ | $\left\lfloor \frac{(n+1)(K+1)}{N+2} \right\rfloor$ | No closed form |
 | Geometric $(p)$ | $P(k) = (1-p)^{k-1} p, \ k = 1, 2, \dots$ | Discrete | $\frac{1}{p}$ | $\frac{1-p}{p^2}$ | $1$ | $\frac{p e^t}{1 - (1-p) e^t}, \ t < -\ln(1-p)$ |
 | Poisson $(\lambda)$ | $P(k) = \frac{\lambda^k e^{-\lambda}}{k!}, \ k = 0, 1, 2, \dots$ | Discrete | $\lambda$ | $\lambda$ | $\lfloor \lambda \rfloor$ | $e^{\lambda (e^t - 1)}$ |
-| Uniform $(a, b)$ | $f(x) = \frac{1}{b-a}, \ x \in [a, b]$ | Continuous | $\frac{a+b}{2}$ | $\frac{(b-a)^2}{12}$ | Every $x \in [a, b]$ | $\frac{e^{tb} - e^{ta}}{t (b-a)}, \ t \neq 0$ |
+| Discrete uniform $(a, b)$ | $P(k) = \frac{1}{n}, \ k = a, a+1, \dots, b$ | Discrete | $\frac{a+b}{2}$ | $\frac{n^2 - 1}{12}$ | Every $k \in \lbrace a, \dots, b \rbrace$ | $\frac{e^{at} - e^{(b+1)t}}{n (1 - e^t)}, \ t \neq 0$ |
+| Continuous uniform $(a, b)$ | $f(x) = \frac{1}{b-a}, \ x \in [a, b]$ | Continuous | $\frac{a+b}{2}$ | $\frac{(b-a)^2}{12}$ | Every $x \in [a, b]$ | $\frac{e^{tb} - e^{ta}}{t (b-a)}, \ t \neq 0$ |
 | Exponential $(\lambda)$ | $f(x) = \lambda e^{-\lambda x}, \ x \ge 0$ | Continuous | $\frac{1}{\lambda}$ | $\frac{1}{\lambda^2}$ | $0$ | $\frac{\lambda}{\lambda - t}, \ t < \lambda$ |
 | Gamma $(\alpha, \lambda)$ | $f(x) = \frac{\lambda^\alpha x^{\alpha-1} e^{-\lambda x}}{\Gamma(\alpha)}, \ x > 0$ | Continuous | $\frac{\alpha}{\lambda}$ | $\frac{\alpha}{\lambda^2}$ | $\frac{\alpha-1}{\lambda}, \ \alpha \ge 1$ | $\left( \frac{\lambda}{\lambda - t} \right)^\alpha, \ t < \lambda$ |
+| Weibull $(k, \theta)$ | $f(x) = \frac{k}{\theta} \left( \frac{x}{\theta} \right)^{k-1} e^{-\left( \frac{x}{\theta} \right)^k}, \ x \ge 0$ | Continuous | $\theta \Gamma\left( 1 + \frac{1}{k} \right)$ | $\theta^2 \left( \Gamma\left( 1 + \frac{2}{k} \right) - \Gamma\left( 1 + \frac{1}{k} \right)^2 \right)$ | $\theta \left( \frac{k-1}{k} \right)^{\frac{1}{k}}, \ k > 1$ | No closed form |
 | Beta $(\alpha, \beta)$ | $f(x) = \frac{x^{\alpha-1} (1-x)^{\beta-1}}{B(\alpha, \beta)}, \ x \in (0, 1)$ | Continuous | $\frac{\alpha}{\alpha+\beta}$ | $\frac{\alpha \beta}{(\alpha+\beta)^2 (\alpha+\beta+1)}$ | $\frac{\alpha-1}{\alpha+\beta-2}, \ \alpha, \beta > 1$ | ${}_1F_1(\alpha; \alpha+\beta; t)$ |
 | Normal $(\mu, \sigma^2)$ | $f(x) = \frac{1}{\sigma \sqrt{2\pi}} e^{-\frac{(x-\mu)^2}{2\sigma^2}}, \ x \in \mathbb{R}$ | Continuous | $\mu$ | $\sigma^2$ | $\mu$ | $e^{\mu t + \frac{\sigma^2 t^2}{2}}$ |
+| Lognormal $(\mu, \sigma^2)$ | $f(x) = \frac{1}{x \sigma \sqrt{2\pi}} e^{-\frac{(\ln x - \mu)^2}{2\sigma^2}}, \ x > 0$ | Continuous | $e^{\mu + \frac{\sigma^2}{2}}$ | $(e^{\sigma^2} - 1) e^{2\mu + \sigma^2}$ | $e^{\mu - \sigma^2}$ | Does not exist |
+| Laplace $(\mu, b)$ | $f(x) = \frac{1}{2b} e^{-\frac{\lvert x - \mu \rvert}{b}}, \ x \in \mathbb{R}$ | Continuous | $\mu$ | $2b^2$ | $\mu$ | $\frac{e^{\mu t}}{1 - b^2 t^2}, \ \lvert t \rvert < \frac{1}{b}$ |
+| Cauchy $(x_0, \gamma)$ | $f(x) = \frac{1}{\pi \gamma \left( 1 + \left( \frac{x - x_0}{\gamma} \right)^2 \right)}, \ x \in \mathbb{R}$ | Continuous | Does not exist | Does not exist | $x_0$ | Does not exist |
 
 The **mode** is the value of $k$ or $x$ where the PMF or the PDF has its maximum. Some distributions have more than one mode or no single mode.
 
 - **Bernoulli.** If $p = \frac{1}{2}$, then $0$ and $1$ are both modes.
-- **Binomial and Poisson.** If $(n+1) p$ or $\lambda$ is an integer, then $(n+1) p - 1$ or $\lambda - 1$ is also a mode.
-- **Uniform.** The PDF is constant, so every $x \in [a, b]$ is a mode.
-- **Gamma and beta.** If $\alpha < 1$ for the gamma, or $\alpha \le 1$ or $\beta \le 1$ for the beta, the formula does not apply, because the maximum of the PDF is at an end of the interval or the PDF is not bounded.
+- **Binomial, hypergeometric and Poisson.** If $(n+1) p$, $\frac{(n+1)(K+1)}{N+2}$ or $\lambda$ is an integer, then this value minus $1$ is also a mode.
+- **Discrete and continuous uniform.** The PMF or the PDF is constant, so every $k \in \lbrace a, \dots, b \rbrace$ or every $x \in [a, b]$ is a mode.
+- **Gamma, Weibull and beta.** If $\alpha < 1$ for the gamma, $k \le 1$ for the Weibull, or $\alpha \le 1$ or $\beta \le 1$ for the beta, the formula does not apply, because the maximum of the PDF is at an end of the interval or the PDF is not bounded.
 
-The **moment generating function** (MGF) is $M(t) = E[e^{tX}]$, for the values of $t$ where this expectation is finite. Its derivatives at $t = 0$ give the moments, with $M'(0) = E[X]$ and $M''(0) = E[X^2]$. For the uniform distribution, $M(0) = 1$. For the beta distribution, the MGF is the confluent hypergeometric function.
+The **moment generating function** (MGF) is $M(t) = E[e^{tX}]$, for the values of $t$ where this expectation is finite. Its derivatives at $t = 0$ give the moments, with $M'(0) = E[X]$ and $M''(0) = E[X^2]$. For the two uniform distributions, $M(0) = 1$. For the hypergeometric distribution, the MGF has no simple closed form, but it is the finite sum $\sum_k P(k) e^{tk}$. For the Cauchy distribution, $E[e^{tX}] = \infty$ for every $t \neq 0$, so the MGF does not exist. For the lognormal distribution, $E[e^{tX}] = \infty$ for every $t > 0$, so the MGF does not exist, although all the moments $E[X^n] = e^{n\mu + \frac{n^2 \sigma^2}{2}}$ exist. For the Weibull distribution, the MGF has no closed form. If $k \ge 1$, it is the series $\sum_{n=0}^{\infty} \frac{(\theta t)^n}{n!} \Gamma\left( 1 + \frac{n}{k} \right)$, and if $k < 1$, it does not exist, because $E[e^{tX}] = \infty$ for every $t > 0$. For the beta distribution, the MGF is the confluent hypergeometric function.
 
 $$
 {}_1F_1(\alpha; \alpha+\beta; t) = 1 + \sum_{k=1}^{\infty} \left( \prod_{r=0}^{k-1} \frac{\alpha+r}{\alpha+\beta+r} \right) \frac{t^k}{k!}
@@ -235,13 +241,19 @@ The parameters and the meaning of each distribution follow.
 
 - **Bernoulli.** One trial gives a success ($k = 1$) with probability $p \in [0, 1]$ and a failure ($k = 0$) with probability $1 - p$.
 - **Binomial.** The number of successes in $n$ independent Bernoulli trials with the same $p$.
+- **Hypergeometric.** The number of successes in $n$ draws without replacement from a population of $N$ elements, with $K$ successes in the population. If $N$ is large compared with $n$, it is approximately the binomial distribution with $p = \frac{K}{N}$.
 - **Geometric.** The number of independent Bernoulli trials until the first success, with $p \in (0, 1]$. Another convention counts the failures before the first success, with $k = 0, 1, 2, \dots$, mean $\frac{1-p}{p}$ and the same variance.
 - **Poisson.** The number of events in a fixed interval, when the events occur independently at a mean rate $\lambda > 0$. It is the limit of the binomial distribution when $n \to \infty$ and $p \to 0$ with $np = \lambda$.
-- **Uniform.** The density is constant on $[a, b]$ with $a < b$, so the probability of an interval in $[a, b]$ is proportional to its length.
+- **Discrete uniform.** The $n = b - a + 1$ integers $a, a+1, \dots, b$, with $a \le b$, have the same probability. For example, a fair die has $a = 1$ and $b = 6$.
+- **Continuous uniform.** The density is constant on $[a, b]$ with $a < b$, so the probability of an interval in $[a, b]$ is proportional to its length.
 - **Exponential.** The waiting time until the first event, when the events occur independently at a mean rate $\lambda > 0$. Its CDF is $F(x) = 1 - e^{-\lambda x}$ for $x \ge 0$.
 - **Gamma.** The shape is $\alpha > 0$ and the rate is $\lambda > 0$, with the gamma function $\Gamma(\alpha) = \int_{0}^{\infty} t^{\alpha-1} e^{-t} \ dt$. If $\alpha$ is an integer, it is the waiting time until the $\alpha$-th event, which is the sum of $\alpha$ independent exponential times. With $\alpha = 1$, it is the exponential distribution. Another convention uses the scale $\theta = \frac{1}{\lambda}$, with mean $\alpha \theta$ and variance $\alpha \theta^2$.
+- **Weibull.** The shape is $k > 0$ and the scale is $\theta > 0$, with the CDF $F(x) = 1 - e^{-\left( \frac{x}{\theta} \right)^k}$ for $x \ge 0$. With $k = 1$, it is the exponential distribution with rate $\frac{1}{\theta}$. It gives a model for lifetimes, with a failure rate that decreases if $k < 1$ and increases if $k > 1$.
 - **Beta.** The two shapes are $\alpha > 0$ and $\beta > 0$, with the beta function $B(\alpha, \beta) = \int_{0}^{1} t^{\alpha-1} (1-t)^{\beta-1} \ dt = \frac{\Gamma(\alpha) \Gamma(\beta)}{\Gamma(\alpha+\beta)}$. It gives a model for a probability or a proportion, because its values are in $(0, 1)$. With $\alpha = \beta = 1$, it is the uniform distribution on $[0, 1]$.
 - **Normal.** The bell curve with center $\mu \in \mathbb{R}$ and spread $\sigma > 0$. The standard normal distribution has $\mu = 0$ and $\sigma = 1$.
+- **Lognormal.** $X = e^Y$ with $Y$ normal $(\mu, \sigma^2)$, so $\ln X$ is normal, and $\mu$ and $\sigma^2$ are the mean and the variance of $\ln X$, not of $X$. It gives a model for positive quantities that are the product of many independent factors, such as the price of a stock.
+- **Laplace.** The center is $\mu \in \mathbb{R}$ and the scale is $b > 0$. It is the difference of two independent exponential times with rate $\frac{1}{b}$, so it has a sharper peak and heavier tails than the normal distribution.
+- **Cauchy.** The center is $x_0 \in \mathbb{R}$ and the scale is $\gamma > 0$, which is the half width of the PDF at half of its maximum. Its tails are so heavy that $\int_{-\infty}^{\infty} \lvert x \rvert f(x) \ dx = \infty$, so the mean, the variance and the MGF do not exist. The ratio of two independent standard normal variables has the Cauchy $(0, 1)$ distribution.
 
 ## 6.4 Singular Distributions
 
