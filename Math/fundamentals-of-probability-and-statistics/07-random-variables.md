@@ -34,17 +34,15 @@ $$
 X^{-1}(B) = \lbrace \omega \in \Omega : X(\omega) \in B \rbrace
 $$
 
-Thus $X$ is a **measurable function**, and each event "$X \in B$" has the probability $P(X^{-1}(B))$. For example, $F_X(x) = P(X \le x)$ uses $B = (-\infty, x]$.
+Thus $X$ is a **measurable function**. It preserves the σ-algebra structures in the inverse direction, from the Borel σ-algebra of the arrival space $\mathbb{R}$ to the σ-algebra $\Sigma$ of the departure space $\Omega$.
 
-So $X$ preserves the σ-algebra structures in the inverse direction, from the Borel σ-algebra of the arrival space $\mathbb{R}$ to the σ-algebra $\Sigma$ of the departure space $\Omega$.
+So each event $\lbrace X \in B \rbrace$ has the probability $P(X^{-1}(B))$. For example, $F_X(x) = P(X \le x)$ uses $B = (-\infty, x]$.
 
 A random variable does not have to be continuous. Every continuous function is measurable, but the converse is false, as the indicator function of $[0, 1]$ shows.
 
-The usual transformations in probability keep measurability (see 7.4).
-
 ## 7.3 Characterization of Measurability
 
-**Proposition (characterization of measurability).** On a probability space $(\Omega, \Sigma, P)$, a function $X : (\Omega, \Sigma, P) \to (\mathbb{R}, \mathcal{B}(\mathbb{R}))$ is a random variable if and only if
+**Proposition (characterization of measurability).** A function $X : (\Omega, \Sigma, P) \to (\mathbb{R}, \mathcal{B}(\mathbb{R}))$ is a random variable if and only if
 
 $$
 \lbrace X \le c \rbrace \in \Sigma \quad \forall c \in \mathbb{R}
@@ -100,7 +98,7 @@ $$
 
 This is true if these functions are finite at every $\omega \in \Omega$, and, for $\lim X_n$, if the limit exists. A finite $X_n(\omega)$ for each $n$ is not sufficient, because $X_n = n$ gives $\sup_n X_n = \infty$.
 
-The reason uses the characterization of 7.3. For every $c \in \mathbb{R}$,
+The reason uses the characterization of measurability. For every $c \in \mathbb{R}$,
 
 $$
 \left\lbrace \sup_n X_n \le c \right\rbrace = \bigcap_{n} \lbrace X_n \le c \rbrace \in \Sigma, \qquad \left\lbrace \inf_n X_n < c \right\rbrace = \bigcup_{n} \lbrace X_n < c \rbrace \in \Sigma
@@ -120,7 +118,7 @@ $$
 
 For example, if $X$ is the result of a fair die, then $P_X([0, 2.5]) = P(\lbrace 1, 2 \rbrace) = \frac{1}{3}$.
 
-$P_X$ is a probability measure, because the preimage keeps disjoint unions and $P_X(\mathbb{R}) = P(\Omega) = 1$. The arrival space $(\mathbb{R}, \mathcal{B}(\mathbb{R}), P_X)$ is the **probability space induced by $X$**. $P$ and $P_X$ are closely related through $X$, but they are two different measures on different spaces.
+$P_X$ is a probability measure, because the preimage keeps disjoint unions and $P_X(\mathbb{R}) = P(\Omega) = 1$. The arrival space $(\mathbb{R}, \mathcal{B}(\mathbb{R}), P_X)$ is the **probability space induced by $X$**.
 
 As a probability measure, $P_X$ has an associated distribution function $F_X$.
 
@@ -138,7 +136,7 @@ The terms of this chain are different objects with the same value.
 
 ## 7.7 Random Variable Associated with a Distribution Function
 
-Section 7.6 goes from a random variable $X$ to its distribution function $F_X$. The converse is also true, because every distribution function $F$ is the distribution function of a random variable.
+Every random variable $X$ has a distribution function $F_X$. Conversely, every distribution function $F$ is the distribution function of a random variable.
 
 **Proposition.** On the measure space $((0, 1), \mathcal{B}(0, 1), \lambda)$, where $\lambda$ is the Lebesgue measure, the function $F^\ast$ defined by
 
@@ -150,8 +148,70 @@ is the random variable associated with the distribution function $F$.
 
 - **Probability space.** $\lambda((0, 1)) = 1$, so the space is a probability space with $\Omega = (0, 1)$ and $P = \lambda$.
 - **The minimum exists.** For each $y \in (0, 1)$, the set $\lbrace x : F(x) \ge y \rbrace$ is a half-line $[x_0, \infty)$, because $F$ is non-decreasing, right-continuous and has the limits $0$ and $1$. Its minimum is $x_0$.
-- **The distribution is $F$.** $F^\ast(y) \le x$ if and only if $y \le F(x)$. Thus $\lbrace F^\ast \le x \rbrace = (0, F(x)] \cap (0, 1)$ is a Borel set, so $F^\ast$ is a random variable (see 7.3), and $P(F^\ast \le x) = \lambda((0, F(x)]) = F(x)$.
+- **The distribution is $F$.** $F^\ast(y) \le x$ if and only if $y \le F(x)$. Thus $\lbrace F^\ast \le x \rbrace = (0, F(x)] \cap (0, 1)$ is a Borel set for every $x$, so $F^\ast$ is a random variable, and $P(F^\ast \le x) = \lambda((0, F(x)]) = F(x)$.
 
 $F^\ast$ is the **quantile function**, or generalized inverse, of $F$. If $F$ is continuous and strictly increasing, then $F^\ast = F^{-1}$.
 
 For example, the Bernoulli $(p)$ distribution has $F(x) = 1 - p$ for $0 \le x < 1$ and $F(x) = 1$ for $x \ge 1$. $F$ has no inverse, but $F^\ast(y) = 0$ for $y \le 1 - p$ and $F^\ast(y) = 1$ for $y > 1 - p$. Thus $P(F^\ast = 1) = \lambda((1 - p, 1)) = p$.
+
+## 7.8 Distribution of a Transformation
+
+A measurable transformation $Y = g(X)$ is a random variable. The next question is the distribution of $Y$ when $F_X$ is known. For example, the lognormal distribution is the distribution of $e^Z$ for a normal $Z$ (see [6 Distribution Functions](06-distribution-functions.md)).
+
+### 7.8.1 General Method
+
+The method moves the problem to the axis of $X$.
+
+$$
+F_Y(y) = P(g(X) \le y) = P(X \in g^{-1}((-\infty, y]))
+$$
+
+Thus we calculate the preimage $g^{-1}((-\infty, y])$, which can be a union of intervals, and we measure it with the known $F_X$. The method does not need $g$ to be injective. The first step is to draw $g$ and to study each part where it is monotone.
+
+The preimage is different from the inverse function. For $g(x) = x^2$, the image of $[0, 2]$ is $[0, 4]$, and the preimage of $[0, 4]$ is $[-2, 2]$. The preimage always exists, but the inverse function exists only where $g$ is injective, such as $\arccos$ as the inverse of $\cos$ on $[0, \pi]$.
+
+### 7.8.2 Linear Transformation
+
+Let $Y = aX + b$ with $a \neq 0$.
+
+- **If $a > 0$**, then $F_Y(y) = P\left(X \le \frac{y-b}{a}\right) = F_X\left(\frac{y-b}{a}\right)$.
+- **If $a < 0$**, the inequality changes direction, so $F_Y(y) = P\left(X \ge \frac{y-b}{a}\right) = 1 - F_X\left(\left(\frac{y-b}{a}\right)^-\right)$.
+
+The left limit $F_X(x^-)$ comes from the probabilities of intervals (see [6 Distribution Functions](06-distribution-functions.md)). It is different from $F_X(x)$ only if $F_X$ has a jump at $x$, so it is important only for a discrete or a mixed $X$.
+
+### 7.8.3 Example with Two Intervals
+
+Let $F_X(x) = \frac{x^2}{4}$ on $[0, 2]$, with $F_X = 0$ before $0$ and $F_X = 1$ after $2$, and let $Y = X^4 - 2X^2$. The function $g$ is even, with the minimum $g(\pm 1) = -1$, $g(0) = 0$ and $g(2) = 8$. The roots of $g(x) = y$ have $x^2 = 1 \pm \sqrt{1+y}$, so let $x_1 = \sqrt{1 - \sqrt{1+y}}$ and $x_2 = \sqrt{1 + \sqrt{1+y}}$. $F_X$ is continuous, so the left limits are not necessary.
+
+- **If $y < -1$**, the preimage is empty, so $F_Y(y) = 0$.
+- **If $-1 \le y < 0$**, the preimage is $[-x_2, -x_1] \cup [x_1, x_2]$. $F_X$ is $0$ on the negative interval, so $F_Y(y) = F_X(x_2) - F_X(x_1)$.
+- **If $0 \le y < 8$**, the preimage is the single interval $[-x_2, x_2]$, so $F_Y(y) = F_X(x_2)$.
+- **If $y \ge 8$**, then $F_Y(y) = 1$.
+
+$$
+F_Y(y) = \begin{cases} 0 & y < -1 \\ \frac{\sqrt{1+y}}{2} & -1 \le y < 0 \\ \frac{1 + \sqrt{1+y}}{4} & 0 \le y < 8 \\ 1 & y \ge 8 \end{cases}
+$$
+
+### 7.8.4 Example with Infinitely Many Intervals
+
+Let $X$ be exponential $(1)$, with $F_X(x) = 1 - e^{-x}$ for $x \ge 0$, and let $Y = \cos X$. For $y \in [-1, 1)$, let $\alpha = \arccos y \in (0, \pi]$. The cosine is periodic, so the preimage of $(-\infty, y]$ is the union of the intervals $[2k\pi + \alpha, 2(k+1)\pi - \alpha]$ for $k \in \mathbb{Z}$. Only the intervals with $k \ge 0$ count, because $X \ge 0$. The sum is a geometric series.
+
+$$
+F_Y(y) = \sum_{k=0}^{\infty} \left( e^{-(2k\pi + \alpha)} - e^{-(2(k+1)\pi - \alpha)} \right) = \frac{e^{-\alpha} - e^{-(2\pi - \alpha)}}{1 - e^{-2\pi}}
+$$
+
+Also, $F_Y(y) = 0$ for $y < -1$ and $F_Y(y) = 1$ for $y \ge 1$.
+
+### 7.8.5 Monotone Transformation
+
+**Theorem.** If $X$ has the PDF $f_X$ and $g$ is strictly monotone and differentiable, then $Y = g(X)$ has the PDF
+
+$$
+f_Y(y) = f_X(g^{-1}(y)) \left\lvert \frac{d}{dy} g^{-1}(y) \right\rvert
+$$
+
+for $y$ in the image of $g$, and $f_Y(y) = 0$ for the other values of $y$.
+
+If $g$ is increasing, then $F_Y(y) = F_X(g^{-1}(y))$, and the chain rule gives the formula. If $g$ is decreasing, then $F_Y(y) = 1 - F_X(g^{-1}(y))$, and the derivative has a minus sign. In this case $\frac{d}{dy} g^{-1}(y) < 0$, so the absolute value covers the two cases.
+
+The general method works for every $g$, but this theorem needs a monotone $g$. For example, let $X$ be uniform on $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ and $Y = \tan X$. Then $g^{-1}(y) = \arctan y$ and $\frac{d}{dy} \arctan y = \frac{1}{1+y^2}$, so $f_Y(y) = \frac{1}{\pi (1+y^2)}$, which is the Cauchy $(0, 1)$ distribution.
