@@ -206,17 +206,30 @@ The name "continuous distribution" usually means an absolutely continuous one, b
 
 In the table, the PMF and the PDF are $0$ outside the given values of $k$ or $x$.
 
-| Name | PMF / PDF | Type | Mean | Variance |
-| --- | --- | --- | --- | --- |
-| Bernoulli $(p)$ | $P(k) = p^k (1-p)^{1-k}, \ k \in \lbrace 0, 1 \rbrace$ | Discrete | $p$ | $p(1-p)$ |
-| Binomial $(n, p)$ | $P(k) = \binom{n}{k} p^k (1-p)^{n-k}, \ k = 0, 1, \dots, n$ | Discrete | $np$ | $np(1-p)$ |
-| Geometric $(p)$ | $P(k) = (1-p)^{k-1} p, \ k = 1, 2, \dots$ | Discrete | $\frac{1}{p}$ | $\frac{1-p}{p^2}$ |
-| Poisson $(\lambda)$ | $P(k) = \frac{\lambda^k e^{-\lambda}}{k!}, \ k = 0, 1, 2, \dots$ | Discrete | $\lambda$ | $\lambda$ |
-| Uniform $(a, b)$ | $f(x) = \frac{1}{b-a}, \ x \in [a, b]$ | Continuous | $\frac{a+b}{2}$ | $\frac{(b-a)^2}{12}$ |
-| Exponential $(\lambda)$ | $f(x) = \lambda e^{-\lambda x}, \ x \ge 0$ | Continuous | $\frac{1}{\lambda}$ | $\frac{1}{\lambda^2}$ |
-| Gamma $(\alpha, \lambda)$ | $f(x) = \frac{\lambda^\alpha x^{\alpha-1} e^{-\lambda x}}{\Gamma(\alpha)}, \ x > 0$ | Continuous | $\frac{\alpha}{\lambda}$ | $\frac{\alpha}{\lambda^2}$ |
-| Beta $(\alpha, \beta)$ | $f(x) = \frac{x^{\alpha-1} (1-x)^{\beta-1}}{B(\alpha, \beta)}, \ x \in (0, 1)$ | Continuous | $\frac{\alpha}{\alpha+\beta}$ | $\frac{\alpha \beta}{(\alpha+\beta)^2 (\alpha+\beta+1)}$ |
-| Normal $(\mu, \sigma^2)$ | $f(x) = \frac{1}{\sigma \sqrt{2\pi}} e^{-\frac{(x-\mu)^2}{2\sigma^2}}, \ x \in \mathbb{R}$ | Continuous | $\mu$ | $\sigma^2$ |
+| Name | PMF / PDF | Type | Mean | Variance | Mode | MGF |
+| --- | --- | --- | --- | --- | --- | --- |
+| Bernoulli $(p)$ | $P(k) = p^k (1-p)^{1-k}, \ k \in \lbrace 0, 1 \rbrace$ | Discrete | $p$ | $p(1-p)$ | $0$ if $p < \frac{1}{2}$, $1$ if $p > \frac{1}{2}$ | $1 - p + p e^t$ |
+| Binomial $(n, p)$ | $P(k) = \binom{n}{k} p^k (1-p)^{n-k}, \ k = 0, 1, \dots, n$ | Discrete | $np$ | $np(1-p)$ | $\lfloor (n+1) p \rfloor$ | $(1 - p + p e^t)^n$ |
+| Geometric $(p)$ | $P(k) = (1-p)^{k-1} p, \ k = 1, 2, \dots$ | Discrete | $\frac{1}{p}$ | $\frac{1-p}{p^2}$ | $1$ | $\frac{p e^t}{1 - (1-p) e^t}, \ t < -\ln(1-p)$ |
+| Poisson $(\lambda)$ | $P(k) = \frac{\lambda^k e^{-\lambda}}{k!}, \ k = 0, 1, 2, \dots$ | Discrete | $\lambda$ | $\lambda$ | $\lfloor \lambda \rfloor$ | $e^{\lambda (e^t - 1)}$ |
+| Uniform $(a, b)$ | $f(x) = \frac{1}{b-a}, \ x \in [a, b]$ | Continuous | $\frac{a+b}{2}$ | $\frac{(b-a)^2}{12}$ | Every $x \in [a, b]$ | $\frac{e^{tb} - e^{ta}}{t (b-a)}, \ t \neq 0$ |
+| Exponential $(\lambda)$ | $f(x) = \lambda e^{-\lambda x}, \ x \ge 0$ | Continuous | $\frac{1}{\lambda}$ | $\frac{1}{\lambda^2}$ | $0$ | $\frac{\lambda}{\lambda - t}, \ t < \lambda$ |
+| Gamma $(\alpha, \lambda)$ | $f(x) = \frac{\lambda^\alpha x^{\alpha-1} e^{-\lambda x}}{\Gamma(\alpha)}, \ x > 0$ | Continuous | $\frac{\alpha}{\lambda}$ | $\frac{\alpha}{\lambda^2}$ | $\frac{\alpha-1}{\lambda}, \ \alpha \ge 1$ | $\left( \frac{\lambda}{\lambda - t} \right)^\alpha, \ t < \lambda$ |
+| Beta $(\alpha, \beta)$ | $f(x) = \frac{x^{\alpha-1} (1-x)^{\beta-1}}{B(\alpha, \beta)}, \ x \in (0, 1)$ | Continuous | $\frac{\alpha}{\alpha+\beta}$ | $\frac{\alpha \beta}{(\alpha+\beta)^2 (\alpha+\beta+1)}$ | $\frac{\alpha-1}{\alpha+\beta-2}, \ \alpha, \beta > 1$ | ${}_1F_1(\alpha; \alpha+\beta; t)$ |
+| Normal $(\mu, \sigma^2)$ | $f(x) = \frac{1}{\sigma \sqrt{2\pi}} e^{-\frac{(x-\mu)^2}{2\sigma^2}}, \ x \in \mathbb{R}$ | Continuous | $\mu$ | $\sigma^2$ | $\mu$ | $e^{\mu t + \frac{\sigma^2 t^2}{2}}$ |
+
+The **mode** is the value of $k$ or $x$ where the PMF or the PDF has its maximum. Some distributions have more than one mode or no single mode.
+
+- **Bernoulli.** If $p = \frac{1}{2}$, then $0$ and $1$ are both modes.
+- **Binomial and Poisson.** If $(n+1) p$ or $\lambda$ is an integer, then $(n+1) p - 1$ or $\lambda - 1$ is also a mode.
+- **Uniform.** The PDF is constant, so every $x \in [a, b]$ is a mode.
+- **Gamma and beta.** If $\alpha < 1$ for the gamma, or $\alpha \le 1$ or $\beta \le 1$ for the beta, the formula does not apply, because the maximum of the PDF is at an end of the interval or the PDF is not bounded.
+
+The **moment generating function** (MGF) is $M(t) = E[e^{tX}]$, for the values of $t$ where this expectation is finite. Its derivatives at $t = 0$ give the moments, with $M'(0) = E[X]$ and $M''(0) = E[X^2]$. For the uniform distribution, $M(0) = 1$. For the beta distribution, the MGF is the confluent hypergeometric function.
+
+$$
+{}_1F_1(\alpha; \alpha+\beta; t) = 1 + \sum_{k=1}^{\infty} \left( \prod_{r=0}^{k-1} \frac{\alpha+r}{\alpha+\beta+r} \right) \frac{t^k}{k!}
+$$
 
 The parameters and the meaning of each distribution follow.
 

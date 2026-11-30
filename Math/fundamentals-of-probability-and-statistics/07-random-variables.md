@@ -40,7 +40,7 @@ So $X$ preserves the σ-algebra structures in the inverse direction, from the Bo
 
 A random variable does not have to be continuous. Every continuous function is measurable, but the converse is false, as the indicator function of $[0, 1]$ shows.
 
-The usual transformations in probability keep measurability. If $g : \mathbb{R} \to \mathbb{R}$ is measurable, for example continuous, then $g(X)$ is a random variable, because $(g \circ X)^{-1}(B) = X^{-1}(g^{-1}(B))$. Examples are $aX + b$, $X^2$ and $e^X$.
+The usual transformations in probability keep measurability (see 7.4).
 
 ## 7.3 Characterization of Measurability
 
@@ -59,3 +59,99 @@ $$
 $$
 
 The same steps give the converse, for example $\lbrace X \le c \rbrace = \bigcap_{n=1}^{\infty} \left\lbrace X < c + \frac{1}{n} \right\rbrace$.
+
+## 7.4 Measurable Transformations of Random Variables
+
+**Proposition (measurable transformation of random variables).** If $X : (\Omega, \Sigma, P) \to (\mathbb{R}, \mathcal{B}(\mathbb{R}))$ is a random variable and $g : \mathbb{R} \to \mathbb{R}$ is measurable with respect to $\mathcal{B}(\mathbb{R})$, that is,
+
+$$
+g^{-1}(B) \in \mathcal{B}(\mathbb{R}) \quad \forall B \in \mathcal{B}(\mathbb{R})
+$$
+
+then $g(X)$ is also a random variable. The reason is that $g^{-1}(B)$ is a Borel set, so $(g \circ X)^{-1}(B) = X^{-1}(g^{-1}(B)) \in \Sigma$.
+
+This is true in particular for every continuous $g$, because the preimage of an open set under $g$ is open, and the open sets generate $\mathcal{B}(\mathbb{R})$.
+
+**Consequence.** If $X$ is a random variable, then $X + c$, $cX$, $|X|^c$, $X^n$, $\log X$ and $e^X$ are also random variables, for all $c \in \mathbb{R}$ and $n \in \mathbb{N}$. Each one is $g(X)$ for a continuous $g$, where $g$ is defined, so $\log X$ needs $X > 0$ and $|X|^c$ with $c < 0$ needs $X \neq 0$.
+
+**Proposition (multidimensional transformation of random variables).** Let $X_1, X_2, \dots, X_k$ be random variables on the same probability space $(\Omega, \Sigma, P)$ and let $g : \mathbb{R}^k \to \mathbb{R}$ be a measurable function, that is,
+
+$$
+g^{-1}(B) \in \mathcal{B}(\mathbb{R}^k) \quad \forall B \in \mathcal{B}(\mathbb{R})
+$$
+
+Then $g(X_1, X_2, \dots, X_k)$ is also a random variable. Thus this is also true for every continuous $g$.
+
+The reason is that the vector $(X_1, X_2, \dots, X_k) : \Omega \to \mathbb{R}^k$ is measurable, because the sets $(-\infty, c_1] \times \dots \times (-\infty, c_k]$ generate $\mathcal{B}(\mathbb{R}^k)$ and their preimages $\bigcap_{i=1}^{k} \lbrace X_i \le c_i \rbrace$ are in $\Sigma$. Then the composition with $g$ is measurable, as in the one-dimensional case.
+
+**Consequence.** If $X_1, X_2, \dots, X_k$ are random variables, then the following functions are also random variables, because each one is $g(X_1, X_2, \dots, X_k)$ for a continuous $g$.
+
+$$
+\sum_{i=1}^{k} X_i, \quad \prod_{i=1}^{k} X_i, \quad \max_{i=1, \dots, k} X_i, \quad \min_{i=1, \dots, k} X_i, \quad \prod_{i=1}^{k-1} (X_{i+1} - X_i)^2
+$$
+
+## 7.5 Measurability and Limits
+
+**Proposition (measurability is preserved under limits).** If $\lbrace X_n \rbrace_{n \in \mathbb{N}}$ is a sequence of random variables on the same probability space $(\Omega, \Sigma, P)$, then the following functions are also random variables.
+
+$$
+\sup_n X_n, \quad \inf_n X_n, \quad \limsup_{n \to \infty} X_n, \quad \liminf_{n \to \infty} X_n, \quad \lim_{n \to \infty} X_n
+$$
+
+This is true if these functions are finite at every $\omega \in \Omega$, and, for $\lim X_n$, if the limit exists. A finite $X_n(\omega)$ for each $n$ is not sufficient, because $X_n = n$ gives $\sup_n X_n = \infty$.
+
+The reason uses the characterization of 7.3. For every $c \in \mathbb{R}$,
+
+$$
+\left\lbrace \sup_n X_n \le c \right\rbrace = \bigcap_{n} \lbrace X_n \le c \rbrace \in \Sigma, \qquad \left\lbrace \inf_n X_n < c \right\rbrace = \bigcup_{n} \lbrace X_n < c \rbrace \in \Sigma
+$$
+
+Then $\limsup X_n = \inf_n \sup_{m \ge n} X_m$ and $\liminf X_n = \sup_n \inf_{m \ge n} X_m$ (see [2 Sequences of Sets](02-sequences-of-sets.md)). If the limit exists, it is equal to $\limsup X_n$.
+
+This property is important for **stochastic processes**, which are sequences of random variables with a dependence structure between them.
+
+## 7.6 Induced Probability Measure
+
+The real advantage of a random variable $X$ is its associated **induced probability measure** $P_X$, also called the **distribution** of $X$. The measure $P$ acts on $(\Omega, \Sigma)$, but $P_X$ acts on $(\mathbb{R}, \mathcal{B}(\mathbb{R}))$.
+
+$$
+P_X(B) = P(X \in B) = P(\lbrace \omega \in \Omega : X(\omega) \in B \rbrace) \quad \forall B \in \mathcal{B}(\mathbb{R})
+$$
+
+For example, if $X$ is the result of a fair die, then $P_X([0, 2.5]) = P(\lbrace 1, 2 \rbrace) = \frac{1}{3}$.
+
+$P_X$ is a probability measure, because the preimage keeps disjoint unions and $P_X(\mathbb{R}) = P(\Omega) = 1$. The arrival space $(\mathbb{R}, \mathcal{B}(\mathbb{R}), P_X)$ is the **probability space induced by $X$**. $P$ and $P_X$ are closely related through $X$, but they are two different measures on different spaces.
+
+As a probability measure, $P_X$ has an associated distribution function $F_X$.
+
+$$
+F_X(x) = P_X((-\infty, x]) = P(\lbrace \omega \in \Omega : X(\omega) \le x \rbrace) = P(X \le x)
+$$
+
+$F_X$ gives $P_X$ back (see [6 Distribution Functions](06-distribution-functions.md)), so a random variable and its distribution function give the same probabilities on $\mathbb{R}$.
+
+The terms of this chain are different objects with the same value.
+
+- **$F_X$** is the cumulative distribution function (CDF) of $X$, a point function $\mathbb{R} \to [0, 1]$.
+- **$P_X$** is the induced probability measure, a set function $\mathcal{B}(\mathbb{R}) \to [0, 1]$. Here it measures the half-line $(-\infty, x] \subseteq \mathbb{R}$.
+- **$P$** is the original probability measure, a set function $\Sigma \to [0, 1]$. Here it measures the event $\lbrace X \le x \rbrace \subseteq \Omega$.
+
+## 7.7 Random Variable Associated with a Distribution Function
+
+Section 7.6 goes from a random variable $X$ to its distribution function $F_X$. The converse is also true, because every distribution function $F$ is the distribution function of a random variable.
+
+**Proposition.** On the measure space $((0, 1), \mathcal{B}(0, 1), \lambda)$, where $\lambda$ is the Lebesgue measure, the function $F^\ast$ defined by
+
+$$
+F^\ast(y) = \min \lbrace x \in \mathbb{R} : F(x) \ge y \rbrace
+$$
+
+is the random variable associated with the distribution function $F$.
+
+- **Probability space.** $\lambda((0, 1)) = 1$, so the space is a probability space with $\Omega = (0, 1)$ and $P = \lambda$.
+- **The minimum exists.** For each $y \in (0, 1)$, the set $\lbrace x : F(x) \ge y \rbrace$ is a half-line $[x_0, \infty)$, because $F$ is non-decreasing, right-continuous and has the limits $0$ and $1$. Its minimum is $x_0$.
+- **The distribution is $F$.** $F^\ast(y) \le x$ if and only if $y \le F(x)$. Thus $\lbrace F^\ast \le x \rbrace = (0, F(x)] \cap (0, 1)$ is a Borel set, so $F^\ast$ is a random variable (see 7.3), and $P(F^\ast \le x) = \lambda((0, F(x)]) = F(x)$.
+
+$F^\ast$ is the **quantile function**, or generalized inverse, of $F$. If $F$ is continuous and strictly increasing, then $F^\ast = F^{-1}$.
+
+For example, the Bernoulli $(p)$ distribution has $F(x) = 1 - p$ for $0 \le x < 1$ and $F(x) = 1$ for $x \ge 1$. $F$ has no inverse, but $F^\ast(y) = 0$ for $y \le 1 - p$ and $F^\ast(y) = 1$ for $y > 1 - p$. Thus $P(F^\ast = 1) = \lambda((1 - p, 1)) = p$.
