@@ -58,7 +58,7 @@ Sometimes we do not want the expected value of $X$, but the expected value of a 
 
 The long way is to find the distribution of $Y$ first (see [7 Random Variables](07-random-variables.md)), and then apply the definition of the expected value to $Y$.
 
-There is a shorter way, which is also called the law of the unconscious statistician. It is a consequence of the change of variables theorem, which changes the space of integration from $\Omega$ to $\mathbb{R}$ with the induced measure $P_X$.
+The shorter way is the next proposition, which is also called the law of the unconscious statistician. It is a consequence of the change of variables theorem, which changes the space of integration from $\Omega$ to $\mathbb{R}$ with the induced measure $P_X$.
 
 **Proposition (expected value of a transformation).** If $X$ is discrete, with the probabilities $p_i$ at the points $x_i$ of its support, or continuous, with the density $f(x)$, then
 
@@ -115,7 +115,7 @@ $$
 \sum_i |x_i| p_i < \infty \qquad \int_{-\infty}^{\infty} |x| f(x) dx < \infty
 $$
 
-This is the condition of the formulas in the definition of the expected value. It is necessary because a series that converges, but not absolutely, changes its sum with the order of its terms, and $E[X]$ must not depend on the order of the values $x_i$. For example, the Cauchy distribution has $\int_{-\infty}^{\infty} |x| f(x) dx = \infty$, so it has no expected value, although its density is symmetric about its center (see [6 Distribution Functions](06-distribution-functions.md)).
+This is the condition of the formulas in the definition of the expected value. It is necessary because a series that converges, but not absolutely, can change its sum when the order of its terms changes, and $E[X]$ must not depend on the order of the values $x_i$. For example, the Cauchy distribution has $\int_{-\infty}^{\infty} |x| f(x) dx = \infty$, so it has no expected value, although its density is symmetric about its center (see [6 Distribution Functions](06-distribution-functions.md)).
 
 ### 9.3.5 Triangle Inequality
 
@@ -233,8 +233,6 @@ The name of the theorem also comes from mechanics. The Huygens–Steiner theorem
 
 ## 9.5 Applications of the Expected Value
 
-The expected value gives a rule for decisions under uncertainty, first for the price of a game of chance and then, with the utility function, for a choice between lotteries.
-
 ### 9.5.1 Fair Price of a Game
 
 In a game of chance, the gain $X$ of a player is a random variable, and the player pays a price $c$ to play. The net gain is $X - c$, and $E[X - c] = E[X] - c$ by linearity and the property of constants. The game is **fair** if $E[X - c] = 0$, so the **fair price** of the game is $c = E[X]$. If the player plays many times, the average net gain approaches $E[X] - c$ by the law of large numbers. Thus the player wins on average only if $c < E[X]$, and loses on average if $c > E[X]$.
@@ -298,7 +296,7 @@ $$
 
 A positive affine transformation keeps the order, because linearity gives $E[a u(X) + b] = a E[u(X)] + b$. For example, the utilities $u(A) = 10$, $u(B) = 20$ and $v(A) = 22$, $v(B) = 42$ are equivalent in the sense of von Neumann–Morgenstern, because $v = 2u + 2$, with $22 = 2 \cdot 10 + 2$ and $42 = 2 \cdot 20 + 2$.
 
-A nonlinear transformation can change the order of two lotteries, and the St. Petersburg game is an example. For amounts of money, $u(x) = x$ and $v(x) = \ln x$ are equivalent under certainty, because the two functions are increasing, but $\ln x$ is not a positive affine transformation of $x$. With $u$, the game has an infinite expected utility, so it is better than every sure gain, which is the paradox. With $v$, its expected utility is finite.
+A nonlinear transformation can change the order of two lotteries, and the St. Petersburg game is an example. For positive amounts of money, $u(x) = x$ and $v(x) = \ln x$ are equivalent under certainty, because the two functions are increasing, but $\ln x$ is not a positive affine transformation of $x$. With $u$, the game has an infinite expected utility, so it is better than every sure gain, which is the paradox. With $v$, its expected utility is finite.
 
 $$
 E[\ln X] = \sum_{n=1}^{\infty} \ln(2^n) \left(\frac{1}{2}\right)^n = \ln 2 \sum_{n=1}^{\infty} \frac{n}{2^n} = 2 \ln 2 = \ln 4
