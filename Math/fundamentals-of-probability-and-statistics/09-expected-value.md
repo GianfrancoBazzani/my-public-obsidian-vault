@@ -218,3 +218,68 @@ $$
 The case $k = 2$ is the expression $V[X] = E[X^2] - (E[X])^2$ of the variance. For example, for the exponential distribution of 9.4.1, the third derivative of the transform also gives $\alpha_3 = \frac{6}{\lambda^3}$. Thus $\mu_2 = \frac{2}{\lambda^2} - \frac{1}{\lambda^2} = \frac{1}{\lambda^2}$ and $\mu_3 = \frac{6}{\lambda^3} - 3 \cdot \frac{1}{\lambda} \cdot \frac{2}{\lambda^2} + \frac{2}{\lambda^3} = \frac{2}{\lambda^3}$, with no integral of $(x - \mu)^k$.
 
 The name comes from mechanics. The Huygens–Steiner theorem, or parallel axis theorem, says that the moment of inertia about an axis is the moment of inertia about the center of gravity plus $M d^2$, with the distance $d$ between the two axes. With the probabilities as the masses (see 9.2.1), the same result is $E[(X - c)^2] = V[X] + (\mu - c)^2$ for each constant $c$. For $c = 0$, it is $\mu_2 = \alpha_2 - \alpha_1^2$, and it also shows that $E[(X - c)^2]$ has its minimum at $c = \mu$.
+
+## 9.5 Applications of the Expected Value
+
+In a game of chance, the gain $X$ of a player is a random variable, and the player pays a price $c$ to play. The net gain is $X - c$, and $E[X - c] = E[X] - c$ by linearity and the property of constants (see 9.3.1 and 9.3.7). The game is **fair** if $E[X - c] = 0$, so the **fair price** of the game is $c = E[X]$. If the player plays many times, the average net gain approaches $E[X] - c$ by the law of large numbers (see 9.2.2). Thus the player wins on average only if $c < E[X]$, and loses on average if $c > E[X]$.
+
+For example, a European roulette wheel has 18 red, 18 black and 1 green pocket. A bet of 1 euro on red wins 1 euro with probability $\frac{18}{37}$ and loses 1 euro with probability $\frac{19}{37}$. The expected net gain is $\frac{18}{37} - \frac{19}{37} = -\frac{1}{37} \approx -0.027$ euros for each euro, so the game is not fair, and the casino wins on average.
+
+### 9.5.1 St. Petersburg Paradox
+
+**Definition (St. Petersburg paradox).** An agent can pay an amount of money to play a game. In the game, we toss a fair coin again and again until it shows heads. If heads comes at the first toss, the agent wins $2$ euros, if it comes at the second toss, $2^2$ euros, and if it comes at toss $n$, $2^n$ euros. What is the maximum amount that the agent wants to pay to play?
+
+Let $N$ be the number of the toss with the first heads. The tosses are independent, so $P(N = n) = \left(\frac{1}{2}\right)^n$ for $n = 1, 2, \dots$, which is the geometric distribution with $p = \frac{1}{2}$ (see [6 Distribution Functions](06-distribution-functions.md)). The gain is $X = 2^N$, so
+
+$$
+E[X] = \sum_{n=1}^{\infty} 2^n \left(\frac{1}{2}\right)^n = \sum_{n=1}^{\infty} 1 = \infty
+$$
+
+Each possible toss adds 1 euro to the expected value, so $X$ has no finite expected value (see 9.3.4). Every price $c$ is less than $E[X]$, so by the rule of the fair price, the agent must accept any price, even 1 million euros. But real people pay only a small amount, because the gain is usually small. The gain is $2$ euros with probability $\frac{1}{2}$, and it is at most $8$ euros with probability $\frac{7}{8}$. A very large gain is possible, but its probability is very small. This contradiction between the expected value and the real decisions of people is the **St. Petersburg paradox**.
+
+### 9.5.2 Utility Function
+
+The St. Petersburg paradox shows that the expected value of the money is not always a good rule for a decision. A new method uses the **utility function**, which comes from a preference relation of the agent.
+
+**Preference relation.** Let $\mathcal{X}$ be a set of alternatives, for example amounts of money or bundles of goods. A **preference relation** $\preceq$ on $\mathcal{X}$ is a binary relation, where $x \preceq y$ means that the agent prefers $y$ to $x$ or is indifferent between them. In economics, the preferences are **rational**, which means that they have two properties.
+
+- **Completeness.** For all $x, y \in \mathcal{X}$, $x \preceq y$ or $y \preceq x$, so the agent can always compare two alternatives.
+- **Transitivity.** If $x \preceq y$ and $y \preceq z$, then $x \preceq z$.
+
+The pair $(\mathcal{X}, \preceq)$ contains many relations. A utility function condenses all of them in one number for each alternative.
+
+**Definition (utility function).** A **utility function** for $(\mathcal{X}, \preceq)$ is a function $u \colon \mathcal{X} \to \mathbb{R}$ such that, for all $x, y \in \mathcal{X}$,
+
+$$
+x \preceq y \iff u(x) \le u(y)
+$$
+
+A utility function exists only under certain conditions. If $\mathcal{X}$ is finite or countable, rational preferences are sufficient. If $\mathcal{X} \subseteq \mathbb{R}^n$, the preferences must also be continuous, and then Debreu's theorem gives a continuous utility function. For example, the lexicographic order on $\mathbb{R}^2$ is rational, but no utility function represents it. If the preferences are also convex, $u$ is quasi-concave, so each set $\lbrace x \in \mathcal{X} \mid u(x) \ge k \rbrace$ is convex.
+
+**Indifference curves.** Usually $u$ is defined at least on $\mathbb{R}^2$, with the quantities $x_1$ and $x_2$ of two goods. If we cut the surface of $u$ with planes parallel to the $x_1 x_2$ plane, which gives the condition $u(x_1, x_2) = k$, we get the **indifference curves**. Each curve is the set of the bundles that give the same utility $k$, so the agent is indifferent between them. In $\mathbb{R}^n$, the same cut uses hyperplanes.
+
+### 9.5.3 Expected Utility
+
+Until now, the agent chooses an alternative with certainty. But an alternative can be uncertain, if the agent gets it only with a probability. The **expected utility theory** applies the expected value to this case.
+
+**Definition (simple lottery).** Let $x_1, \dots, x_n$ be the alternatives in $\mathcal{X}$. A **simple lottery** $L$ is a probability distribution on these alternatives, which is a list of probabilities $p_1, \dots, p_n$ with $p_1 + \dots + p_n = 1$, where $p_i$ is the probability that the alternative $x_i$ occurs.
+
+**Definition (von Neumann–Morgenstern expected utility).** The **expected utility** of a lottery $L$ is the sum of the utilities of the alternatives, each one multiplied by its probability.
+
+$$
+u(L) = u(x_1) p_1 + \dots + u(x_n) p_n = \sum_{j=1}^{n} u(x_j) p_j
+$$
+
+If $X$ is the alternative that occurs, $u(L) = E[u(X)]$ is the expected value of the transformation $u(X)$ (see 9.2.3). The agent prefers the lottery with the larger expected utility. If the alternatives are amounts of money and $u(x) = x$, the expected utility is the expected value of the money, so the rule of the fair price in 9.5 is a special case.
+
+**Equivalent utility functions.** Two utility functions are equivalent if they give the same order of the alternatives. Under certainty, every strictly increasing transformation of $u$ gives an equivalent function. For example, $u(x)$, $\log u(x)$ with $u > 0$, and $e^{u(x) + 3}$ are equivalent, because $t \mapsto \log t$ and $t \mapsto e^{t + 3}$ are strictly increasing. For an expected utility, only one type of transformation keeps the order of the lotteries, which is the **positive affine transformation**, also called the positive linear transformation.
+
+**Theorem (equivalence of expected utility functions).** Let $u(L)$ and $v(L)$ be two expected utility functions on the same lotteries. Then $u$ and $v$ are equivalent if and only if
+
+$$
+v(L) = a u(L) + b, \quad a > 0
+$$
+
+A positive affine transformation keeps the order, because linearity (see 9.3.1) gives $E[a u(X) + b] = a E[u(X)] + b$. A nonlinear transformation can change the order of two lotteries. For example, with $u(x) = x$, a sure gain of $10$ and a lottery with the gains $0$ or $20$, each with probability $\frac{1}{2}$, have the same expected utility $10$. With $\sqrt{u}$, the sure gain has $\sqrt{10} \approx 3.16$, but the lottery has only $\frac{\sqrt{20}}{2} \approx 2.24$.
+
+As an example of the theorem, the utilities $u(A) = 10$, $u(B) = 20$ and $v(A) = 22$, $v(B) = 42$ are equivalent in the sense of von Neumann–Morgenstern, because $v = 2u + 2$, with $22 = 2 \cdot 10 + 2$ and $42 = 2 \cdot 20 + 2$.
