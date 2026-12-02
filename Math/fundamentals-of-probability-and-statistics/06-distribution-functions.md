@@ -240,7 +240,7 @@ $$
 The parameters and the meaning of each distribution follow.
 
 - **Bernoulli.** One trial gives a success ($k = 1$) with probability $p \in [0, 1]$ and a failure ($k = 0$) with probability $1 - p$.
-- **Binomial.** The number of successes in $n$ independent Bernoulli trials with the same $p$.
+- **Binomial.** The number of successes $k$ in $n$ independent Bernoulli trials with the same $p$, so $k$ goes from $0$ to $n$. A sequence with $k$ successes and $n - k$ failures has the probability $p^k (1-p)^{n-k}$, and $\binom{n}{k}$ counts the sequences of this type, because it is the number of ways to put the $k$ successes in the $n$ trials. For example, with $n = 3$ and $k = 2$, the sequences are SSF, SFS and FSS, so $P(2) = 3 p^2 (1-p)$.
 - **Hypergeometric.** The number of successes in $n$ draws without replacement from a population of $N$ elements, with $K$ successes in the population. If $N$ is large compared with $n$, it is approximately the binomial distribution with $p = \frac{K}{N}$.
 - **Geometric.** The number of independent Bernoulli trials until the first success, with $p \in (0, 1]$. Another convention counts the failures before the first success, with $k = 0, 1, 2, \dots$, mean $\frac{1-p}{p}$ and the same variance.
 - **Poisson.** The number of events in a fixed interval, when the events occur independently at a mean rate $\lambda > 0$. It is the limit of the binomial distribution when $n \to \infty$ and $p \to 0$ with $np = \lambda$.
