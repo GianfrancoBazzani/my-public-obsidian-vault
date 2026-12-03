@@ -74,6 +74,22 @@ where $A + x = \{a + x : a \in A\}$. In $\mathbb{R}^n$, area and volume must als
 
 The class $\mathcal{A}$ is not the power set $\mathcal{P}(\mathbb{R})$. No function can give a consistent value to every subset of $\mathbb{R}$ and also satisfy axioms a) to d) and invariance under translations. The sets that have a value are the **measurable sets**, and the other sets are **non-measurable**. The classic example of a non-measurable set is the **Vitali set** (1905).
 
+**Construction.** In $[0, 1]$, the relation $x \sim y \iff x - y \in \mathbb{Q}$ is an equivalence relation. The **Vitali set** $W$ contains exactly one representative of each equivalence class, and the axiom of choice makes this choice possible.
+
+**Proof that $W$ is non-measurable.** Consider the rational translations $W + r$, with $r \in \mathbb{Q} \cap [-1, 1]$. There are countably many of them.
+
+- **Same length.** Invariance under translations gives $\lambda(W + r) = \lambda(W)$ for each $r$.
+- **Pairwise disjoint.** If $x \in (W + r) \cap (W + s)$, then $x = w + r = w' + s$ with $w, w' \in W$, so $w - w' = s - r \in \mathbb{Q}$. Thus $w \sim w'$, so $w = w'$ and $r = s$.
+- **Bounds of the union.** Each $W + r \subseteq [-1, 2]$, because $W \subseteq [0, 1]$ and $r \in [-1, 1]$. Each $x \in [0, 1]$ has a representative $w \in W$, and $r = x - w \in \mathbb{Q} \cap [-1, 1]$, so $x \in W + r$. Thus $[0, 1] \subseteq \bigcup_r (W + r) \subseteq [-1, 2]$.
+
+Monotonicity, which follows from additivity, and σ-additivity give
+
+$$
+1 = \lambda([0, 1]) \le \sum_{r} \lambda(W + r) = \sum_{r} \lambda(W) \le \lambda([-1, 2]) = 3
+$$
+
+If $\lambda(W) > 0$, the sum is $\infty$, so the union has an infinite length, although it is contained in $[-1, 2]$. If $\lambda(W) = 0$, the sum is $0$, so the union has the length $0$, although it contains $[0, 1]$. Both cases give a contradiction, so no length $\lambda(W)$ is possible, and $W$ is non-measurable.
+
 ## 4.2 Tools for Measure Theory
 
 To assign measures to sets, which is in essence what probability does, we must answer two questions.
