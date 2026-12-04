@@ -212,6 +212,7 @@ In the table, the PMF and the PDF are $0$ outside the given values of $k$ or $x$
 | Binomial $(n, p)$ | $P(k) = \binom{n}{k} p^k (1-p)^{n-k}, \ k = 0, 1, \dots, n$ | Discrete | $np$ | $np(1-p)$ | $\lfloor (n+1) p \rfloor$ | $(1 - p + p e^t)^n$ |
 | Hypergeometric $(N, K, n)$ | $P(k) = \frac{\binom{K}{k} \binom{N-K}{n-k}}{\binom{N}{n}}, \ k = \max(0, n+K-N), \dots, \min(n, K)$ | Discrete | $n \frac{K}{N}$ | $n \frac{K}{N} \frac{N-K}{N} \frac{N-n}{N-1}$ | $\left\lfloor \frac{(n+1)(K+1)}{N+2} \right\rfloor$ | No closed form |
 | Geometric $(p)$ | $P(k) = (1-p)^{k-1} p, \ k = 1, 2, \dots$ | Discrete | $\frac{1}{p}$ | $\frac{1-p}{p^2}$ | $1$ | $\frac{p e^t}{1 - (1-p) e^t}, \ t < -\ln(1-p)$ |
+| Negative binomial $(r, p)$ | $P(k) = \binom{k-1}{r-1} p^r (1-p)^{k-r}, \ k = r, r+1, \dots$ | Discrete | $\frac{r}{p}$ | $\frac{r(1-p)}{p^2}$ | $\left\lfloor \frac{r-1}{p} \right\rfloor + 1$ | $\left( \frac{p e^t}{1 - (1-p) e^t} \right)^r, \ t < -\ln(1-p)$ |
 | Poisson $(\lambda)$ | $P(k) = \frac{\lambda^k e^{-\lambda}}{k!}, \ k = 0, 1, 2, \dots$ | Discrete | $\lambda$ | $\lambda$ | $\lfloor \lambda \rfloor$ | $e^{\lambda (e^t - 1)}$ |
 | Discrete uniform $(a, b)$ | $P(k) = \frac{1}{n}, \ k = a, a+1, \dots, b$ | Discrete | $\frac{a+b}{2}$ | $\frac{n^2 - 1}{12}$ | Every $k \in \lbrace a, \dots, b \rbrace$ | $\frac{e^{at} - e^{(b+1)t}}{n (1 - e^t)}, \ t \neq 0$ |
 | Continuous uniform $(a, b)$ | $f(x) = \frac{1}{b-a}, \ x \in [a, b]$ | Continuous | $\frac{a+b}{2}$ | $\frac{(b-a)^2}{12}$ | Every $x \in [a, b]$ | $\frac{e^{tb} - e^{ta}}{t (b-a)}, \ t \neq 0$ |
@@ -228,6 +229,7 @@ The **mode** is the value of $k$ or $x$ where the PMF or the PDF has its maximum
 
 - **Bernoulli.** If $p = \frac{1}{2}$, then $0$ and $1$ are both modes.
 - **Binomial, hypergeometric and Poisson.** If $(n+1) p$, $\frac{(n+1)(K+1)}{N+2}$ or $\lambda$ is an integer, then this value minus $1$ is also a mode.
+- **Negative binomial.** If $r > 1$, $p < 1$ and $\frac{r-1}{p}$ is an integer, then $\frac{r-1}{p}$ is also a mode.
 - **Discrete and continuous uniform.** The PMF or the PDF is constant, so every $k \in \lbrace a, \dots, b \rbrace$ or every $x \in [a, b]$ is a mode.
 - **Gamma, Weibull and beta.** If $\alpha < 1$ for the gamma, $k \le 1$ for the Weibull, or $\alpha \le 1$ or $\beta \le 1$ for the beta, the formula does not apply, because the maximum of the PDF is at an end of the interval or the PDF is not bounded.
 
@@ -243,6 +245,7 @@ The parameters and the meaning of each distribution follow.
 - **Binomial.** The number of successes $k$ in $n$ independent Bernoulli trials with the same $p$, so $k$ goes from $0$ to $n$. A sequence with $k$ successes and $n - k$ failures has the probability $p^k (1-p)^{n-k}$, and $\binom{n}{k}$ counts the sequences of this type, because it is the number of ways to put the $k$ successes in the $n$ trials. For example, with $n = 3$ and $k = 2$, the sequences are SSF, SFS and FSS, so $P(2) = 3 p^2 (1-p)$.
 - **Hypergeometric.** The number of successes in $n$ draws without replacement from a population of $N$ elements, with $K$ successes in the population. If $N$ is large compared with $n$, it is approximately the binomial distribution with $p = \frac{K}{N}$.
 - **Geometric.** The number of independent Bernoulli trials until the first success, with $p \in (0, 1]$. Another convention counts the failures before the first success, with $k = 0, 1, 2, \dots$, mean $\frac{1-p}{p}$ and the same variance.
+- **Negative binomial.** The number of independent Bernoulli trials until the $r$-th success, with $r = 1, 2, \dots$ and $p \in (0, 1]$. The last trial is the $r$-th success, so $\binom{k-1}{r-1}$ counts the ways to put the other $r - 1$ successes in the first $k - 1$ trials. It is the sum of $r$ independent geometric variables with the same $p$, and with $r = 1$, it is the geometric distribution. Another convention counts the failures before the $r$-th success, with $P(k) = \binom{k+r-1}{k} p^r (1-p)^k$ for $k = 0, 1, 2, \dots$, mean $\frac{r(1-p)}{p}$ and the same variance.
 - **Poisson.** The number of events in a fixed interval, when the events occur independently at a mean rate $\lambda > 0$. It is the limit of the binomial distribution when $n \to \infty$ and $p \to 0$ with $np = \lambda$.
 - **Discrete uniform.** The $n = b - a + 1$ integers $a, a+1, \dots, b$, with $a \le b$, have the same probability. For example, a fair die has $a = 1$ and $b = 6$.
 - **Continuous uniform.** The density is constant on $[a, b]$ with $a < b$, so the probability of an interval in $[a, b]$ is proportional to its length.

@@ -308,6 +308,18 @@ $$
 
 These formulas are true when the sums and integrals do not diverge. The function $h$ does not have to be monotone or continuous.
 
+**Expected value from the marginals.** With $h(x, y) = x$, the formulas give $E[X]$ from the marginal $p_X$ (see 8.2) or the marginal density $f_X$ (see 8.4.2).
+
+$$
+E[X] = \sum_x \sum_y x p(x, y) = \sum_x x \sum_y p(x, y) = \sum_x x p_X(x)
+$$
+
+$$
+E[X] = \int_{-\infty}^{\infty} \int_{-\infty}^{\infty} x f(x, y) dy dx = \int_{-\infty}^{\infty} x \int_{-\infty}^{\infty} f(x, y) dy dx = \int_{-\infty}^{\infty} x f_X(x) dx
+$$
+
+Both results are the definition of $E[X]$ for one random variable (see [9 Expected Value](09-expected-value.md)), so the bivariate formulas agree with it. The change of the order of the sums or integrals is correct when $E[|X|] < \infty$. The same argument with $h(x, y) = y$ gives $E[Y]$ from $p_Y$ or $f_Y$. Thus the marginals are sufficient for $E[X]$ and $E[Y]$, but $E[XY]$ needs the bivariate distribution, which the marginals do not determine (see 8.2.2), except when $X$ and $Y$ are independent.
+
 **Relation with independence.** For example, let $X$ be uniform on $(0, 1)$, and given $X = x$, let $Y$ be uniform on $(0, x)$. Then $f_X(x) = 1$ and $f(y \mid x) = \frac{1}{x}$, so $f(x, y) = \frac{1}{x}$ for $0 < y < x < 1$ (see 8.6.1). The continuous formula gives
 
 $$
@@ -317,6 +329,8 @@ E[Y] &= \int_0^1 \int_0^x y \cdot \frac{1}{x} dy dx = \int_0^1 \frac{x}{2} dx = 
 E[XY] &= \int_0^1 \int_0^x xy \cdot \frac{1}{x} dy dx = \int_0^1 \frac{x^2}{2} dx = \frac{1}{6}
 \end{aligned}
 $$
+
+$E[X] = \frac{1}{2}$ comes from the marginal $f_X(x) = 1$. The marginal $f_Y(y) = \int_y^1 \frac{1}{x} dx = -\ln y$ for $0 < y < 1$ gives the same $E[Y] = \int_0^1 -y \ln y dy = \frac{1}{4}$ as the double integral.
 
 We note that $E[X] E[Y] = \frac{1}{2} \cdot \frac{1}{4} = \frac{1}{8}$, so $E[XY] \ne E[X] E[Y]$. We will see later that this reflects the fact that $X$ and $Y$ are not independent. Here $f(y \mid x) = \frac{1}{x}$ changes with $x$, so it is not equal to $f_Y(y)$ (see 8.6).
 
