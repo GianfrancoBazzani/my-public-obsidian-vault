@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="320" viewBox="0 0 460 320" font-family="Helvetica, Arial, sans-serif" font-size="12" role="img">
+<title>Range of equilibrium prices in a market for horses with five buyers and five sellers. The demand and the supply are step functions. The two curves overlap on a vertical segment at a quantity of 3 horses, between a price of 18 and 22 dollars. At every price in this range, 3 horses are demanded and 3 horses are supplied.</title>
+<rect width="460" height="320" fill="white"/>
+<defs><marker id="ax" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#555"/></marker><marker id="mv" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#e8590c"/></marker><marker id="gs" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" fill="#495057"/></marker></defs>
+<text x="62" y="264.00" text-anchor="end">0</text>
+<line x1="70" y1="232.00" x2="435" y2="232.00" stroke="#dee2e6"/>
+<text x="62" y="236.00" text-anchor="end">4</text>
+<line x1="70" y1="204.00" x2="435" y2="204.00" stroke="#dee2e6"/>
+<text x="62" y="208.00" text-anchor="end">8</text>
+<line x1="70" y1="176.00" x2="435" y2="176.00" stroke="#dee2e6"/>
+<text x="62" y="180.00" text-anchor="end">12</text>
+<line x1="70" y1="148.00" x2="435" y2="148.00" stroke="#dee2e6"/>
+<text x="62" y="152.00" text-anchor="end">16</text>
+<line x1="70" y1="120.00" x2="435" y2="120.00" stroke="#dee2e6"/>
+<text x="62" y="124.00" text-anchor="end">20</text>
+<line x1="70" y1="92.00" x2="435" y2="92.00" stroke="#dee2e6"/>
+<text x="62" y="96.00" text-anchor="end">24</text>
+<line x1="70" y1="64.00" x2="435" y2="64.00" stroke="#dee2e6"/>
+<text x="62" y="68.00" text-anchor="end">28</text>
+<line x1="70" y1="36.00" x2="435" y2="36.00" stroke="#dee2e6"/>
+<text x="62" y="40.00" text-anchor="end">32</text>
+<line x1="70.00" y1="260" x2="70.00" y2="265" stroke="#555"/>
+<text x="70.00" y="279" text-anchor="middle">0</text>
+<line x1="136.00" y1="260" x2="136.00" y2="265" stroke="#555"/>
+<text x="136.00" y="279" text-anchor="middle">1</text>
+<line x1="202.00" y1="260" x2="202.00" y2="265" stroke="#555"/>
+<text x="202.00" y="279" text-anchor="middle">2</text>
+<line x1="268.00" y1="260" x2="268.00" y2="265" stroke="#555"/>
+<text x="268.00" y="279" text-anchor="middle">3</text>
+<line x1="334.00" y1="260" x2="334.00" y2="265" stroke="#555"/>
+<text x="334.00" y="279" text-anchor="middle">4</text>
+<line x1="400.00" y1="260" x2="400.00" y2="265" stroke="#555"/>
+<text x="400.00" y="279" text-anchor="middle">5</text>
+<line x1="70" y1="260" x2="442" y2="260" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<line x1="70" y1="260" x2="70" y2="26" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<text x="70" y="15" text-anchor="middle">Price of one horse ($)</text>
+<text x="256.00" y="308" text-anchor="middle">Quantity of horses</text>
+<path fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linejoin="round" d="M70.00,50.00 L70.00,50.00 L136.00,50.00 L136.00,78.00 L202.00,78.00 L202.00,106.00 L268.00,106.00 L268.00,148.00 L334.00,148.00 L334.00,176.00 L400.00,176.00 L400.00,260"/>
+<path fill="none" stroke="#099268" stroke-width="2.5" stroke-linejoin="round" d="M70.00,260 L70.00,190.00 L70.00,190.00 L136.00,190.00 L136.00,162.00 L202.00,162.00 L202.00,134.00 L268.00,134.00 L268.00,92.00 L334.00,92.00 L334.00,64.00 L400.00,64.00 L400.00,36.00"/>
+<line x1="268.00" y1="134.00" x2="268.00" y2="106.00" stroke="#e8590c" stroke-width="6" stroke-linecap="round"/>
+<line x1="70" y1="134.00" x2="268.00" y2="134.00" stroke="#e8590c" stroke-dasharray="4 3"/>
+<line x1="70" y1="106.00" x2="268.00" y2="106.00" stroke="#e8590c" stroke-dasharray="4 3"/>
+<rect x="274.00" y="105.00" width="118" height="32" fill="white"/>
+<text x="278.00" y="118.00" fill="#e8590c" font-weight="bold">Equilibrium prices</text>
+<text x="278.00" y="132.00" fill="#e8590c" font-weight="bold">from 18 to 22</text>
+<text x="406.00" y="256.00" fill="#1864ab" font-weight="bold" font-size="15">D</text>
+<text x="406.00" y="43.00" fill="#087f5b" font-weight="bold" font-size="15">S</text>
+</svg>
