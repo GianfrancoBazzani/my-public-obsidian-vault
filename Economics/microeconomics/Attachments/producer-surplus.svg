@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="290" viewBox="0 0 340 290" font-family="Helvetica, Arial, sans-serif" font-size="13" role="img">
+<title>Producer surplus on a supply curve. The supply curve S slopes upward. The producer surplus is the area above the supply curve and below the line of the market price P, from zero to the quantity Q that the producers sell.</title>
+<rect width="340" height="290" fill="white"/>
+<defs><marker id="ax" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#555"/></marker></defs>
+<polygon points="60.00,220.00 200.00,132.50 60.00,132.50" fill="#099268" fill-opacity="0.18"/>
+<text x="69.00" y="151.50" fill="#077353">Producer</text>
+<text x="69.00" y="167.50" fill="#077353">surplus</text>
+<line x1="60.00" y1="132.50" x2="308.00" y2="132.50" stroke="#e8590c" stroke-width="1.5"/>
+<text x="308.00" y="148.50" text-anchor="end" fill="#e8590c">Market price</text>
+<line x1="200.00" y1="132.50" x2="200.00" y2="240.00" stroke="#adb5bd" stroke-dasharray="4 3"/>
+<line x1="60.00" y1="240.00" x2="322.00" y2="240.00" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<line x1="60.00" y1="240.00" x2="60.00" y2="26.00" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<text x="60.00" y="15" text-anchor="middle">Price</text>
+<text x="191.00" y="280.00" text-anchor="middle">Quantity supplied</text>
+<text x="52.00" y="136.50" text-anchor="end">P</text>
+<text x="200.00" y="258.00" text-anchor="middle">Q</text>
+<line x1="60.00" y1="220.00" x2="300.00" y2="70.00" stroke="#099268" stroke-width="2.5" stroke-linecap="round"/>
+<text x="282.00" y="66.00" fill="#087f5b" font-weight="bold" font-size="15">S</text>
+<circle cx="200.00" cy="132.50" r="4" fill="#099268"/>
+</svg>

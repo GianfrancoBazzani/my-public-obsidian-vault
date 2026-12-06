@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="430" viewBox="0 0 640 430" font-family="Helvetica, Arial, sans-serif" font-size="13" role="img">
+<title>Discrete supply curve of one producer of beef. The curve is a step function. The butcher supplies 0 pounds at a price of 0 or 1 dollars, 10 at 2, 30 at 3, 50 at 4, 60 at 5, and 70 at 6 or more.</title>
+<rect width="640" height="430" fill="white"/>
+<defs><marker id="ax" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#555"/></marker></defs>
+<text x="82" y="364.00" text-anchor="end">0</text>
+<line x1="90" y1="320.00" x2="567.78" y2="320.00" stroke="#dee2e6"/>
+<text x="82" y="324.00" text-anchor="end">1</text>
+<line x1="90" y1="280.00" x2="567.78" y2="280.00" stroke="#dee2e6"/>
+<text x="82" y="284.00" text-anchor="end">2</text>
+<line x1="90" y1="240.00" x2="567.78" y2="240.00" stroke="#dee2e6"/>
+<text x="82" y="244.00" text-anchor="end">3</text>
+<line x1="90" y1="200.00" x2="567.78" y2="200.00" stroke="#dee2e6"/>
+<text x="82" y="204.00" text-anchor="end">4</text>
+<line x1="90" y1="160.00" x2="567.78" y2="160.00" stroke="#dee2e6"/>
+<text x="82" y="164.00" text-anchor="end">5</text>
+<line x1="90" y1="120.00" x2="567.78" y2="120.00" stroke="#dee2e6"/>
+<text x="82" y="124.00" text-anchor="end">6</text>
+<line x1="90" y1="80.00" x2="567.78" y2="80.00" stroke="#dee2e6"/>
+<text x="82" y="84.00" text-anchor="end">7</text>
+<line x1="90.00" y1="360" x2="90.00" y2="365" stroke="#555"/>
+<text x="90.00" y="380" text-anchor="middle">0</text>
+<line x1="145.56" y1="360" x2="145.56" y2="365" stroke="#555"/>
+<text x="145.56" y="380" text-anchor="middle">10</text>
+<line x1="201.11" y1="360" x2="201.11" y2="365" stroke="#555"/>
+<text x="201.11" y="380" text-anchor="middle">20</text>
+<line x1="256.67" y1="360" x2="256.67" y2="365" stroke="#555"/>
+<text x="256.67" y="380" text-anchor="middle">30</text>
+<line x1="312.22" y1="360" x2="312.22" y2="365" stroke="#555"/>
+<text x="312.22" y="380" text-anchor="middle">40</text>
+<line x1="367.78" y1="360" x2="367.78" y2="365" stroke="#555"/>
+<text x="367.78" y="380" text-anchor="middle">50</text>
+<line x1="423.33" y1="360" x2="423.33" y2="365" stroke="#555"/>
+<text x="423.33" y="380" text-anchor="middle">60</text>
+<line x1="478.89" y1="360" x2="478.89" y2="365" stroke="#555"/>
+<text x="478.89" y="380" text-anchor="middle">70</text>
+<line x1="534.44" y1="360" x2="534.44" y2="365" stroke="#555"/>
+<text x="534.44" y="380" text-anchor="middle">80</text>
+<line x1="90" y1="360" x2="600" y2="360" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<line x1="90" y1="360" x2="90" y2="22" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<text x="90" y="14" text-anchor="middle">Price of one pound ($)</text>
+<text x="340.0" y="410" text-anchor="middle">Quantity supplied (pounds per day)</text>
+<polyline fill="none" stroke="#099268" stroke-width="2.5" stroke-linejoin="miter" points="90.00,360.00 90.00,280.00 145.56,280.00 145.56,240.00 256.67,240.00 256.67,200.00 367.78,200.00 367.78,160.00 423.33,160.00 423.33,120.00 478.89,120.00 478.89,45.00"/>
+<circle cx="90.00" cy="360.00" r="4" fill="#099268"/>
+<text x="97.00" y="353.00" fill="#087f5b">$0</text>
+<circle cx="90.00" cy="320.00" r="4" fill="#099268"/>
+<text x="97.00" y="313.00" fill="#087f5b">$1</text>
+<circle cx="145.56" cy="280.00" r="4" fill="#099268"/>
+<text x="152.56" y="273.00" fill="#087f5b">$2</text>
+<circle cx="256.67" cy="240.00" r="4" fill="#099268"/>
+<text x="263.67" y="233.00" fill="#087f5b">$3</text>
+<circle cx="367.78" cy="200.00" r="4" fill="#099268"/>
+<text x="374.78" y="193.00" fill="#087f5b">$4</text>
+<circle cx="423.33" cy="160.00" r="4" fill="#099268"/>
+<text x="430.33" y="153.00" fill="#087f5b">$5</text>
+<circle cx="478.89" cy="120.00" r="4" fill="#099268"/>
+<text x="485.89" y="113.00" fill="#087f5b">$6</text>
+<circle cx="478.89" cy="80.00" r="4" fill="#099268"/>
+<text x="485.89" y="73.00" fill="#087f5b">$7</text>
+</svg>
