@@ -81,3 +81,9 @@ An owner can also give up some of his rights voluntarily and keep the others.
 - **Housing developments.** Each owner has individual property of his housing unit and shares the communal property of the grounds and the joint facilities.
 
 The word "voluntarily" is important. Barnett gives two principles for the transfer of jurisdiction, which are that consensual transfers are permitted and that all transfers require consent. To get the consent of the present holder, a person must offer something that the holder values more. Thus, each transfer takes into account the knowledge of the two parties, and the offers that people make and accept form the prices of resources.
+## References
+
+- Barnett, Randy E. 1998. *The Structure of Liberty: Justice and the Rule of Law*. Oxford University Press. Chapter 3, "Two Methods of Social Ordering," 50–62. [Oxford Academic](https://doi.org/10.1093/0198297297.001.0001).
+- Demsetz, Harold. 1967. "Toward a Theory of Property Rights." *The American Economic Review* 57 (2): 347–359. [JSTOR](https://www.jstor.org/stable/1821637).
+- Ostrom, Elinor. 2000. "Private and Common Property Rights." In *Encyclopedia of Law and Economics, Volume II: Civil Law and Economics*, edited by Boudewijn Bouckaert and Gerrit De Geest, 332–379. Edward Elgar. [Free online edition](https://hdl.handle.net/10535/74).
+- Schlager, Edella, and Elinor Ostrom. 1992. "Property-Rights Regimes and Natural Resources: A Conceptual Analysis." *Land Economics* 68 (3): 249–262. [JSTOR](https://www.jstor.org/stable/3146375).
