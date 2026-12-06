@@ -81,9 +81,28 @@ An owner can also give up some of his rights voluntarily and keep the others.
 - **Housing developments.** Each owner has individual property of his housing unit and shares the communal property of the grounds and the joint facilities.
 
 The word "voluntarily" is important. Barnett gives two principles for the transfer of jurisdiction, which are that consensual transfers are permitted and that all transfers require consent. To get the consent of the present holder, a person must offer something that the holder values more. Thus, each transfer takes into account the knowledge of the two parties, and the offers that people make and accept form the prices of resources.
+
+## How Property Rights Solve the Problem of Knowledge
+
+Decentralized property does more than give the control of each resource to the persons who have the knowledge. It also makes experiments possible. When many owners control different resources, each owner can try a different use of his resources, and he does not need the permission of the others. Thus, many experiments occur at the same time. Each person can see which experiments succeed and which fail, so all persons learn from each other. In this way, decentralized property generates new knowledge on a large scale (see [Production and Distribution](11-production-and-distribution.md)).
+
+### The Tragedy of the Anticommons
+
+This does not mean that more property rights, more decentralization, and more fragmentation are always better. Some experiments are not possible when private property is too fragmented.
+
+Michael Heller calls this problem the tragedy of the anticommons. Heller describes it as the mirror image of the tragedy of the commons, which is the open access of Ostrom. With open access, many persons can use a resource and nobody can exclude the others, so the resource is overused. In an anticommons, many persons have the right to exclude the others and nobody has an effective right of use, so the resource is underused. There are two cases.
+
+- **One object with many owners.** When several persons own the same object, or different parts of it, each owner has a veto over the plans of the others. These reciprocal vetoes can stop all experiments with the object. The example of Heller is the stores of Moscow after the end of socialism. Many stores stayed empty, because several holders had rights of exclusion over each store, while the kiosks on the street in front of them were full of goods.
+- **One experiment with many objects.** When an experiment needs many objects, the owner of each object has a veto over the experiment. For example, a person who wants to build a factory on ten small parcels of land cannot start if one of the ten owners refuses.
+
+The cause is the cost of agreement. Demsetz explains that the cost of negotiation increases with the number of persons who must agree, and that each person who refuses can block the result.
+
+For this reason, the right of alienation is fundamental. When the rights can be transferred, a person who knows a better use for an object can buy it and become its owner. He can also buy the dispersed rights and unite them in one bundle to organize an experiment. This reunification is not automatic, because each purchase has a cost and each holder must consent. Heller warns that, after an anticommons appears, the collection of the rights into a usable bundle can be brutal and slow.
+
 ## References
 
 - Barnett, Randy E. 1998. *The Structure of Liberty: Justice and the Rule of Law*. Oxford University Press. Chapter 3, "Two Methods of Social Ordering," 50–62. [Oxford Academic](https://doi.org/10.1093/0198297297.001.0001).
 - Demsetz, Harold. 1967. "Toward a Theory of Property Rights." *The American Economic Review* 57 (2): 347–359. [JSTOR](https://www.jstor.org/stable/1821637).
+- Heller, Michael A. 1998. "The Tragedy of the Anticommons: Property in the Transition from Marx to Markets." *Harvard Law Review* 111 (3): 621–688. [Free online edition](https://repository.law.umich.edu/facarticles/609/).
 - Ostrom, Elinor. 2000. "Private and Common Property Rights." In *Encyclopedia of Law and Economics, Volume II: Civil Law and Economics*, edited by Boudewijn Bouckaert and Gerrit De Geest, 332–379. Edward Elgar. [Free online edition](https://hdl.handle.net/10535/74).
 - Schlager, Edella, and Elinor Ostrom. 1992. "Property-Rights Regimes and Natural Resources: A Conceptual Analysis." *Land Economics* 68 (3): 249–262. [JSTOR](https://www.jstor.org/stable/3146375).
