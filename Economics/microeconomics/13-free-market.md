@@ -39,6 +39,18 @@ The persons who see the change do not need to know its cause. In the example of 
 
 The differences between prices are informative too. Entrepreneurs compare the price of the inputs with the price at which they can sell the output. If the output sells for more than the cost of all the inputs, with the opportunity cost of capital included, the difference is a monetary profit. A loss shows the opposite, which is that the inputs had a more valued use in a different line of production. With this comparison, entrepreneurs discover which goods to produce and which method of production to use (see [Economic Calculation](07-economic-calculation.md)).
 
+The profit is the total revenue minus the total cost. Let $p$ be the price of one unit, $c$ the average cost of one unit, and $q$ the quantity of units sold.
+
+$$
+\text{Profit} = \text{Total revenue} - \text{Total cost} = p q - c q = (p - c) q
+$$
+
+Thus an entrepreneur can increase the profit in three ways.
+
+- Increase the price.
+- Decrease the cost of production of each unit.
+- Sell more units.
+
 ### Prices Are an Incentive
 
 The possible profit drives entrepreneurs to search for opportunities before the action. The profit or the loss is the verdict after the action.
@@ -61,5 +73,6 @@ Nobody designed this channel, and nobody directs it. Hayek notes that people fou
 
 ## References
 
+- Greenlaw, Steven A., David Shapiro, and Daniel MacDonald. 2022. *Principles of Microeconomics 3e*, section 8.2. OpenStax. [Free online edition](https://openstax.org/books/principles-microeconomics-3e/pages/8-2-how-perfectly-competitive-firms-make-output-decisions).
 - Hayek, Friedrich A. 1945. "The Use of Knowledge in Society." *The American Economic Review* 35 (4): 519–530. [Free online edition](https://www.econlib.org/library/Essays/hykKnw.html).
 - Sautet, Frederic. 2010. "The Competitive Market Is a Process of Entrepreneurial Discovery." In *Handbook on Contemporary Austrian Economics*, edited by Peter J. Boettke, chapter 7. Edward Elgar.
