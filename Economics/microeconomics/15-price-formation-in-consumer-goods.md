@@ -45,7 +45,30 @@ If the price is below the equilibrium, the quantity demanded is more than the qu
 
 Thus markets tend to coordinate the plans of buyers and sellers. Each excess supply or excess demand is a signal that pushes the price toward the equilibrium price, and nobody has to plan this process (see [Free Market](13-free-market.md)). But the tastes of consumers, technology, and the other factors of demand and supply change all the time, so the equilibrium also moves. Thus the equilibrium is the direction of a tendency, and not a final state of the market.
 
+## Consumer and Producer Gains Maximization
+
+The gain from the exchange of one unit is the difference between the maximum price of the buyer and the minimum price of the seller. The price only divides this gain between them, as the consumer surplus and the producer surplus (see [Supply and Demand](14-supply-and-demand.md)). Their sum is the total surplus, also called the social surplus. On the graph, it is the area between the demand curve and the supply curve, from zero to the quantity that is exchanged. In a competitive market, the total surplus is at its maximum at the equilibrium quantity.
+
+![](Attachments/total-surplus.svg)
+
+The market gets this result without a plan. At the market price, each buyer buys only the units that are worth more to the buyer than the price, and each seller sells only the units that cost the seller less than the price. Thus the market exchanges every unit for which the maximum price of a buyer is more than the minimum price of a seller, and no other unit. The units also go to the buyers with the highest values and come from the sellers with the lowest costs. In the horse market, A1, A2, and A3 buy from B1, B2, and B3, and the total gain is (30 + 26 + 22) − (10 + 14 + 18) = 36 dollars. A fourth exchange between A4 and B4 would decrease it by 8 dollars (16 − 24), and a sale to A4 in place of A3 would decrease it by 6 dollars (22 − 16).
+
+### Quantity below Equilibrium
+
+If the quantity exchanged is less than the equilibrium quantity, some needs of consumers stay unsatisfied, although producers could satisfy them at a cost below their value. At 30 million barrels per day, consumers would pay 40 dollars for one more barrel, but producers would sell it for about 8 dollars. Each barrel from 30 to 50 million would give a gain to both sides, but nobody makes these exchanges. On the graph, the lost gains from trade are the area between the two curves from 30 to 50 million barrels per day.
+
+![](Attachments/lost-gains-from-trade.svg)
+
+### Quantity above Equilibrium
+
+If the quantity produced is more than the equilibrium quantity, some units cost more than their value to consumers. The minimum price of a producer shows the cost of the resources, which is their value in other uses (see [Opportunity Cost](06-opportunity-cost.md)). At 70 million barrels per day, the last barrel costs producers 40 dollars, but consumers would pay only about 7 dollars for it. Thus the resources for each barrel from 50 to 70 million would have more value in other uses. On the graph, the value of the lost resources is the area between the supply curve and the demand curve from 50 to 70 million barrels per day.
+
+![](Attachments/value-of-lost-resources.svg)
+
+In both cases, the decrease of the total surplus is the deadweight loss, because neither the buyers nor the sellers get it. Thus the equilibrium quantity is the only quantity at which no gain from trade is lost and no resource is wasted.
+
 ## References
 
+- Barreto, Humberto. 2009. *Intermediate Microeconomics with Excel*, section 17.2. Cambridge University Press. [Free online edition](https://socialsci.libretexts.org/Bookshelves/Economics/Microeconomics/Intermediate_Microeconomics_with_Excel_(Barreto)/17%3A_Partial_Equilibrium/17.02%3A_Consumers'_and_Producers'_Surplus).
 - Böhm-Bawerk, Eugen von. 1891. *The Positive Theory of Capital*, translated by William Smart, book IV, chapter IV. Macmillan. [Free online edition](https://www.econlib.org/library/BohmBawerk/bbPTC.html?chapter_num=29).
-- Greenlaw, Steven A., David Shapiro, and Daniel MacDonald. 2022. *Principles of Microeconomics 3e*, section 3.1. OpenStax. [Free online edition](https://openstax.org/books/principles-microeconomics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services).
+- Greenlaw, Steven A., David Shapiro, and Daniel MacDonald. 2022. *Principles of Microeconomics 3e*, sections 3.1 and 3.5. OpenStax. Free online edition of [section 3.1](https://openstax.org/books/principles-microeconomics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services) and [section 3.5](https://openstax.org/books/principles-microeconomics-3e/pages/3-5-demand-supply-and-efficiency).

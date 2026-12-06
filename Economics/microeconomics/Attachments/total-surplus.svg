@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="320" viewBox="0 0 460 320" font-family="Helvetica, Arial, sans-serif" font-size="12" role="img">
+<title>Total surplus at the equilibrium in the market for oil. The consumer surplus is the area below the demand curve D and above the equilibrium price of 20 dollars. The producer surplus is the area above the supply curve S and below the same price. Together they make the total surplus, which is the area between the two curves up to the equilibrium quantity of 50 million barrels per day.</title>
+<rect width="460" height="320" fill="white"/>
+<defs><marker id="ax" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#555"/></marker><marker id="lb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#c92a2a"/></marker></defs>
+<line x1="70.00" y1="260" x2="70.00" y2="265" stroke="#555"/>
+<text x="70.00" y="279" text-anchor="middle">0</text>
+<line x1="295.00" y1="260" x2="295.00" y2="265" stroke="#555"/>
+<text x="295.00" y="279" text-anchor="middle">50</text>
+<text x="62" y="264.00" text-anchor="end">0</text>
+<text x="62" y="190.00" text-anchor="end">20</text>
+<polygon points="151.00,52.80 154.60,56.89 158.20,61.13 161.80,65.39 165.40,69.65 169.00,73.87 172.60,78.04 176.20,82.14 179.80,86.18 183.40,90.14 187.00,94.02 190.60,97.82 194.20,101.52 197.80,105.12 201.40,108.61 205.00,112.00 208.60,115.30 212.20,118.54 215.80,121.73 219.40,124.88 223.00,128.00 226.60,131.09 230.20,134.15 233.80,137.19 237.40,140.21 241.00,143.21 244.60,146.19 248.20,149.14 251.80,152.09 255.40,155.01 259.00,157.92 262.60,160.81 266.20,163.69 269.80,166.54 273.40,169.38 277.00,172.21 280.60,175.01 284.20,177.80 287.80,180.56 291.40,183.29 295.00,186.00 151.00,186.00" fill="#1971c2" fill-opacity="0.18"/>
+<polygon points="151.00,245.20 154.60,244.27 158.20,243.39 161.80,242.54 165.40,241.69 169.00,240.85 172.60,240.01 176.20,239.16 179.80,238.30 183.40,237.43 187.00,236.55 190.60,235.66 194.20,234.74 197.80,233.80 201.40,232.85 205.00,231.86 208.60,230.84 212.20,229.79 215.80,228.70 219.40,227.56 223.00,226.36 226.60,225.09 230.20,223.72 233.80,222.25 237.40,220.72 241.00,219.13 244.60,217.48 248.20,215.75 251.80,213.93 255.40,212.03 259.00,210.03 262.60,207.94 266.20,205.75 269.80,203.48 273.40,201.14 277.00,198.72 280.60,196.25 284.20,193.74 287.80,191.18 291.40,188.60 295.00,186.00 295.00,186.00 151.00,186.00" fill="#099268" fill-opacity="0.18"/>
+<polyline fill="none" stroke="#adb5bd" stroke-dasharray="4 3" points="70.00,186.00 151.00,186.00"/>
+<polyline fill="none" stroke="#adb5bd" stroke-dasharray="4 3" points="295.00,186.00 295.00,260.00"/>
+<line x1="151" y1="186" x2="295" y2="186" stroke="#e8590c" stroke-width="1.5"/>
+<text x="160" y="160" fill="#1864ab">Consumer</text>
+<text x="160" y="174" fill="#1864ab">surplus</text>
+<text x="190" y="206" fill="#087f5b">Producer</text>
+<text x="190" y="220" fill="#087f5b">surplus</text>
+<line x1="70" y1="260" x2="442" y2="260" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<line x1="70" y1="260" x2="70" y2="26" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<text x="70" y="15" text-anchor="middle">Price of one barrel ($)</text>
+<text x="256.00" y="308" text-anchor="middle">Quantity of oil (million barrels per day)</text>
+<path fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linecap="round" d="M151.00,52.80 C160.00,62.67 181.00,89.80 205.00,112.00 C229.00,134.20 270.25,167.50 295.00,186.00 C319.75,204.50 332.50,213.13 353.50,223.00 C374.50,232.87 409.75,241.50 421.00,245.20"/>
+<path fill="none" stroke="#099268" stroke-width="2.5" stroke-linecap="round" d="M151.00,245.20 C164.50,241.50 208.00,232.87 232.00,223.00 C256.00,213.13 269.50,204.50 295.00,186.00 C320.50,167.50 364.00,133.58 385.00,112.00 C406.00,90.42 415.00,65.75 421.00,56.50"/>
+<text x="427.00" y="250.20" fill="#1864ab" font-weight="bold" font-size="15">D</text>
+<text x="427.00" y="61.50" fill="#087f5b" font-weight="bold" font-size="15">S</text>
+<circle cx="295.00" cy="186.00" r="4.5" fill="#212529"/>
+<text x="299.00" y="206.00" fill="#212529" font-weight="bold">E</text>
+</svg>

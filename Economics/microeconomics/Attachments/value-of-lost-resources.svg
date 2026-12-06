@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="320" viewBox="0 0 460 320" font-family="Helvetica, Arial, sans-serif" font-size="12" role="img">
+<title>Value of lost resources in the market for oil. Producers make 70 million barrels per day. The last barrel costs producers 40 dollars, but consumers would pay only about 7 dollars for it. The shaded area between the supply curve S and the demand curve D, from the equilibrium quantity of 50 to 70 million barrels per day, is the value of the resources that are lost.</title>
+<rect width="460" height="320" fill="white"/>
+<defs><marker id="ax" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#555"/></marker><marker id="lb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#c92a2a"/></marker></defs>
+<line x1="70.00" y1="260" x2="70.00" y2="265" stroke="#555"/>
+<text x="70.00" y="279" text-anchor="middle">0</text>
+<line x1="295.00" y1="260" x2="295.00" y2="265" stroke="#555"/>
+<text x="295.00" y="279" text-anchor="middle">50</text>
+<line x1="385.00" y1="260" x2="385.00" y2="265" stroke="#555"/>
+<text x="385.00" y="279" text-anchor="middle" font-weight="bold">70</text>
+<text x="62" y="264.00" text-anchor="end">0</text>
+<text x="62" y="238.10" text-anchor="end">7</text>
+<text x="62" y="190.00" text-anchor="end">20</text>
+<text x="62" y="116.00" text-anchor="end">40</text>
+<polygon points="295.00,186.00 297.25,184.36 299.50,182.71 301.75,181.05 304.00,179.38 306.25,177.70 308.50,176.02 310.75,174.32 313.00,172.62 315.25,170.90 317.50,169.18 319.75,167.45 322.00,165.72 324.25,163.97 326.50,162.22 328.75,160.46 331.00,158.69 333.25,156.91 335.50,155.12 337.75,153.32 340.00,151.52 342.25,149.70 344.50,147.87 346.75,146.04 349.00,144.19 351.25,142.33 353.50,140.45 355.75,138.57 358.00,136.67 360.25,134.75 362.50,132.82 364.75,130.86 367.00,128.89 369.25,126.90 371.50,124.88 373.75,122.83 376.00,120.76 378.25,118.64 380.50,116.48 382.75,114.27 385.00,112.00 385.00,234.61 382.75,233.90 380.50,233.19 378.25,232.46 376.00,231.71 373.75,230.95 371.50,230.17 369.25,229.38 367.00,228.56 364.75,227.72 362.50,226.85 360.25,225.94 358.00,225.01 355.75,224.03 353.50,223.00 351.25,221.93 349.00,220.84 346.75,219.73 344.50,218.58 342.25,217.41 340.00,216.21 337.75,214.98 335.50,213.71 333.25,212.40 331.00,211.06 328.75,209.69 326.50,208.27 324.25,206.83 322.00,205.35 319.75,203.85 317.50,202.31 315.25,200.75 313.00,199.17 310.75,197.57 308.50,195.95 306.25,194.32 304.00,192.67 301.75,191.02 299.50,189.35 297.25,187.68 295.00,186.00" fill="#e03131" fill-opacity="0.22"/>
+<polyline fill="none" stroke="#adb5bd" stroke-dasharray="4 3" points="70.00,112.00 385.00,112.00"/>
+<polyline fill="none" stroke="#adb5bd" stroke-dasharray="4 3" points="70.00,234.61 385.00,234.61 385.00,260.00"/>
+<polyline fill="none" stroke="#adb5bd" stroke-dasharray="4 3" points="70.00,186.00 295.00,186.00 295.00,260.00"/>
+<text x="396" y="156" fill="#c92a2a">Value of</text>
+<text x="396" y="170" fill="#c92a2a">lost</text>
+<text x="396" y="184" fill="#c92a2a">resources</text>
+<line x1="392" y1="166" x2="358.00" y2="180.84" stroke="#c92a2a" stroke-width="1.5" marker-end="url(#lb)"/>
+<line x1="70" y1="260" x2="442" y2="260" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<line x1="70" y1="260" x2="70" y2="26" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<text x="70" y="15" text-anchor="middle">Price of one barrel ($)</text>
+<text x="256.00" y="308" text-anchor="middle">Quantity of oil (million barrels per day)</text>
+<path fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linecap="round" d="M151.00,52.80 C160.00,62.67 181.00,89.80 205.00,112.00 C229.00,134.20 270.25,167.50 295.00,186.00 C319.75,204.50 332.50,213.13 353.50,223.00 C374.50,232.87 409.75,241.50 421.00,245.20"/>
+<path fill="none" stroke="#099268" stroke-width="2.5" stroke-linecap="round" d="M151.00,245.20 C164.50,241.50 208.00,232.87 232.00,223.00 C256.00,213.13 269.50,204.50 295.00,186.00 C320.50,167.50 364.00,133.58 385.00,112.00 C406.00,90.42 415.00,65.75 421.00,56.50"/>
+<text x="427.00" y="250.20" fill="#1864ab" font-weight="bold" font-size="15">D</text>
+<text x="427.00" y="61.50" fill="#087f5b" font-weight="bold" font-size="15">S</text>
+<circle cx="385.00" cy="234.61" r="4.5" fill="#212529"/>
+<circle cx="385.00" cy="112.00" r="4.5" fill="#212529"/>
+<circle cx="295.00" cy="186.00" r="4.5" fill="#868e96"/>
+<text x="299.00" y="206.00" fill="#868e96" font-weight="bold">E</text>
+</svg>
