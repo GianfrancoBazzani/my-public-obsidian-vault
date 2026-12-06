@@ -48,13 +48,13 @@ At each price, the quantity demanded in the market is the sum of the quantities 
 
 The law of demand does not say that the demand changes when the price changes. It says that the quantity demanded changes. Consumers compare the new price with their value of the marginal unit, which is a movement along the demand curve.
 
-The demand changes when a different factor changes the quantity demanded at each price. The demand then increases or decreases, which is a shift of the full curve. There are five such factors.
+The demand changes when a different factor changes the quantity demanded at each price. The demand then increases or decreases, which is a shift of the full curve.
 
-1. **Number of consumers.** The demand increases when more consumers come into the market.
-2. **Tastes and preferences.** The demand increases when consumers give more value to the good.
-3. **Income.** The demand for most goods increases when the income of the consumers increases.
-4. **Price of a substitute good or a complementary good.** The demand increases when the price of a substitute (a good for the same need) increases. It decreases when the price of a complement (a good that consumers use together with it) increases.
-5. **Expected price.** The demand increases now when consumers expect a higher price in the future.
+- **Number of consumers.** The demand increases when more consumers come into the market.
+- **Tastes and preferences.** The demand increases when consumers give more value to the good.
+- **Income.** The demand for most goods increases when the income of the consumers increases.
+- **Price of a substitute good or a complementary good.** The demand increases when the price of a substitute (a good for the same need) increases. It decreases when the price of a complement (a good that consumers use together with it) increases.
+- **Expected price.** The demand increases now when consumers expect a higher price in the future.
 
 ### Consumer Surplus
 
@@ -108,13 +108,14 @@ At each price, the quantity supplied in the market is the sum of the quantities 
 
 The law of supply does not say that the supply changes when the price changes. It says that the quantity supplied changes. Producers compare the new price with their value of the marginal unit, which is a movement along the supply curve.
 
-The supply changes when a different factor changes the quantity supplied at each price. The supply then increases or decreases, which is a shift of the full curve. There are five such factors.
+The supply changes when a different factor changes the quantity supplied at each price. The supply then increases or decreases, which is a shift of the full curve.
 
-1. **Number of producers.** The supply increases when more producers come into the market.
-2. **Technology.** The supply increases when a new technology decreases the cost of production.
-3. **Prices of the factors of production.** The supply decreases when labor, raw materials, or other factors become more expensive.
-4. **Price of a related good.** The supply decreases when the price of a different good that producers can make with the same factors increases.
-5. **Expected price.** The supply decreases now when producers expect a higher price in the future.
+- **Number of producers.** The supply increases when more producers come into the market.
+- **Price of an alternative good.** The supply decreases when the price of an alternative good (a different good that producers can make with the same factors) increases.
+- **Expected price.** The supply decreases now when producers expect a higher price in the future.
+- **Prices of the factors of production.** The supply decreases when labor, raw materials, or other factors become more expensive.
+- **Technology.** The supply increases when a new technology decreases the cost of production.
+- **Taxes and subsidies.** The supply decreases when a tax increases the cost of production. It increases when a subsidy decreases this cost.
 
 ### Producer Surplus
 
