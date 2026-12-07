@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="320" viewBox="0 0 500 320" font-family="Helvetica, Arial, sans-serif" font-size="12" role="img">
+<title>The time market of one person. The vertical axis gives the interest rate on the market, and the horizontal axis gives the net lending of the person, with lending to the right of zero and borrowing to the left. The curve crosses zero at 5 percent, which is the personal discount rate, so at this interest rate the person neither lends nor borrows. At 7 percent, the person lends 2,000 dollars, and at 3 percent, the person borrows 2,000 dollars.</title>
+<rect width="500" height="320" fill="white"/>
+<defs><marker id="ax" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#555"/></marker></defs>
+<line x1="110.00" y1="260" x2="110.00" y2="265" stroke="#555"/>
+<text x="110.00" y="279" text-anchor="middle">−4,000</text>
+<line x1="190.00" y1="260" x2="190.00" y2="265" stroke="#555"/>
+<text x="190.00" y="279" text-anchor="middle">−2,000</text>
+<line x1="270.00" y1="260" x2="270.00" y2="265" stroke="#555"/>
+<text x="270.00" y="279" text-anchor="middle">0</text>
+<line x1="350.00" y1="260" x2="350.00" y2="265" stroke="#555"/>
+<text x="350.00" y="279" text-anchor="middle">2,000</text>
+<line x1="430.00" y1="260" x2="430.00" y2="265" stroke="#555"/>
+<text x="430.00" y="279" text-anchor="middle">4,000</text>
+<text x="62" y="264.00" text-anchor="end">0</text>
+<text x="62" y="198.00" text-anchor="end">3</text>
+<text x="62" y="154.00" text-anchor="end">5</text>
+<text x="62" y="110.00" text-anchor="end">7</text>
+<line x1="270.00" y1="260" x2="270.00" y2="36" stroke="#ced4da" stroke-width="1"/>
+<polyline fill="none" stroke="#adb5bd" stroke-dasharray="4 3" points="70,150.00 270.00,150.00"/>
+<polyline fill="none" stroke="#adb5bd" stroke-dasharray="4 3" points="70,106.00 350.00,106.00 350.00,260"/>
+<polyline fill="none" stroke="#adb5bd" stroke-dasharray="4 3" points="70,194.00 190.00,194.00 190.00,260"/>
+<line x1="70" y1="260" x2="482" y2="260" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<line x1="70" y1="260" x2="70" y2="26" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<text x="70" y="15" text-anchor="middle">Interest rate (%)</text>
+<text x="270" y="308" text-anchor="middle">Net lending of the person (dollars)</text>
+<text x="190.00" y="44" text-anchor="middle" fill="#868e96" font-weight="bold">Borrows</text>
+<text x="350.00" y="44" text-anchor="middle" fill="#868e96" font-weight="bold">Lends</text>
+<path fill="none" stroke="#7048e8" stroke-width="2.5" stroke-linecap="round" d="M90.00,232.50 L92.00,232.05 L94.00,231.59 L96.00,231.12 L98.00,230.63 L100.00,230.13 L102.00,229.62 L104.00,229.10 L106.00,228.56 L108.00,228.01 L110.00,227.44 L112.00,226.86 L114.00,226.27 L116.00,225.66 L118.00,225.05 L120.00,224.41 L122.00,223.77 L124.00,223.11 L126.00,222.44 L128.00,221.76 L130.00,221.06 L132.00,220.35 L134.00,219.63 L136.00,218.89 L138.00,218.14 L140.00,217.38 L142.00,216.60 L144.00,215.81 L146.00,215.01 L148.00,214.19 L150.00,213.36 L152.00,212.52 L154.00,211.66 L156.00,210.79 L158.00,209.91 L160.00,209.01 L162.00,208.11 L164.00,207.18 L166.00,206.25 L168.00,205.30 L170.00,204.34 L172.00,203.37 L174.00,202.38 L176.00,201.38 L178.00,200.36 L180.00,199.34 L182.00,198.29 L184.00,197.24 L186.00,196.17 L188.00,195.09 L190.00,194.00 L192.00,192.90 L194.00,191.80 L196.00,190.70 L198.00,189.60 L200.00,188.50 L202.00,187.40 L204.00,186.30 L206.00,185.20 L208.00,184.10 L210.00,183.00 L212.00,181.90 L214.00,180.80 L216.00,179.70 L218.00,178.60 L220.00,177.50 L222.00,176.40 L224.00,175.30 L226.00,174.20 L228.00,173.10 L230.00,172.00 L232.00,170.90 L234.00,169.80 L236.00,168.70 L238.00,167.60 L240.00,166.50 L242.00,165.40 L244.00,164.30 L246.00,163.20 L248.00,162.10 L250.00,161.00 L252.00,159.90 L254.00,158.80 L256.00,157.70 L258.00,156.60 L260.00,155.50 L262.00,154.40 L264.00,153.30 L266.00,152.20 L268.00,151.10 L270.00,150.00 L272.00,148.90 L274.00,147.80 L276.00,146.70 L278.00,145.60 L280.00,144.50 L282.00,143.40 L284.00,142.30 L286.00,141.20 L288.00,140.10 L290.00,139.00 L292.00,137.90 L294.00,136.80 L296.00,135.70 L298.00,134.60 L300.00,133.50 L302.00,132.40 L304.00,131.30 L306.00,130.20 L308.00,129.10 L310.00,128.00 L312.00,126.90 L314.00,125.80 L316.00,124.70 L318.00,123.60 L320.00,122.50 L322.00,121.40 L324.00,120.30 L326.00,119.20 L328.00,118.10 L330.00,117.00 L332.00,115.90 L334.00,114.80 L336.00,113.70 L338.00,112.60 L340.00,111.50 L342.00,110.40 L344.00,109.30 L346.00,108.20 L348.00,107.10 L350.00,106.00 L352.00,104.82 L354.00,103.47 L356.00,101.96 L358.00,100.28 L360.00,98.44 L362.00,96.43 L364.00,94.26 L366.00,91.92 L368.00,89.42 L370.00,86.75 L372.00,83.92 L374.00,80.92 L376.00,77.76 L378.00,74.43 L380.00,70.94 L382.00,67.28 L384.00,63.46" stroke-linejoin="round"/>
+<text x="362.00" y="154.00" fill="#099268" font-weight="bold">Supply of loans</text>
+<text x="96" y="168.00" fill="#1971c2" font-weight="bold">Demand for loans</text>
+<circle cx="270.00" cy="150.00" r="4.5" fill="#212529"/>
+<circle cx="350.00" cy="106.00" r="4" fill="#7048e8"/>
+<circle cx="190.00" cy="194.00" r="4" fill="#7048e8"/>
+</svg>

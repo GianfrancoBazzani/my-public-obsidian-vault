@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="320" viewBox="0 0 500 320" font-family="Helvetica, Arial, sans-serif" font-size="13" role="img">
+<title>The market for loanable funds. The supply of loanable funds S slopes upward and the demand for loanable funds D slopes downward. They cross at the equilibrium E, at the interest rate i1 and the quantity Q1. When time preference falls, people save and lend more at each interest rate, so the supply moves to the right, from S to S′. The new equilibrium E′ has a lower interest rate i2 and a larger quantity Q2.</title>
+<rect width="500" height="320" fill="white"/>
+<defs><marker id="ax" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#555"/></marker><marker id="mv" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#e8590c"/></marker></defs>
+<polyline fill="none" stroke="#adb5bd" stroke-dasharray="4 3" points="70,150.00 290.00,150.00 290.00,260"/>
+<polyline fill="none" stroke="#adb5bd" stroke-dasharray="4 3" points="70,170.00 330.00,170.00 330.00,260"/>
+<line x1="70" y1="260" x2="482" y2="260" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<line x1="70" y1="260" x2="70" y2="26" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<text x="70" y="15" text-anchor="middle">Interest rate</text>
+<text x="270" y="300" text-anchor="middle">Quantity of loanable funds</text>
+<text x="62" y="154.00" text-anchor="end">i<tspan dy="3" font-size="10">1</tspan></text>
+<text x="62" y="174.00" text-anchor="end">i<tspan dy="3" font-size="10">2</tspan></text>
+<text x="290.00" y="278" text-anchor="middle">Q<tspan dy="3" font-size="10">1</tspan></text>
+<text x="330.00" y="278" text-anchor="middle">Q<tspan dy="3" font-size="10">2</tspan></text>
+<line x1="110" y1="60.00" x2="430" y2="220.00" stroke="#1971c2" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="110" y1="240.00" x2="390" y2="100.00" stroke="#099268" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="190" y1="240.00" x2="470" y2="100.00" stroke="#099268" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="7 4"/>
+<text x="436" y="225.00" fill="#1864ab" font-weight="bold" font-size="15">D</text>
+<text x="386" y="92.00" fill="#087f5b" font-weight="bold" font-size="15">S</text>
+<text x="464" y="92.00" fill="#087f5b" font-weight="bold" font-size="15">S′</text>
+<line x1="357" y1="120" x2="423" y2="120" stroke="#e8590c" stroke-width="2" marker-end="url(#mv)"/>
+<circle cx="290.00" cy="150.00" r="4.5" fill="#212529"/>
+<circle cx="330.00" cy="170.00" r="4.5" fill="#212529"/>
+<text x="290.00" y="140.00" text-anchor="middle" fill="#212529" font-weight="bold">E</text>
+<text x="330.00" y="160.00" text-anchor="middle" fill="#212529" font-weight="bold">E′</text>
+</svg>
