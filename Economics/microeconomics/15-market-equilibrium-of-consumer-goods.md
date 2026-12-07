@@ -1,4 +1,4 @@
-# Price Formation in Consumer Goods
+# Market Equilibrium of Consumer Goods
 
 ## Equilibrium in a Competitive Market
 
