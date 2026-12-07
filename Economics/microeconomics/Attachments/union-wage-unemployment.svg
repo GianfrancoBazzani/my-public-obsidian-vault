@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="320" viewBox="0 0 500 320" font-family="Helvetica, Arial, sans-serif" font-size="12" role="img">
+<title>A labor market with a union wage above the market wage. At the market wage, the quantity of labor demanded and supplied is equal at the equilibrium E. At the union wage, employers demand only Qd units of labor, but workers supply Qs units, so the difference between Qs and Qd is the unemployment, which is an excess supply of labor. A shaded area between the two curves, from Qd to Q*, shows the deadweight loss of the exchanges of labor that do not happen.</title>
+<rect width="500" height="320" fill="white"/>
+<defs><marker id="ax" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#555"/></marker><marker id="gs" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1 L10,5 L0,9 z" fill="#495057"/></marker></defs>
+<g transform="translate(40,0)">
+<line x1="205.00" y1="260" x2="205.00" y2="265" stroke="#555"/>
+<text x="205.00" y="279" text-anchor="middle">Qd</text>
+<line x1="295.00" y1="260" x2="295.00" y2="265" stroke="#555"/>
+<text x="295.00" y="279" text-anchor="middle">Q*</text>
+<line x1="385.00" y1="260" x2="385.00" y2="265" stroke="#555"/>
+<text x="385.00" y="279" text-anchor="middle">Qs</text>
+<text x="62" y="190.00" text-anchor="end">Market wage</text>
+<text x="62" y="116.00" text-anchor="end" fill="#c92a2a" font-weight="bold">Union wage</text>
+<polyline fill="none" stroke="#adb5bd" stroke-dasharray="4 3" points="70,186.00 295.00,186.00 295.00,260"/>
+<line x1="205.00" y1="112.00" x2="205.00" y2="260" stroke="#adb5bd" stroke-dasharray="4 3"/>
+<line x1="385.00" y1="112.00" x2="385.00" y2="260" stroke="#adb5bd" stroke-dasharray="4 3"/>
+<polygon points="205,112 210.7,117.2 216.9,122.7 223.4,128.4 230.3,134.3 237.5,140.3 244.8,146.4 252.2,152.4 259.5,158.4 266.8,164.2 273.9,169.8 280.7,175.1 287.1,180.0 295,186 289.5,190.0 284.3,193.7 279.4,197.1 274.7,200.3 270.2,203.2 265.8,206.0 261.5,208.6 257.2,211.0 252.8,213.4 248.4,215.7 243.8,217.9 238.9,220.1 232,223 226.3,225.2 220.1,227.3 213.4,229.4 205,231.9" fill="#ffc078" fill-opacity="0.55" stroke="none"/>
+<line x1="70" y1="112.00" x2="430" y2="112.00" stroke="#c92a2a" stroke-width="2"/>
+<line x1="70" y1="260" x2="442" y2="260" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<line x1="70" y1="260" x2="70" y2="26" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<text x="70" y="15" text-anchor="middle">Wage</text>
+<text x="256.00" y="308" text-anchor="middle">Quantity of labor</text>
+<path fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linecap="round" d="M151.00,52.80 C160.00,62.67 181.00,89.80 205.00,112.00 C229.00,134.20 270.25,167.50 295.00,186.00 C319.75,204.50 332.50,213.13 353.50,223.00 C374.50,232.87 409.75,241.50 421.00,245.20"/>
+<path fill="none" stroke="#099268" stroke-width="2.5" stroke-linecap="round" d="M151.00,245.20 C164.50,241.50 208.00,232.87 232.00,223.00 C256.00,213.13 269.50,204.50 295.00,186.00 C320.50,167.50 364.00,133.58 385.00,112.00 C406.00,90.42 415.00,65.75 421.00,56.50"/>
+<text x="427.00" y="250.20" fill="#1864ab" font-weight="bold" font-size="15">D</text>
+<text x="427.00" y="61.50" fill="#087f5b" font-weight="bold" font-size="15">S</text>
+<line x1="211.00" y1="98.00" x2="379.00" y2="98.00" stroke="#495057" stroke-width="1.5" marker-start="url(#gs)" marker-end="url(#gs)"/>
+<text x="295.00" y="78.00" text-anchor="middle" fill="#212529" font-weight="bold">Unemployment</text>
+<text x="295.00" y="92.00" text-anchor="middle" fill="#212529">(excess supply of labor)</text>
+<text x="230.00" y="178.00" text-anchor="middle" fill="#a34d00" font-weight="bold" font-size="11">Deadweight</text>
+<text x="230.00" y="191.00" text-anchor="middle" fill="#a34d00" font-weight="bold" font-size="11">loss</text>
+<circle cx="205.00" cy="112.00" r="4" fill="#c92a2a"/>
+<circle cx="385.00" cy="112.00" r="4" fill="#c92a2a"/>
+<circle cx="295.00" cy="186.00" r="4.5" fill="#212529"/>
+<text x="299.00" y="206.00" fill="#212529" font-weight="bold">E</text>
+</g>
+</svg>

@@ -1,4 +1,4 @@
-# Price Formation of Production Goods and Interest Rates
+# Price Formation of Production Goods
 
 ## Markets in the Economy
 
@@ -81,10 +81,40 @@ The theory of marginal productivity shows that this law is wrong. Wages do not d
 
 Real wages in many countries have increased since the industrial revolution, and this fact contradicts the law. A worker in a society with capital earns much more than the minimum for subsistence.
 
+### Two Ways to Increase Wages
+
+1. **Higher productivity.** More capital goods, better technology, and more skills make each hour of labor produce more, so its marginal productivity increases. Employers compete for this more productive labor, so the wage rises with its upper limit. This is the only way to increase the real wages of all the workers in the long run.
+2. **Restriction of the supply of labor.** A labor union restricts the number of workers who can sell their labor in a sector, for example with a closed membership. Thus it can negotiate a wage above the market wage for its members.
+
+![](Attachments/union-wage-unemployment.svg)
+
+The union wage has four consequences.
+
+- **Restriction of the quantity of labor.** Employers buy labor only while its marginal productivity, which decreases with each new worker, is higher than the wage. Thus at the union wage they buy Qd instead of Q*, so they make fewer goods, which consumers buy at higher prices.
+- **Unemployment.** At the union wage, workers supply Qs, so the excess supply of labor from Qd to Qs is unemployment. In a free market, the competition of the unemployed workers would decrease the wage to the market wage at E. The excluded workers stay unemployed or go to other sectors, where more workers compete, so wages there fall.
+- **Inefficient allocation of resources.** The workers who go to other sectors have a lower marginal productivity there, so labor does not go to the uses that consumers value most. Between Qd and Q*, the marginal productivity of labor is higher than the lowest wage that the workers accept, so each exchange would give a gain to both parties. These exchanges do not happen, and the lost gains are a deadweight loss (see [Market Equilibrium of Consumer Goods](15-market-equilibrium-of-consumer-goods.md)).
+- **Black market of labor.** Excluded workers and employers can still exchange labor below the union wage and share these gains, outside the rules of the union and of the law.
+
+### Differences in Wages
+
+There is no general wage of labor, because labor differs in quality and each kind of labor has its own market. The upper limit of each wage, which is the marginal productivity, differs between workers for three reasons.
+
+- **Abilities.** Workers have different innate abilities, which no training can give, and different acquired skills, knowledge, and experience.
+- **Capital.** A worker in a country with more capital per worker earns more than a worker with the same abilities in a country with less capital.
+- **Demand of consumers.** The same ability earns a high wage only when consumers value its product highly, so a high wage does not measure the merit of the worker.
+
+The lower limit, which is the lowest wage that workers accept, differs between jobs for two reasons.
+
+- **Conditions of the job.** Workers compare jobs not only by the wage but also by the disutility, the conditions, and the place of the work. Thus a job that is dangerous, unpleasant, far from home, or in a place where life costs more must pay more to attract workers, and a pleasant job can pay less. These differences are compensating differences.
+- **Training.** A worker pays for his training with money, effort, and the wages that he does not earn during it, so the jobs that need a long training must pay more. This investment is speculative, because the demand for the skill can fall before the worker recovers its cost.
+
+If two jobs need the same abilities and have the same conditions, workers leave the job with the lower wage for the job with the higher wage. Thus the wages of labor of the same quality in the same conditions tend to be equal in the whole market. This adjustment is slow, because workers need time and money to train, to move, and to find information about other jobs, and laws that limit migration stop it between countries.
+
 ## References
 
-- Ammous, Saifedean. 2023. *Principles of Economics*, chapters 4, 11, and 14. The Saif House. [Free online edition](https://academy.saifedean.com/wp-content/uploads/woocommerce_uploads/2023/03/Ammous-Principles-of-Economics-tmtlgu.pdf).
+- Ammous, Saifedean. 2023. *Principles of Economics*, chapters 1, 4, 11, and 14. The Saif House. [Free online edition](https://academy.saifedean.com/wp-content/uploads/woocommerce_uploads/2023/03/Ammous-Principles-of-Economics-tmtlgu.pdf).
 - Mises, Ludwig von. 1949. *Human Action: A Treatise on Economics*, chapters XVI, XIX, and XXI. Yale University Press. [Free online edition](https://mises.org/library/book/human-action).
+- Wikipedia. "Compensating Differential." [Online](https://en.wikipedia.org/wiki/Compensating_differential).
 - Wikipedia. "Derived Demand." [Online](https://en.wikipedia.org/wiki/Derived_demand).
 - Wikipedia. "Iron Law of Wages." [Online](https://en.wikipedia.org/wiki/Iron_law_of_wages).
 - Wikipedia. "Marginal Product." [Online](https://en.wikipedia.org/wiki/Marginal_product).
