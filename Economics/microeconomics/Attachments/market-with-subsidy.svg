@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="320" viewBox="0 0 460 320" font-family="Helvetica, Arial, sans-serif" font-size="12" role="img">
+<title>A market with a subsidy s per unit. The quantity rises from Q* to Qs. Buyers pay Pb (point b) and sellers receive Ps (point d), and the segment db is the subsidy wedge, equal to s. The area between P* and Pb, up to the demand curve, is the gain of the buyers. The area between Ps and P*, up to the supply curve, is the gain of the sellers. The rectangle between the two prices, up to Qs, is the cost of the subsidy for the state. It is equal to the two gains plus the triangle adb between the two curves, from Q* to Qs, which is the deadweight loss.</title>
+<rect width="460" height="320" fill="white"/>
+
+<defs><marker id="ax" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#555"/></marker><marker id="lb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#c92a2a"/></marker><marker id="lk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#212529"/></marker></defs>
+<polygon points="70.00,136.50 325.00,136.50 240.00,162.50 70.00,162.50" fill="#099268" fill-opacity="0.18"/>
+<polygon points="70.00,162.50 240.00,162.50 325.00,201.50 70.00,201.50" fill="#1971c2" fill-opacity="0.18"/>
+<polygon points="240.00,162.50 325.00,136.50 325.00,201.50" fill="#e03131" fill-opacity="0.22"/>
+<polyline fill="none" stroke="#adb5bd" stroke-dasharray="4 3" points="70.00,162.50 240.00,162.50 240.00,260.00"/>
+<polyline fill="none" stroke="#adb5bd" stroke-dasharray="4 3" points="325.00,201.50 325.00,260.00"/>
+<rect x="70" y="136.50" width="255.00" height="65.00" fill="none" stroke="#7048e8" stroke-width="1.5" stroke-dasharray="6 3"/>
+<line x1="240.00" y1="260" x2="240.00" y2="265" stroke="#555"/>
+<text x="240.00" y="279" text-anchor="middle" font-style="italic">Q<tspan font-size="13" dy="-1">*</tspan></text>
+<line x1="325.00" y1="260" x2="325.00" y2="265" stroke="#555"/>
+<text x="325.00" y="279" text-anchor="middle" font-weight="bold" font-style="italic">Q<tspan font-size="9" dy="3">s</tspan></text>
+<text x="62" y="140.5" text-anchor="end" font-style="italic">P<tspan font-size="9" dy="3">s</tspan></text>
+<text x="62" y="166.5" text-anchor="end" font-style="italic">P<tspan font-size="13" dy="-1">*</tspan></text>
+<text x="62" y="205.5" text-anchor="end" font-style="italic">P<tspan font-size="9" dy="3">b</tspan></text>
+<text x="76" y="154" fill="#087f5b">Gain of the sellers</text>
+<text x="76" y="177" fill="#1864ab">Gain of the buyers</text>
+<text x="80" y="226" fill="#5f3dc4">Cost of the subsidy</text>
+<text x="80" y="240" fill="#5f3dc4">(the three areas)</text>
+<text x="268" y="88" fill="#c92a2a" text-anchor="middle">Deadweight loss</text>
+<line x1="272" y1="94" x2="298" y2="160" stroke="#c92a2a" stroke-width="1.5" marker-end="url(#lb)"/>
+<text x="352" y="173.0" fill="#212529">Subsidy (<tspan font-style="italic">s</tspan>)</text>
+<line x1="349" y1="169.0" x2="330" y2="169.0" stroke="#212529" stroke-width="1.2" marker-end="url(#lk)"/>
+<line x1="70" y1="260" x2="442" y2="260" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<line x1="70" y1="260" x2="70" y2="26" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<text x="70" y="15" text-anchor="middle">Price (<tspan font-style="italic">P</tspan>)</text>
+<text x="256.00" y="308" text-anchor="middle">Quantity (<tspan font-style="italic">Q</tspan>)</text>
+<line x1="70.00" y1="84.50" x2="418.50" y2="244.40" stroke="#1971c2" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="70.00" y1="214.50" x2="418.50" y2="107.90" stroke="#099268" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="325.00" y1="136.50" x2="325.00" y2="201.50" stroke="#212529" stroke-width="3"/>
+<text x="425.00" y="249.40" fill="#1864ab" font-weight="bold" font-size="15">D</text>
+<text x="425.00" y="112.90" fill="#087f5b" font-weight="bold" font-size="15">S</text>
+<circle cx="240.00" cy="162.50" r="4.5" fill="#868e96"/>
+<text x="236.00" y="152.50" fill="#868e96" font-weight="bold" text-anchor="end">a</text>
+<circle cx="325.00" cy="201.50" r="4.5" fill="#212529"/>
+<text x="332.00" y="217.50" fill="#212529" font-weight="bold">b</text>
+<circle cx="325.00" cy="136.50" r="4.5" fill="#212529"/>
+<text x="328.00" y="127.50" fill="#212529" font-weight="bold">d</text>
+</svg>
