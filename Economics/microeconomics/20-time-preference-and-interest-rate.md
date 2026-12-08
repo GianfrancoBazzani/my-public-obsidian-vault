@@ -91,6 +91,91 @@ The interest rates on the loan market are not pure interest. Mises distinguishes
 
 Thus the interest rates on the market are not uniform. The market interest rate, like the equilibrium price, is a simplification that helps to explain the market, not a measured constant.
 
+## Risk Aversion
+
+Risk aversion is the preference for outcomes with low uncertainty over outcomes with high uncertainty, even when the average outcome of the uncertain choice is equal or higher. Each loan exchanges a present and certain income for a future and uncertain income, so the lender asks for a risk premium in addition to the time premium. Thus risk aversion is a second determinant of the interest rate, next to time preference. The less a person fears risk, the more the person pays for an uncertain income. The better the person understands a situation, the less risky an exchange seems, and the smaller the discount that the person applies to its future income.
+
+For Bagus and Howden, uncertainty aversion is part of every action, because people act to remove an uneasiness in the most certain way available. In expected utility theory, risk aversion comes from the diminishing marginal utility of wealth (see [Marginalism](04-marginalism.md)).
+
+Knight distinguishes risk, whose probabilities are known from theory or from statistics, from uncertainty, which concerns unique events whose probabilities nobody can measure. Mises makes the same distinction between class probability and case probability. Insurance can pool risks, but entrepreneurs must bear uncertainty, and profit comes from a better judgment of it. On the loan market, the risk premium is the entrepreneurial component of the gross market rate of interest.
+
+## Liquidity Preference
+
+The liquidity of an asset is the ease with which its owner can sell it quickly without a large fall of its price. Menger calls goods more or less saleable according to how easily their owners can sell them at any time at current prices, or with a smaller or larger cut of these prices. Money is the most liquid good, because people accept it at once at its full value.
+
+Keynes built a theory of interest on the preference for liquidity. For Keynes, the interest rate is "the reward for parting with liquidity for a specified period". It is the price that makes the desire to hold wealth as cash equal to the available quantity of cash. People hold cash for three motives.
+
+- **Transactions.** They need cash for their current exchanges.
+- **Precaution.** They want security for the future cash value of a part of their wealth.
+- **Speculation.** They expect to profit from a better knowledge of the future than the market, mainly of future interest rates.
+
+Rallo considers this theory incomplete, because it explains interest only by liquidity and forgets time preference and risk aversion. For Rallo, liquidity preference changes the shape of the yield curve, but time preference explains why interest exists. Liquidity preference is also wider than the wish to hold money, because it is a preference to have present goods available. With much money but a very illiquid structure of production, people are still not liquid. Most Austrian economists do not accept this mixed theory and keep the pure time preference theory.
+
+Liquidity preference can be seen as a combination of time preference and risk aversion, because people want to be more or less liquid according to when they plan to spend and how certain the spending must be. But it is useful to separate one specific risk, which is the risk that a saver cannot undo an investment before its term. The liquidity premium is the minimum return that a saver asks for this risk. It does not pay for the wait, as the time premium does, or for a possible loss of the capital, as the risk premium does. It pays for the difficulty to change the plan before the term ends. A saver wants to change the plan when the saver's own time preference or risk aversion changes, or when those of other people change, for example when new borrowers offer higher interest rates.
+
+### Liquidity and Discount Rate
+
+The price of an asset is the present value of its future income, discounted at a rate that contains the time, risk, and liquidity premiums. A less liquid asset has a higher discount rate and a lower price, and its owner must accept a larger cut of the price for a quick sale. On stock markets, expected returns increase with illiquidity, so they contain an illiquidity premium.
+
+Rallo gives the name discount rate (*tipo de descuento*) to the interest rate of an asset whose time and risk premiums are zero and whose liquidity premium is positive. Savers treat such an asset almost as money, and they discount it only for the risk that their own valuations of time and risk change while they hold it. The best example is very short debt that the sale of consumer goods in high demand will soon repay, such as a commercial bill. If the liquidity premium also disappears, the asset becomes a perfect money substitute in the sense of Mises, which people exchange at its face value. For Rallo, problems start when borrowers use their credibility to raise funds at the discount rate and invest them in long, risky, and illiquid projects.
+
+### Intensity of Liquidity Preference
+
+The liquidity premium of a saver depends on two factors.
+
+1. **Probability of a change.** The higher the probability that the saver wants to change the investment plan before its term, the higher the premium.
+2. **Expected loss.** The larger the loss that the saver expects from an early exit, the higher the premium.
+
+Uncertainty makes liquidity preference more intense. When people expect a disaster, such as an earthquake, they increase their cash balances and invest for shorter terms. For Rallo, short-term interest rates then fall and long-term rates rise, and production moves toward shorter and less risky processes, such as consumer goods and, under a gold standard, gold. Bagus and Howden also expect a steeper yield curve when uncertainty increases. But in a crisis, when most people are illiquid at the same time, the scramble for short-term loans can push short-term rates above long-term rates.
+
+A low liquidity premium is safe only when the expectations behind it are correct. If all savers expect too low a probability of a change of plans, or too low a cost of an early exit, for example because each one expects to sell the assets to someone else, then not all of them can become liquid when all of them need it, and many plans fail.
+
+### Asset Duration
+
+The duration of an asset measures how long its owner waits, on average, for its income. The Macaulay duration is the average time of the cash flows, with each time weighted by the share of its cash flow in the present value of the asset. Here $CF_t$ is the cash flow at time $t$, $r$ is the discount rate, and $P$ is the price.
+
+$$D = \sum_{t=1}^{T} t \cdot \frac{CF_t / (1+r)^t}{P} \qquad P = \sum_{t=1}^{T} \frac{CF_t}{(1+r)^t}$$
+
+The duration of a zero-coupon bond is equal to its maturity, and the duration of a bond with coupons is shorter than its maturity. The duration also measures how much the price changes when the interest rate changes.
+
+$$\frac{\Delta P}{P} \approx -\frac{D}{1+r} \Delta r$$
+
+Thus the longer the duration, the more the price falls when interest rates rise, and the larger the expected loss of a sale before maturity. For this reason, assets with a longer duration are less liquid, and the liquidity premium always increases with the term of an investment.
+
+Savings also have a duration, which is the time for which savers do not want to use their funds. When an entrepreneur finances a project of long duration with savings of short duration, the entrepreneur must renew the loans, and the project fails if savers do not renew them or ask for higher rates.
+
+## Interest Rates Determination
+
+For Rallo, the interest rate of each loan is the sum of three value premiums, and a correction for the expected change in the value of money gives the nominal rate.
+
+$$i = \text{time premium} + \text{risk premium} + \text{liquidity premium} + \text{price premium}$$
+
+- **Time premium.** It comes from time preference, and it corresponds to the originary interest of Mises.
+- **Risk premium.** It comes from risk aversion, and it corresponds to the entrepreneurial component of Mises.
+- **Liquidity premium.** It comes from liquidity preference, and it increases with the duration of the asset.
+- **Price premium.** It corrects for the expected appreciation or depreciation of money. It is not strictly part of interest, but it affects the rates on the market.
+
+For Rallo, time preference and risk aversion explain why interest exists, and the liquidity premium, expected inflation, and credit manipulation also affect its level. Thus the interest rate stays positive even if the time preference of a saver is zero, while the risk and liquidity premiums are positive.
+
+### Yield Curve
+
+Loans with a similar term, risk, and liquidity form one market with its own equilibrium rate. The yield curve shows the interest rates of assets with a similar risk for each term. The longer the term, the higher the risk and the illiquidity, so the higher the rate.
+
+![](Attachments/yield-curve-shapes.svg)
+
+The normal yield curve rises with the term and flattens toward the rate of perpetual investments. The risk premium usually increases with the term, because uncertainty does, the liquidity premium always increases with the term, and the time premium usually increases with the term.
+
+The observed curve combines three effects, which are the premiums of savers in their preferred terms, the arbitrage between terms, and the expectations of future rates. Arbitrage depends on how well assets of different terms substitute for each other, so it depends on the liquidity premium. Without uncertainty, arbitrage would make the curve flat. Sudden changes in the time and risk premiums can invert the curve for some time, and inverted curves often come before recessions.
+
+Four theories explain the shape of the yield curve.
+
+| Theory | Author | Explanation |
+| :----- | :----- | :---------- |
+| Liquidity premium | Hicks (1939) | Lenders prefer short terms and borrowers prefer long terms, so long-term rates contain a premium above the expected short-term rates |
+| Pure expectations | Lutz (1940) | Assets of all terms are perfect substitutes, so a long-term rate is an average of the expected short-term rates |
+| Segmented markets | Culbertson (1957) | Assets of different terms are poor substitutes, so the supply and the demand of each term set its rate |
+| Preferred habitat | Modigliani and Sutch (1966) | Each investor prefers one term and asks a premium to move to another term, but arbitrage links the terms in part |
+
 ## Fall of Interest Rates
 
 A lower time preference starts a process that reinforces itself (see [Time and Time Preference](05-time-and-time-preference.md)). People save more, so capital increases, and productivity and incomes rise. The future becomes less uncertain, so time preference falls again. People lend more and borrow less, so interest rates fall and more projects get funds. Lower interest rates also make longer processes of production possible, and these processes produce more.
@@ -115,11 +200,24 @@ For Ammous, this explains the religious bans on interest in the Christian and Is
 
 ## References
 
+- Amihud, Yakov. 2002. "Illiquidity and Stock Returns: Cross-Section and Time-Series Effects." *Journal of Financial Markets* 5 (1): 31–56. https://doi.org/10.1016/S1386-4181(01)00024-6. [Free online edition](https://www.cis.upenn.edu/~mkearns/finread/amihud.pdf).
 - Ammous, Saifedean. 2023. *Principles of Economics*, chapters 6, 13, and 14. The Saif House. [Free online edition](https://academy.saifedean.com/wp-content/uploads/woocommerce_uploads/2023/03/Ammous-Principles-of-Economics-tmtlgu.pdf).
+- Bagus, Philipp. 2013. "The Errors of Keynes (*Los errores de la vieja economía*, by Juan Ramón Rallo)." Review. *Procesos de Mercado* 10 (1): 375–380. [Free online edition](https://procesosdemercado.com/revista/articulo/1077/galley/1443).
+- Bagus, Philipp, and David Howden. 2010. "The Term Structure of Savings, the Yield Curve, and Maturity Mismatching." *Quarterly Journal of Austrian Economics* 13 (3): 64–85. [Free online edition](https://mpra.ub.uni-muenchen.de/79592/1/MPRA_paper_79592.pdf).
 - Garrison, Roger W. 1999. "Eugen von Böhm-Bawerk: Capital, Interest, and Time." In *Fifteen Great Austrian Economists*, edited by Randall G. Holcombe, 113–122. Ludwig von Mises Institute. [Free online edition](https://webhome.auburn.edu/~garriro/e1bohm.htm).
 - Hoppe, Hans-Hermann. 2001. *Democracy: The God That Failed: The Economics and Politics of Monarchy, Democracy, and Natural Order*, chapter 1. Transaction Publishers.
 - Howden, David, and Joakim Kämpe. 2016. "Time Preference and the Process of Civilization." *International Journal of Social Economics* 43 (4): 382–399. https://doi.org/10.1108/IJSE-04-2014-0067. [Free online edition](https://mpra.ub.uni-muenchen.de/79805/1/MPRA_paper_79805.pdf).
-- Mises, Ludwig von. 1949. *Human Action: A Treatise on Economics*, chapters XIX and XX. Yale University Press. [Free online edition](https://mises.org/library/book/human-action).
+- Keynes, John Maynard. 1936. *The General Theory of Employment, Interest and Money*, chapters 13 and 15. Macmillan. Free online edition of [chapter 13](https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch13.htm) and [chapter 15](https://www.marxists.org/reference/subject/economics/keynes/general-theory/ch15.htm).
+- Menger, Carl. 1892. "On the Origin of Money." Translated by C. A. Foley. *The Economic Journal* 2 (6): 239–255. [Free online edition](https://publicpolicy.pepperdine.edu/academics/research/faculty-research/intellectual-foundations/austrian-school/cmorgmon.htm).
+- Mises, Ludwig von. 1949. *Human Action: A Treatise on Economics*, chapters VI, XIX, and XX. Yale University Press. [Free online edition](https://mises.org/library/book/human-action).
+- Rallo, Juan Ramón. 2011. "¿Qué son los tipos de interés?" *Libre Mercado*. [Archived copy](https://web.archive.org/web/20240619114756/https://juanramonrallo.com/que-son-los-tipos-de-interes/).
+- Rallo, Juan Ramón. 2013. "Nueva réplica a Lord Keynes: preferencia temporal y tipos de interés (parte 3)." Blog post. [Archived copy](https://web.archive.org/web/20240520102708/https://juanramonrallo.com/nueva-replica-a-lord-keynes-preferencia-temporal-y-tipos-de-interes/).
+- Rallo, Juan Ramón. 2014. "Lección 7 – La teoría del interés y del capital." In *Apuntes de la historia de las doctrinas monetarias*. [Archived copy](https://web.archive.org/web/20240518200941/https://juanramonrallo.com/leccion-7-la-teoria-del-interes-y-del-capital/).
 - Schmelzing, Paul. 2020. "Eight Centuries of Global Real Interest Rates, R-G, and the 'Suprasecular' Decline, 1311–2018." Staff Working Paper 845. Bank of England. [Online](https://www.bankofengland.co.uk/working-paper/2020/eight-centuries-of-global-real-interest-rates-r-g-and-the-suprasecular-decline-1311-2018).
+- Wikipedia. "Bond Duration." [Online](https://en.wikipedia.org/wiki/Bond_duration).
+- Wikipedia. "Knightian Uncertainty." [Online](https://en.wikipedia.org/wiki/Knightian_uncertainty).
 - Wikipedia. "Loanable Funds." [Online](https://en.wikipedia.org/wiki/Loanable_funds).
+- Wikipedia. "Market Liquidity." [Online](https://en.wikipedia.org/wiki/Market_liquidity).
+- Wikipedia. "Risk Aversion." [Online](https://en.wikipedia.org/wiki/Risk_aversion).
 - Wikipedia. "Time Preference." [Online](https://en.wikipedia.org/wiki/Time_preference).
+- Wikipedia. "Yield Curve." [Online](https://en.wikipedia.org/wiki/Yield_curve).
