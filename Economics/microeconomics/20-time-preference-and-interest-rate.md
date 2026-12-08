@@ -130,20 +130,6 @@ Uncertainty makes liquidity preference more intense. When people expect a disast
 
 A low liquidity premium is safe only when the expectations behind it are correct. If all savers expect too low a probability of a change of plans, or too low a cost of an early exit, for example because each one expects to sell the assets to someone else, then not all of them can become liquid when all of them need it, and many plans fail.
 
-### Asset Duration
-
-The duration of an asset measures how long its owner waits, on average, for its income. The Macaulay duration is the average time of the cash flows, with each time weighted by the share of its cash flow in the present value of the asset. Here $CF_t$ is the cash flow at time $t$, $r$ is the discount rate, and $P$ is the price.
-
-$$D = \sum_{t=1}^{T} t \cdot \frac{CF_t / (1+r)^t}{P} \qquad P = \sum_{t=1}^{T} \frac{CF_t}{(1+r)^t}$$
-
-The duration of a zero-coupon bond is equal to its maturity, and the duration of a bond with coupons is shorter than its maturity. The duration also measures how much the price changes when the interest rate changes.
-
-$$\frac{\Delta P}{P} \approx -\frac{D}{1+r} \Delta r$$
-
-Thus the longer the duration, the more the price falls when interest rates rise, and the larger the expected loss of a sale before maturity. For this reason, assets with a longer duration are less liquid, and the liquidity premium always increases with the term of an investment.
-
-Savings also have a duration, which is the time for which savers do not want to use their funds. When an entrepreneur finances a project of long duration with savings of short duration, the entrepreneur must renew the loans, and the project fails if savers do not renew them or ask for higher rates.
-
 ## Interest Rates Determination
 
 For Rallo, the interest rate of each loan is the sum of three value premiums, and a correction for the expected change in the value of money gives the nominal rate.
@@ -152,7 +138,7 @@ $$i = \text{time premium} + \text{risk premium} + \text{liquidity premium} + \te
 
 - **Time premium.** It comes from time preference, and it corresponds to the originary interest of Mises.
 - **Risk premium.** It comes from risk aversion, and it corresponds to the entrepreneurial component of Mises.
-- **Liquidity premium.** It comes from liquidity preference, and it increases with the duration of the asset.
+- **Liquidity premium.** It comes from liquidity preference, and it increases with the term of the asset.
 - **Price premium.** It corrects for the expected appreciation or depreciation of money. It is not strictly part of interest, but it affects the rates on the market.
 
 For Rallo, time preference and risk aversion explain why interest exists, and the liquidity premium, expected inflation, and credit manipulation also affect its level. Thus the interest rate stays positive even if the time preference of a saver is zero, while the risk and liquidity premiums are positive.
@@ -214,7 +200,6 @@ For Ammous, this explains the religious bans on interest in the Christian and Is
 - Rallo, Juan Ramón. 2013. "Nueva réplica a Lord Keynes: preferencia temporal y tipos de interés (parte 3)." Blog post. [Archived copy](https://web.archive.org/web/20240520102708/https://juanramonrallo.com/nueva-replica-a-lord-keynes-preferencia-temporal-y-tipos-de-interes/).
 - Rallo, Juan Ramón. 2014. "Lección 7 – La teoría del interés y del capital." In *Apuntes de la historia de las doctrinas monetarias*. [Archived copy](https://web.archive.org/web/20240518200941/https://juanramonrallo.com/leccion-7-la-teoria-del-interes-y-del-capital/).
 - Schmelzing, Paul. 2020. "Eight Centuries of Global Real Interest Rates, R-G, and the 'Suprasecular' Decline, 1311–2018." Staff Working Paper 845. Bank of England. [Online](https://www.bankofengland.co.uk/working-paper/2020/eight-centuries-of-global-real-interest-rates-r-g-and-the-suprasecular-decline-1311-2018).
-- Wikipedia. "Bond Duration." [Online](https://en.wikipedia.org/wiki/Bond_duration).
 - Wikipedia. "Knightian Uncertainty." [Online](https://en.wikipedia.org/wiki/Knightian_uncertainty).
 - Wikipedia. "Loanable Funds." [Online](https://en.wikipedia.org/wiki/Loanable_funds).
 - Wikipedia. "Market Liquidity." [Online](https://en.wikipedia.org/wiki/Market_liquidity).
