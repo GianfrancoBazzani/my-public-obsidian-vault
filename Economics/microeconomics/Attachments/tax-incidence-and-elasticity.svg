@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="320" viewBox="0 0 820 320" font-family="Helvetica, Arial, sans-serif" font-size="12" role="img">
+<title>Tax incidence and elasticity. In both panels, a tax t separates the price Pb of the buyers (point b) from the price Ps of the sellers (point d), and the equilibrium without taxes is a, at the price P*. With a supply less elastic than the demand (left), the price of the sellers falls more than the price of the buyers rises, so the sellers bear the larger part of the tax. With a demand less elastic than the supply (right), the price of the buyers rises more than the price of the sellers falls, so the buyers bear the larger part.</title>
+<rect width="820" height="320" fill="white"/>
+<defs><marker id="ax" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#555"/></marker></defs>
+<text x="225" y="16" text-anchor="middle" font-weight="bold" font-size="13">Supply less elastic than demand</text>
+<text x="225" y="32" text-anchor="middle">The sellers bear the larger part</text>
+<polygon points="60.00,139.00 180.00,139.00 180.00,160.00 60.00,160.00" fill="#1971c2" fill-opacity="0.18"/>
+<polygon points="60.00,160.00 180.00,160.00 180.00,230.00 60.00,230.00" fill="#099268" fill-opacity="0.18"/>
+<polyline fill="none" stroke="#adb5bd" stroke-dasharray="4 3" points="60.00,139.00 180.00,139.00"/>
+<polyline fill="none" stroke="#adb5bd" stroke-dasharray="4 3" points="60.00,230.00 180.00,230.00 180.00,260.00"/>
+<polyline fill="none" stroke="#adb5bd" stroke-dasharray="4 3" points="60.00,160.00 250.00,160.00 250.00,260.00"/>
+<line x1="180.00" y1="260" x2="180.00" y2="265" stroke="#555"/>
+<text x="180.00" y="279" text-anchor="middle" font-weight="bold" font-style="italic">Q<tspan font-size="9" dy="3">t</tspan></text>
+<line x1="250.00" y1="260" x2="250.00" y2="265" stroke="#555"/>
+<text x="250.00" y="279" text-anchor="middle" font-style="italic">Q<tspan font-size="13" dy="-1">*</tspan></text>
+<text x="52" y="143" text-anchor="end" font-style="italic">P<tspan font-size="9" dy="3">b</tspan></text>
+<text x="52" y="164" text-anchor="end" font-style="italic">P<tspan font-size="13" dy="-1">*</tspan></text>
+<text x="52" y="234" text-anchor="end" font-style="italic">P<tspan font-size="9" dy="3">s</tspan></text>
+<text x="120" y="154" fill="#1864ab" text-anchor="middle">Part of the buyers</text>
+<text x="120" y="199" fill="#087f5b" text-anchor="middle">Part of the sellers</text>
+<line x1="60" y1="260" x2="390" y2="260" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<line x1="60" y1="260" x2="60" y2="56" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<text x="60" y="47" text-anchor="middle">Price (<tspan font-style="italic">P</tspan>)</text>
+<text x="225" y="305" text-anchor="middle">Quantity (<tspan font-style="italic">Q</tspan>)</text>
+<line x1="60.00" y1="103.00" x2="370.00" y2="196.00" stroke="#1971c2" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="155.00" y1="255.00" x2="345.00" y2="65.00" stroke="#099268" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="180.00" y1="139.00" x2="180.00" y2="230.00" stroke="#212529" stroke-width="3"/>
+<text x="376.00" y="202.00" fill="#1864ab" font-weight="bold" font-size="15">D</text>
+<text x="351.00" y="68.00" fill="#087f5b" font-weight="bold" font-size="15">S</text>
+<circle cx="250.00" cy="160.00" r="4.5" fill="#868e96"/>
+<text x="252.00" y="182.00" fill="#868e96" font-weight="bold">a</text>
+<circle cx="180.00" cy="139.00" r="4.5" fill="#212529"/>
+<text x="185.00" y="131.00" fill="#212529" font-weight="bold">b</text>
+<circle cx="180.00" cy="230.00" r="4.5" fill="#212529"/>
+<text x="189.00" y="242.00" fill="#212529" font-weight="bold">d</text>
+<text x="635" y="16" text-anchor="middle" font-weight="bold" font-size="13">Demand less elastic than supply</text>
+<text x="635" y="32" text-anchor="middle">The buyers bear the larger part</text>
+<polygon points="470.00,90.00 590.00,90.00 590.00,160.00 470.00,160.00" fill="#1971c2" fill-opacity="0.18"/>
+<polygon points="470.00,160.00 590.00,160.00 590.00,181.00 470.00,181.00" fill="#099268" fill-opacity="0.18"/>
+<polyline fill="none" stroke="#adb5bd" stroke-dasharray="4 3" points="470.00,90.00 590.00,90.00"/>
+<polyline fill="none" stroke="#adb5bd" stroke-dasharray="4 3" points="470.00,181.00 590.00,181.00 590.00,260.00"/>
+<polyline fill="none" stroke="#adb5bd" stroke-dasharray="4 3" points="470.00,160.00 660.00,160.00 660.00,260.00"/>
+<line x1="590.00" y1="260" x2="590.00" y2="265" stroke="#555"/>
+<text x="590.00" y="279" text-anchor="middle" font-weight="bold" font-style="italic">Q<tspan font-size="9" dy="3">t</tspan></text>
+<line x1="660.00" y1="260" x2="660.00" y2="265" stroke="#555"/>
+<text x="660.00" y="279" text-anchor="middle" font-style="italic">Q<tspan font-size="13" dy="-1">*</tspan></text>
+<text x="462" y="94" text-anchor="end" font-style="italic">P<tspan font-size="9" dy="3">b</tspan></text>
+<text x="462" y="164" text-anchor="end" font-style="italic">P<tspan font-size="13" dy="-1">*</tspan></text>
+<text x="462" y="185" text-anchor="end" font-style="italic">P<tspan font-size="9" dy="3">s</tspan></text>
+<text x="530" y="129" fill="#1864ab" text-anchor="middle">Part of the buyers</text>
+<text x="530" y="175" fill="#087f5b" text-anchor="middle">Part of the sellers</text>
+<line x1="470" y1="260" x2="800" y2="260" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<line x1="470" y1="260" x2="470" y2="56" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<text x="470" y="47" text-anchor="middle">Price (<tspan font-style="italic">P</tspan>)</text>
+<text x="635" y="305" text-anchor="middle">Quantity (<tspan font-style="italic">Q</tspan>)</text>
+<line x1="565.00" y1="65.00" x2="755.00" y2="255.00" stroke="#1971c2" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="470.00" y1="217.00" x2="780.00" y2="124.00" stroke="#099268" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="590.00" y1="90.00" x2="590.00" y2="181.00" stroke="#212529" stroke-width="3"/>
+<text x="761.00" y="252.00" fill="#1864ab" font-weight="bold" font-size="15">D</text>
+<text x="786.00" y="129.00" fill="#087f5b" font-weight="bold" font-size="15">S</text>
+<circle cx="660.00" cy="160.00" r="4.5" fill="#868e96"/>
+<text x="651.00" y="183.00" fill="#868e96" font-weight="bold">a</text>
+<circle cx="590.00" cy="90.00" r="4.5" fill="#212529"/>
+<text x="598.00" y="86.00" fill="#212529" font-weight="bold">b</text>
+<circle cx="590.00" cy="181.00" r="4.5" fill="#212529"/>
+<text x="596.00" y="198.00" fill="#212529" font-weight="bold">d</text>
+</svg>

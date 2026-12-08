@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="320" viewBox="0 0 820 320" font-family="Helvetica, Arial, sans-serif" font-size="12" role="img">
+<title>Deadweight loss and the elasticity of demand. In both panels, the supply curve S is horizontal at the price P*, and a tax t raises the price that buyers pay to P* + t. With an elastic demand (left), the quantity falls from Q* to a much smaller Qt, so the tax revenue is small and the deadweight loss is large. With an inelastic demand (right), the quantity falls only a little, so the tax revenue is large and the deadweight loss is small.</title>
+<rect width="820" height="320" fill="white"/>
+<defs><marker id="ax" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#555"/></marker><marker id="lb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#c92a2a"/></marker></defs>
+<text x="225" y="18" text-anchor="middle" font-weight="bold" font-size="13">Elastic demand</text>
+<polygon points="60.00,125.00 190.00,125.00 190.00,180.00 60.00,180.00" fill="#7048e8" fill-opacity="0.16"/>
+<polygon points="190.00,125.00 300.00,180.00 190.00,180.00" fill="#e03131" fill-opacity="0.22"/>
+<polyline fill="none" stroke="#adb5bd" stroke-dasharray="4 3" points="60.00,125.00 190.00,125.00"/>
+<polyline fill="none" stroke="#adb5bd" stroke-dasharray="4 3" points="190.00,180.00 190.00,260.00"/>
+<polyline fill="none" stroke="#adb5bd" stroke-dasharray="4 3" points="300.00,180.00 300.00,260.00"/>
+<line x1="190.00" y1="260" x2="190.00" y2="265" stroke="#555"/>
+<text x="190.00" y="279" text-anchor="middle" font-weight="bold" font-style="italic">Q<tspan font-size="9" dy="3">t</tspan></text>
+<line x1="300.00" y1="260" x2="300.00" y2="265" stroke="#555"/>
+<text x="300.00" y="279" text-anchor="middle" font-style="italic">Q<tspan font-size="13" dy="-1">*</tspan></text>
+<text x="52" y="129" text-anchor="end" font-style="italic">P<tspan font-size="13" dy="-1">*</tspan><tspan dy="1"> + t</tspan></text>
+<text x="52" y="184" text-anchor="end" font-style="italic">P<tspan font-size="13" dy="-1">*</tspan></text>
+<text x="125" y="150" fill="#5f3dc4" text-anchor="middle">Tax</text>
+<text x="125" y="164" fill="#5f3dc4" text-anchor="middle">revenue</text>
+<text x="292" y="104" fill="#c92a2a">Deadweight</text>
+<text x="292" y="118" fill="#c92a2a">loss</text>
+<line x1="300" y1="124" x2="229.00" y2="159.00" stroke="#c92a2a" stroke-width="1.5" marker-end="url(#lb)"/>
+<line x1="60" y1="260" x2="390" y2="260" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<line x1="60" y1="260" x2="60" y2="48" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<text x="60" y="38" text-anchor="middle">Price (<tspan font-style="italic">P</tspan>)</text>
+<text x="225" y="305" text-anchor="middle">Quantity (<tspan font-style="italic">Q</tspan>)</text>
+<line x1="60.00" y1="180.00" x2="370.00" y2="180.00" stroke="#099268" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="60.00" y1="60.00" x2="370.00" y2="215.00" stroke="#1971c2" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="190.00" y1="125.00" x2="190.00" y2="180.00" stroke="#212529" stroke-width="3"/>
+<text x="376.00" y="185.00" fill="#087f5b" font-weight="bold" font-size="15">S</text>
+<text x="376.00" y="222.00" fill="#1864ab" font-weight="bold" font-size="15">D</text>
+<text x="635" y="18" text-anchor="middle" font-weight="bold" font-size="13">Inelastic demand</text>
+<polygon points="470.00,125.00 688.00,125.00 688.00,180.00 470.00,180.00" fill="#7048e8" fill-opacity="0.16"/>
+<polygon points="688.00,125.00 710.00,180.00 688.00,180.00" fill="#e03131" fill-opacity="0.22"/>
+<polyline fill="none" stroke="#adb5bd" stroke-dasharray="4 3" points="470.00,125.00 688.00,125.00"/>
+<polyline fill="none" stroke="#adb5bd" stroke-dasharray="4 3" points="688.00,180.00 688.00,260.00"/>
+<polyline fill="none" stroke="#adb5bd" stroke-dasharray="4 3" points="710.00,180.00 710.00,260.00"/>
+<line x1="688.00" y1="260" x2="688.00" y2="265" stroke="#555"/>
+<text x="686.00" y="279" text-anchor="middle" font-weight="bold" font-style="italic">Q<tspan font-size="9" dy="3">t</tspan></text>
+<line x1="710.00" y1="260" x2="710.00" y2="265" stroke="#555"/>
+<text x="713.00" y="279" text-anchor="middle" font-style="italic">Q<tspan font-size="13" dy="-1">*</tspan></text>
+<text x="462" y="129" text-anchor="end" font-style="italic">P<tspan font-size="13" dy="-1">*</tspan><tspan dy="1"> + t</tspan></text>
+<text x="462" y="184" text-anchor="end" font-style="italic">P<tspan font-size="13" dy="-1">*</tspan></text>
+<text x="579" y="157" fill="#5f3dc4" text-anchor="middle">Tax revenue</text>
+<text x="732" y="104" fill="#c92a2a">Deadweight</text>
+<text x="732" y="118" fill="#c92a2a">loss</text>
+<line x1="740" y1="124" x2="697.00" y2="160.00" stroke="#c92a2a" stroke-width="1.5" marker-end="url(#lb)"/>
+<line x1="470" y1="260" x2="800" y2="260" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<line x1="470" y1="260" x2="470" y2="48" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<text x="470" y="38" text-anchor="middle">Price (<tspan font-style="italic">P</tspan>)</text>
+<text x="635" y="305" text-anchor="middle">Quantity (<tspan font-style="italic">Q</tspan>)</text>
+<line x1="470.00" y1="180.00" x2="780.00" y2="180.00" stroke="#099268" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="662.00" y1="60.00" x2="734.00" y2="240.00" stroke="#1971c2" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="688.00" y1="125.00" x2="688.00" y2="180.00" stroke="#212529" stroke-width="3"/>
+<text x="786.00" y="185.00" fill="#087f5b" font-weight="bold" font-size="15">S</text>
+<text x="740.00" y="246.00" fill="#1864ab" font-weight="bold" font-size="15">D</text>
+</svg>

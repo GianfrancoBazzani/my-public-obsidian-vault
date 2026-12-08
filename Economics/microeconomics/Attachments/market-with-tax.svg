@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="320" viewBox="0 0 460 320" font-family="Helvetica, Arial, sans-serif" font-size="12" role="img">
+<title>A market with a tax t per unit. The quantity falls from Q* to Qt. Buyers pay Pb (point b) and sellers receive Ps (point d), and the segment bd is the tax wedge, equal to t. The rectangle between the two prices, up to Qt, is the tax revenue. The consumer surplus is the area below the demand curve and above Pb, and the producer surplus is the area above the supply curve and below Ps. The triangle abd between the two curves, from Qt to Q*, is the deadweight loss, which nobody gets.</title>
+<rect width="460" height="320" fill="white"/>
+<defs><marker id="ax" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#555"/></marker><marker id="lb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#c92a2a"/></marker><marker id="lk" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#212529"/></marker></defs>
+<polygon points="70.00,45.50 240.00,123.50 70.00,123.50" fill="#1971c2" fill-opacity="0.18"/>
+<polygon points="70.00,123.50 240.00,123.50 240.00,188.50 70.00,188.50" fill="#7048e8" fill-opacity="0.16"/>
+<polygon points="70.00,188.50 240.00,188.50 70.00,240.50" fill="#099268" fill-opacity="0.18"/>
+<polygon points="240.00,123.50 325.00,162.50 240.00,188.50" fill="#e03131" fill-opacity="0.22"/>
+<polyline fill="none" stroke="#adb5bd" stroke-dasharray="4 3" points="70.00,123.50 240.00,123.50"/>
+<polyline fill="none" stroke="#adb5bd" stroke-dasharray="4 3" points="70.00,188.50 240.00,188.50 240.00,260.00"/>
+<polyline fill="none" stroke="#adb5bd" stroke-dasharray="4 3" points="70.00,162.50 325.00,162.50 325.00,260.00"/>
+<line x1="240.00" y1="260" x2="240.00" y2="265" stroke="#555"/>
+<text x="240.00" y="279" text-anchor="middle" font-weight="bold" font-style="italic">Q<tspan font-size="9" dy="3">t</tspan></text>
+<line x1="325.00" y1="260" x2="325.00" y2="265" stroke="#555"/>
+<text x="325.00" y="279" text-anchor="middle" font-style="italic">Q<tspan font-size="13" dy="-1">*</tspan></text>
+<text x="62" y="127.5" text-anchor="end" font-style="italic">P<tspan font-size="9" dy="3">b</tspan></text>
+<text x="62" y="166.5" text-anchor="end" font-style="italic">P<tspan font-size="13" dy="-1">*</tspan></text>
+<text x="62" y="192.5" text-anchor="end" font-style="italic">P<tspan font-size="9" dy="3">s</tspan></text>
+<text x="80" y="100" fill="#1864ab">Consumer</text>
+<text x="80" y="114" fill="#1864ab">surplus</text>
+<text x="155" y="150" fill="#5f3dc4" text-anchor="middle">Tax revenue</text>
+<text x="78" y="207" fill="#087f5b">Producer</text>
+<text x="78" y="221" fill="#087f5b">surplus</text>
+<text x="345" y="88" fill="#c92a2a">Deadweight</text>
+<text x="345" y="102" fill="#c92a2a">loss</text>
+<line x1="352" y1="108" x2="268.30" y2="157.00" stroke="#c92a2a" stroke-width="1.5" marker-end="url(#lb)"/>
+<text x="262" y="244" fill="#212529">Tax wedge (<tspan font-style="italic">t</tspan>)</text>
+<line x1="276" y1="233" x2="244.00" y2="168.00" stroke="#212529" stroke-width="1.2" marker-end="url(#lk)"/>
+<line x1="70" y1="260" x2="442" y2="260" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<line x1="70" y1="260" x2="70" y2="26" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<text x="70" y="15" text-anchor="middle">Price (<tspan font-style="italic">P</tspan>)</text>
+<text x="256.00" y="308" text-anchor="middle">Quantity (<tspan font-style="italic">Q</tspan>)</text>
+<line x1="70.00" y1="45.50" x2="418.50" y2="205.40" stroke="#1971c2" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="70.00" y1="240.50" x2="418.50" y2="133.90" stroke="#099268" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="240.00" y1="123.50" x2="240.00" y2="188.50" stroke="#212529" stroke-width="3"/>
+<text x="425.00" y="210.40" fill="#1864ab" font-weight="bold" font-size="15">D</text>
+<text x="425.00" y="138.90" fill="#087f5b" font-weight="bold" font-size="15">S</text>
+<circle cx="325.00" cy="162.50" r="4.5" fill="#868e96"/>
+<text x="331.00" y="182.00" fill="#868e96" font-weight="bold">a</text>
+<circle cx="240.00" cy="123.50" r="4.5" fill="#212529"/>
+<text x="245.00" y="116.00" fill="#212529" font-weight="bold">b</text>
+<circle cx="240.00" cy="188.50" r="4.5" fill="#212529"/>
+<text x="228.00" y="205.00" fill="#212529" font-weight="bold">d</text>
+</svg>
