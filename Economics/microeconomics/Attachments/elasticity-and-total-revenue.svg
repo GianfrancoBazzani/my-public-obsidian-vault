@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="575" viewBox="0 0 340 575" font-family="Helvetica, Arial, sans-serif" font-size="13" role="img">
+<title>Elasticity and total revenue on a straight demand curve. In the upper panel, the demand curve D is a straight line with a constant slope. Its upper half is elastic (E_p more than 1), its midpoint is unit elastic (E_p equal to 1), and its lower half is inelastic (E_p less than 1). In the lower panel, total revenue, the price times the quantity, increases with the quantity in the elastic half, reaches its maximum at the midpoint quantity, and decreases in the inelastic half.</title>
+<rect width="340" height="575" fill="white"/>
+<defs><marker id="ax" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#555"/></marker></defs>
+<polyline fill="none" stroke="#adb5bd" stroke-dasharray="4 3" points="60.00,140.00 180.00,140.00 180.00,240.00"/>
+<line x1="60.00" y1="240.00" x2="322.00" y2="240.00" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<line x1="60.00" y1="240.00" x2="60.00" y2="26.00" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<text x="60.00" y="15" text-anchor="middle">Price</text>
+<text x="191.00" y="276.00" text-anchor="middle">Quantity demanded</text>
+<line x1="60.00" y1="40.00" x2="180.00" y2="140.00" stroke="#1971c2" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="180.00" y1="140.00" x2="300.00" y2="240.00" stroke="#e8590c" stroke-width="2.5" stroke-linecap="round"/>
+<text x="84.00" y="44.00" fill="#1971c2" font-weight="bold" font-size="15">D</text>
+<circle cx="180.00" cy="140.00" r="4" fill="#495057"/>
+<text x="140.00" y="80.00" fill="#1971c2">Elastic</text>
+<text x="140.00" y="96.00" text-anchor="start" fill="#1971c2">E<tspan dy="3" font-size="10">p</tspan><tspan dy="-3"> &gt; 1</tspan></text>
+<text x="196.00" y="126.00" fill="#495057">Unit elastic</text>
+<text x="196.00" y="142.00" text-anchor="start" fill="#495057">E<tspan dy="3" font-size="10">p</tspan><tspan dy="-3"> = 1</tspan></text>
+<text x="250.00" y="175.00" fill="#e8590c">Inelastic</text>
+<text x="250.00" y="191.00" text-anchor="start" fill="#e8590c">E<tspan dy="3" font-size="10">p</tspan><tspan dy="-3"> &lt; 1</tspan></text>
+<polyline fill="none" stroke="#adb5bd" stroke-dasharray="4 3" points="60.00,360.00 180.00,360.00 180.00,520.00"/>
+<line x1="60.00" y1="520.00" x2="322.00" y2="520.00" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<line x1="60.00" y1="520.00" x2="60.00" y2="318.00" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<text x="60.00" y="307" text-anchor="middle">Total revenue</text>
+<text x="191.00" y="560.00" text-anchor="middle">Quantity demanded</text>
+<path fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M60.00,520.00 L62.50,513.40 L65.00,506.94 L67.50,500.62 L70.00,494.44 L72.50,488.40 L75.00,482.50 L77.50,476.74 L80.00,471.11 L82.50,465.62 L85.00,460.28 L87.50,455.07 L90.00,450.00 L92.50,445.07 L95.00,440.28 L97.50,435.62 L100.00,431.11 L102.50,426.74 L105.00,422.50 L107.50,418.40 L110.00,414.44 L112.50,410.62 L115.00,406.94 L117.50,403.40 L120.00,400.00 L122.50,396.74 L125.00,393.61 L127.50,390.62 L130.00,387.78 L132.50,385.07 L135.00,382.50 L137.50,380.07 L140.00,377.78 L142.50,375.62 L145.00,373.61 L147.50,371.74 L150.00,370.00 L152.50,368.40 L155.00,366.94 L157.50,365.62 L160.00,364.44 L162.50,363.40 L165.00,362.50 L167.50,361.74 L170.00,361.11 L172.50,360.62 L175.00,360.28 L177.50,360.07 L180.00,360.00"/>
+<path fill="none" stroke="#e8590c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M180.00,360.00 L182.50,360.07 L185.00,360.28 L187.50,360.62 L190.00,361.11 L192.50,361.74 L195.00,362.50 L197.50,363.40 L200.00,364.44 L202.50,365.62 L205.00,366.94 L207.50,368.40 L210.00,370.00 L212.50,371.74 L215.00,373.61 L217.50,375.62 L220.00,377.78 L222.50,380.07 L225.00,382.50 L227.50,385.07 L230.00,387.78 L232.50,390.62 L235.00,393.61 L237.50,396.74 L240.00,400.00 L242.50,403.40 L245.00,406.94 L247.50,410.62 L250.00,414.44 L252.50,418.40 L255.00,422.50 L257.50,426.74 L260.00,431.11 L262.50,435.62 L265.00,440.28 L267.50,445.07 L270.00,450.00 L272.50,455.07 L275.00,460.28 L277.50,465.62 L280.00,471.11 L282.50,476.74 L285.00,482.50 L287.50,488.40 L290.00,494.44 L292.50,500.62 L295.00,506.94 L297.50,513.40 L300.00,520.00"/>
+<circle cx="180.00" cy="360.00" r="4" fill="#495057"/>
+<text x="190.00" y="352.00" fill="#495057">Maximum</text>
+<text x="120.00" y="505.00" text-anchor="middle" fill="#1971c2">Elastic</text>
+<text x="240.00" y="505.00" text-anchor="middle" fill="#e8590c">Inelastic</text>
+</svg>

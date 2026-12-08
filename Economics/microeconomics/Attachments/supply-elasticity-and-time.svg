@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="300" viewBox="0 0 360 300" font-family="Helvetica, Arial, sans-serif" font-size="13" role="img">
+<title>Supply elasticity and time. Three supply curves pass through the initial equilibrium E: a vertical supply curve for the market period, a steep supply curve for the short run, and a flat supply curve for the long run. When the demand increases from D to D′, the price rises most and the quantity does not change in the market period, the price rises less and the quantity rises in the short run, and the price rises least and the quantity rises most in the long run.</title>
+<rect width="360" height="300" fill="white"/>
+<defs><marker id="ax" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#555"/></marker><marker id="mv" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#e8590c"/></marker></defs>
+<line x1="60.00" y1="250.00" x2="342.00" y2="250.00" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<line x1="60.00" y1="250.00" x2="60.00" y2="26.00" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<text x="60.00" y="15" text-anchor="middle">Price</text>
+<text x="201.00" y="288.00" text-anchor="middle">Quantity</text>
+<line x1="70.00" y1="118.00" x2="273.08" y2="250.00" stroke="#1971c2" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="100.00" y1="85.50" x2="330.00" y2="235.00" stroke="#1971c2" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="7 4"/>
+<text x="74.00" y="110.00" fill="#1864ab" font-weight="bold" font-size="15">D</text>
+<text x="104.00" y="77.50" fill="#1864ab" font-weight="bold" font-size="15">D′</text>
+<line x1="238.00" y1="222.00" x2="300.00" y2="222.00" stroke="#e8590c" stroke-width="2" marker-end="url(#mv)"/>
+<line x1="150.00" y1="250.00" x2="150.00" y2="42.00" stroke="#099268" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="83.33" y1="250.00" x2="256.67" y2="42.00" stroke="#099268" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="62.00" y1="192.00" x2="330.00" y2="125.00" stroke="#099268" stroke-width="2.5" stroke-linecap="round"/>
+<text x="150.00" y="34.00" text-anchor="middle" fill="#087f5b">Market period</text>
+<text x="262.67" y="46.00" fill="#087f5b">Short run</text>
+<text x="282.00" y="156.00" fill="#087f5b">Long run</text>
+<circle cx="150.00" cy="170.00" r="4" fill="#212529"/>
+<circle cx="150.00" cy="118.00" r="4" fill="#212529"/>
+<circle cx="178.11" cy="136.27" r="4" fill="#212529"/>
+<circle cx="207.78" cy="155.56" r="4" fill="#212529"/>
+<text x="142.00" y="188.00" text-anchor="end" fill="#212529" font-weight="bold">E</text>
+</svg>
