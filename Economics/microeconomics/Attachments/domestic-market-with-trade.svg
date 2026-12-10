@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="352" viewBox="0 0 460 352" font-family="Helvetica, Arial, sans-serif" font-size="12" role="img">
+<title>The domestic market of a good with trade. Without trade, the domestic demand D and the domestic supply S cross at the equilibrium a, at the price P* and the quantity Q*. The world supply Sw is a horizontal line at the world price Pw, below P*. With trade, the domestic price falls to Pw. The quantity demanded rises to Qd (point b) and the quantity that domestic sellers supply falls to Qs (point d). The segment from zero to Qs is the domestic production and the segment from Qs to Qd is the imports.</title>
+<rect width="460" height="352" fill="white"/>
+
+<defs><marker id="ax" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto"><path d="M0,1 L10,5 L0,9 z" fill="#555"/></marker></defs>
+<polyline fill="none" stroke="#adb5bd" stroke-dasharray="4 3" points="70.00,152.00 250.00,152.00 250.00,260.00"/>
+<polyline fill="none" stroke="#adb5bd" stroke-dasharray="4 3" points="154.00,200.00 154.00,260.00"/>
+<polyline fill="none" stroke="#adb5bd" stroke-dasharray="4 3" points="330.00,200.00 330.00,260.00"/>
+<line x1="154.00" y1="260" x2="154.00" y2="265" stroke="#555"/>
+<text x="154.00" y="279" text-anchor="middle" font-weight="bold" font-style="italic">Q<tspan font-size="9" dy="3">s</tspan></text>
+<line x1="250.00" y1="260" x2="250.00" y2="265" stroke="#555"/>
+<text x="250.00" y="279" text-anchor="middle" font-style="italic">Q<tspan font-size="13" dy="-1">*</tspan></text>
+<line x1="330.00" y1="260" x2="330.00" y2="265" stroke="#555"/>
+<text x="330.00" y="279" text-anchor="middle" font-weight="bold" font-style="italic">Q<tspan font-size="9" dy="3">d</tspan></text>
+<text x="62" y="156" text-anchor="end" font-style="italic">P<tspan font-size="13" dy="-1">*</tspan></text>
+<text x="62" y="204" text-anchor="end" font-weight="bold" font-style="italic">P<tspan font-size="9" dy="3">w</tspan></text>
+<line x1="70" y1="290" x2="70" y2="302" stroke="#087f5b" stroke-width="1.2"/>
+<line x1="154" y1="290" x2="154" y2="302" stroke="#495057" stroke-width="1.2"/>
+<line x1="330" y1="290" x2="330" y2="302" stroke="#212529" stroke-width="1.2"/>
+<line x1="78" y1="296" x2="144" y2="296" stroke="#087f5b" stroke-width="1.5"/>
+<polygon points="72,296 80,292 80,300" fill="#087f5b"/>
+<polygon points="152,296 144,292 144,300" fill="#087f5b"/>
+<line x1="164" y1="296" x2="320" y2="296" stroke="#212529" stroke-width="1.5"/>
+<polygon points="156,296 164,292 164,300" fill="#212529"/>
+<polygon points="328,296 320,292 320,300" fill="#212529"/>
+<text x="112" y="317" text-anchor="middle" fill="#087f5b">Domestic production</text>
+<text x="242" y="317" text-anchor="middle" fill="#212529">Imports</text>
+<line x1="70" y1="260" x2="442" y2="260" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<line x1="70" y1="260" x2="70" y2="26" stroke="#555" stroke-width="1.5" marker-end="url(#ax)"/>
+<text x="70" y="15" text-anchor="middle">Price (<tspan font-style="italic">P</tspan>)</text>
+<text x="256.00" y="342" text-anchor="middle">Quantity (<tspan font-style="italic">Q</tspan>)</text>
+<line x1="70.00" y1="200.00" x2="390.00" y2="200.00" stroke="#212529" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="70.00" y1="44.00" x2="390.00" y2="236.00" stroke="#1971c2" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="70.00" y1="242.00" x2="390.00" y2="82.00" stroke="#099268" stroke-width="2.5" stroke-linecap="round"/>
+<text x="397.00" y="241.00" fill="#1864ab" font-weight="bold" font-size="15">D</text>
+<text x="397.00" y="87.00" fill="#087f5b" font-weight="bold" font-size="15">S</text>
+<text x="397.00" y="205.00" fill="#212529" font-weight="bold" font-size="15">S<tspan font-size="10" dy="4">w</tspan></text>
+<circle cx="250.00" cy="152.00" r="4.5" fill="#868e96"/>
+<text x="250.00" y="140.00" fill="#868e96" font-weight="bold" text-anchor="middle">a</text>
+<circle cx="330.00" cy="200.00" r="4.5" fill="#212529"/>
+<text x="335.00" y="191.00" fill="#212529" font-weight="bold">b</text>
+<circle cx="154.00" cy="200.00" r="4.5" fill="#212529"/>
+<text x="149.00" y="191.00" fill="#212529" font-weight="bold" text-anchor="end">d</text>
+</svg>
