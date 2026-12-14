@@ -61,6 +61,15 @@ Like the revenue, the COGS is recorded when the company sells. The costs of the 
 
 The COGS does not follow the split of the EBITDA into variable and fixed costs. It contains most of the variable costs $v_t q_t$, but also fixed production costs and the depreciation of the production assets. The EBITDA adds back this depreciation with the rest of the $D\&A$.
 
+### OpEx
+
+The **OpEx** (*operating expenses*) are the ongoing costs to run the business, e.g. the salaries, the rent, the utilities, the advertising and the repairs. The company deducts them from the revenue in the period when it incurs them. The term has two uses.
+
+- **Against the CapEx** (see Invested Capital), the OpEx are all the costs of the period, the COGS included.
+- **In the income statement**, the operating expenses are only the costs after the COGS, e.g. the selling, general and administrative expenses (SG&A), the research and development (R&D) and the $D\&A$ that is not in the COGS.
+
+$$EBIT = \text{Gross profit} - OpEx$$
+
 ### EBITDA
 
 The **EBITDA** (*earnings before interest, taxes, depreciation and amortization*) is the operating result of the company before the depreciation and the amortization. It is the first profit in the table of [Operating Decisions](01-operating-decisions.md), after the variable and the fixed cash costs.
@@ -85,15 +94,24 @@ $$NOPAT = EBIT (1 - \tau) = (EBITDA - D\&A)(1 - \tau)$$
 
 The **IC** (*invested capital*) is the total amount that the company has invested in its core operations up to a given date. It is mainly the property, plant and equipment (PP&E) and the working capital. These are the assets that generate the NOPAT, so the IC is the base for the return of the operations.
 
-The **net investment** is the change in the invested capital in a period, i.e. the investment beyond the replacement of the depreciated assets.
+The **CapEx** (*capital expenditure*) is the cash that the company spends to buy or improve fixed assets (e.g. buildings, machines, vehicles, land), or to extend their useful life (see [Investment Decisions](02-investment-decisions.md)). The accounts record the CapEx and the OpEx differently.
 
-$$\text{Net investment} = \Delta IC = IC_{t+1} - IC_t$$
+- The **OpEx** is a cost of the period, so the company deducts all of it from the revenue of that period.
+- The **CapEx** is not a cost of the period. The company adds it to the assets on the balance sheet and deducts it over the useful life of the asset, as depreciation (tangible assets) or amortization (intangible assets). The cash flow statement shows it in the investing activities.
+
+So the CapEx increases the invested capital, and the $D\&A$ reduces it.
+
+The **net investment** is the change in the invested capital in a period, i.e. the investment beyond the replacement of the depreciated assets. It is the CapEx net of the $D\&A$, plus the investment in working capital.
+
+$$\text{Net investment} = \Delta IC = IC_{t+1} - IC_t = CapEx - D\&A + \Delta WC$$
+
+- $\Delta WC$ is the change in the working capital.
 
 ### FCF
 
 The **FCF** (*free cash flow*) is the cash flow of the core operations after the investments in new capital. It is the part of the NOPAT that remains after the net investment. The FCF is before the interest, so it belongs to **all the providers of funds**, the creditors and the shareholders.
 
-$$FCF = NOPAT - \text{Net investment}$$
+$$FCF = NOPAT - \text{Net investment} = NOPAT + D\&A - CapEx - \Delta WC$$
 
 ### ROIC
 
@@ -266,6 +284,7 @@ Links last checked: 24 October 2026.
 - Koller, Tim, Marc Goedhart, and David Wessels. 2025. *Valuation: Measuring and Managing the Value of Companies*. 8th ed. McKinsey & Company. Hoboken, NJ: Wiley. Chapter 3, "Fundamental Principles of Value Creation."
 - Koller, Tim, Marc Goedhart, and David Wessels. 2025. *Valuation: Measuring and Managing the Value of Companies*. 8th ed. McKinsey & Company. Hoboken, NJ: Wiley. Chapter 9, "Growth."
 - Koller, Tim, Marc Goedhart, and David Wessels. 2025. *Valuation: Measuring and Managing the Value of Companies*. 8th ed. McKinsey & Company. Hoboken, NJ: Wiley. Chapter 31, "Mergers and Acquisitions."
+- Wikipedia. "Capital Expenditure." [Online article](https://en.wikipedia.org/wiki/Capital_expenditure).
 - Wikipedia. "Contribution Margin." [Online article](https://en.wikipedia.org/wiki/Contribution_margin).
 - Wikipedia. "Control Premium." [Online article](https://en.wikipedia.org/wiki/Control_premium).
 - Wikipedia. "Cost of Capital." [Online article](https://en.wikipedia.org/wiki/Cost_of_capital).
@@ -279,6 +298,7 @@ Links last checked: 24 October 2026.
 - Wikipedia. "Mergers and Acquisitions." [Online article](https://en.wikipedia.org/wiki/Mergers_and_acquisitions).
 - Wikipedia. "Modigliani–Miller Theorem." [Online article](https://en.wikipedia.org/wiki/Modigliani%E2%80%93Miller_theorem).
 - Wikipedia. "Net Operating Profit After Taxes." [Online article](https://en.wikipedia.org/wiki/Net_operating_profit_after_taxes).
+- Wikipedia. "Operating Expense." [Online article](https://en.wikipedia.org/wiki/Operating_expense).
 - Wikipedia. "Opportunity Cost." [Online article](https://en.wikipedia.org/wiki/Opportunity_cost).
 - Wikipedia. "Organic Growth." [Online article](https://en.wikipedia.org/wiki/Organic_growth).
 - Wikipedia. "Perpetuity." [Online article](https://en.wikipedia.org/wiki/Perpetuity).
