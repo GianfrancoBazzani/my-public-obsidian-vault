@@ -42,7 +42,7 @@ Two standard inequalities follow immediately from this result.
 - **Classical Chebyshev's inequality.** Applying the theorem to the centered variable $X - \mu$ with $\varphi(x) = x^2$ and $t = \varepsilon > 0$ gives, for any random variable $X$ with finite expected value $\mu = E[X]$ and finite variance $\sigma^2 = V[X] = E[(X - \mu)^2]$,
 
 $$
-P(|X - \mu| \ge \varepsilon) \le \frac{\sigma^2}{\varepsilon^2}
+P(|X - \mu| \ge \varepsilon) \le \frac{V[X]}{\varepsilon^2} = \frac{\sigma^2}{\varepsilon^2}
 $$
 
 Equivalently, taking the complement gives
@@ -104,7 +104,7 @@ $$
 Applying Chebyshev's inequality to $\bar{X}_n$ gives, for every $\varepsilon > 0$,
 
 $$
-0 \le P(|\bar{X}_n - \mu| \ge \varepsilon) \le \frac{\sigma^2}{n \varepsilon^2} \xrightarrow{n \to \infty} 0
+0 \le P(|\bar{X}_n - \mu| \ge \varepsilon) \le \frac{V[\bar{X}_n]}{\varepsilon^2} = \frac{\sigma^2}{n \varepsilon^2} \xrightarrow{n \to \infty} 0
 $$
 
 Hence $\lim_{n \to \infty} P(|\bar{X}_n - \mu| \ge \varepsilon) = 0$, so $\bar{X}_n \xrightarrow{p} \mu$. $\blacksquare$
