@@ -107,7 +107,7 @@ $$
 0 \le P(|\bar{X}_n - \mu| \ge \varepsilon) \le \frac{V[\bar{X}_n]}{\varepsilon^2} = \frac{\sigma^2}{n \varepsilon^2} \xrightarrow{n \to \infty} 0
 $$
 
-Hence $\lim_{n \to \infty} P(|\bar{X}_n - \mu| \ge \varepsilon) = 0$, so $\bar{X}_n \xrightarrow{p} \mu$. $\blacksquare$
+Hence $\lim_{n \to \infty} P(|\bar{X}_n - \mu| \ge \varepsilon) = 0$, or equivalently $\lim_{n \to \infty} P(|\bar{X}_n - \mu| < \varepsilon) = 1$, so $\bar{X}_n \xrightarrow{p} \mu$. $\blacksquare$
 
 ### Intuition with a Fair Coin
 
@@ -122,5 +122,53 @@ For a tolerance of $\varepsilon = 0.05$, the table below gives the probability t
 | $1000$ | $\le 450$ or $\ge 550$ | $0.016$ | $0.17\%$ |
 
 With $50$ tosses, missing the band happens almost half the time. With $100$ tosses it drops to about a third, and with $1000$ tosses it happens less than $1$ in $500$ runs. This happens not because the coin remembers past streaks, but because random fluctuations in the head count grow like $\sqrt{n}$ while the denominator grows like $n$, diluting them as $n$ increases.
+
+## 11.4 Almost Sure Convergence
+
+**Definition (almost sure convergence).** Let $X_1, X_2, \dots$ be a sequence of random variables and $X$ be a random variable on the same probability space $(\Omega, \Sigma, P)$. We say that $X_n$ **converges almost surely** to $X$, and write $X_n \xrightarrow{\text{a.s.}} X$ as $n \to \infty$, if
+
+$$
+P\left(\left\lbrace \omega \in \Omega : \lim_{n \to \infty} X_n(\omega) = X(\omega) \right\rbrace\right) = 1
+$$
+
+Equivalently, the set of outcomes $\omega \in \Omega$ for which $X_n(\omega)$ fails to converge to $X(\omega)$ has **probability zero**,
+
+$$
+P\left(\left\lbrace \omega \in \Omega : \lim_{n \to \infty} X_n(\omega) \neq X(\omega) \right\rbrace\right) = 0
+$$
+
+Notice the difference with convergence in probability. In convergence in probability, the limit sits outside the probability, measuring how likely a large error is at each individual $n$. In almost sure convergence, the limit sits inside the probability, requiring ordinary pointwise convergence of the real sequence $X_n(\omega)$ to $X(\omega)$ for almost every realization $\omega$ (excluding at most a null set, such as getting heads on every single toss forever).
+
+Almost sure convergence is strictly stronger than convergence in probability, because $X_n \xrightarrow{\text{a.s.}} X$ always implies $X_n \xrightarrow{p} X$, whereas the converse does not hold in general.
+
+## 11.5 Kolmogorov's Theorem
+
+**Definition (integrability).** A random variable $X$ is **integrable** if $E[|X|] < \infty$ (see [9 Expected Value](09-expected-value.md)).
+
+**Theorem (Kolmogorov).** Let $\lbrace X_n \rbrace_{n=1}^{\infty}$ be i.i.d. random variables and define the partial sum $S_n = X_1 + \dots + X_n$, so that $\frac{S_n}{n} = \bar{X}_n$. Then there exists $\mu \in \mathbb{R}$ such that
+
+$$
+\frac{S_n}{n} \xrightarrow{\text{a.s.}} \mu \qquad \text{if and only if} \qquad X_n \text{ is integrable}
+$$
+
+and, in that case, $E[X_n] = \mu$.
+
+Unlike the Chebyshev proof of the WLLN, Kolmogorov's theorem does not require a finite variance $\sigma^2$. Integrability ($E[|X_n|] < \infty$) is both sufficient and necessary for $\frac{S_n}{n}$ to converge almost surely to a finite constant. Because almost sure convergence implies convergence in probability, it also gives the WLLN under integrability alone.
+
+## 11.6 Strong Law of Large Numbers (SLLN)
+
+Kolmogorov's theorem gives the **Strong Law of Large Numbers (SLLN)**. It states that for **almost every trajectory $\omega \in \Omega$**, the sample mean converges to the expected value $\mu$,
+
+$$
+\lim_{n \to \infty} \frac{X_1(\omega) + X_2(\omega) + \dots + X_n(\omega)}{n} = \mu
+$$
+
+Here a **trajectory** is one complete realization of the sequence of trials, such as one infinite sequence of coin tosses. This provides the mathematical justification for the intuitive idea that the average of many independent observations approaches the expected value.
+
+> [!NOTE]
+> **Difference between WLLN and SLLN**
+>
+> - **WLLN.** For large $n$, the **probability** that the sample mean is far from $\mu$ is small.
+> - **SLLN.** With probability $1$, the sample mean will **eventually** stabilize around $\mu$ and stay close to it forever.
 
 
