@@ -165,10 +165,129 @@ $$
 
 Here a **trajectory** is one complete realization of the sequence of trials, such as one infinite sequence of coin tosses. This provides the mathematical justification for the intuitive idea that the average of many independent observations approaches the expected value.
 
+## 11.7 Difference between WLLN and SLLN
+
+Both laws are statements about subsets of the sample space $\Omega$, and both take $n \to \infty$, but they apply the limit in different places.
+
+- **WLLN (limit outside $P$).** We look at a **sequence of sets** $A_n = \lbrace \omega \in \Omega : |\bar{X}_n(\omega) - \mu| \ge \varepsilon \rbrace$, one for each $n$, and require their probabilities $P(A_n)$ to go to $0$ as $n \to \infty$. At any single large $n$, being far from $\mu$ is unlikely, but convergence in probability alone does not track which trajectories fall inside $A_n$ from one step to the next.
+- **SLLN (limit inside $P$).** We look at **one single set** of trajectories $C = \lbrace \omega \in \Omega : \lim_{n \to \infty} \bar{X}_n(\omega) = \mu \rbrace \subseteq \Omega$, and require $P(C) = 1$. For almost every individual trajectory $\omega$, the sample mean eventually enters any narrow band around $\mu$ and stays inside it forever.
+
+### Counterexample (the Typewriter Sequence)
+
+To see why convergence in probability does not imply almost sure convergence, take the sample space $\Omega = [0, 1]$ with the uniform probability measure (length), and define a sequence of indicator random variables $X_1, X_2, \dots$ that equal $1$ on a shrinking window that sweeps across $[0, 1]$ over and over, and $0$ everywhere else.
+
+- Sweep $1$ (width $1$) has $X_1 = \mathbf{1}_{[0, 1]}$.
+- Sweep $2$ (width $\frac{1}{2}$) has $X_2 = \mathbf{1}_{[0, 1/2]}$ and $X_3 = \mathbf{1}_{[1/2, 1]}$.
+- Sweep $3$ (width $\frac{1}{3}$) has $X_4 = \mathbf{1}_{[0, 1/3]}$, $X_5 = \mathbf{1}_{[1/3, 2/3]}$, and $X_6 = \mathbf{1}_{[2/3, 1]}$.
+- Sweep $k$ (width $\frac{1}{k}$) sweeps across $[0, 1]$ in $k$ consecutive subintervals of length $\frac{1}{k}$, and the process repeats forever.
+
+![](Attachments/typewriter-sequence.svg)
+
+This sequence behaves in two opposite ways.
+
+- **It converges in probability to $0$.** For any $\varepsilon \in (0, 1)$, the event $\lbrace |X_n - 0| \ge \varepsilon \rbrace$ is simply the active subinterval of width $\frac{1}{k}$, so $P(|X_n - 0| \ge \varepsilon) = \frac{1}{k} \to 0$ as $n \to \infty$.
+- **It fails almost sure convergence everywhere.** Pick any outcome $\omega_0 \in [0, 1]$. Because every sweep covers the entire interval $[0, 1]$, the window crosses $\omega_0$ once per sweep forever, so $X_n(\omega_0)$ equals $1$ infinitely often and $0$ infinitely often. The sequence $X_n(\omega_0)$ never converges for any $\omega_0 \in [0, 1]$, so $P(\lbrace \omega : \lim_{n \to \infty} X_n(\omega) = 0 \rbrace) = 0$.
+
+Different outcomes simply take turns being inside the shrinking "bad set" forever. Almost sure convergence (and therefore the SLLN) is strictly stronger because it rules this out. Therefore,
+
+$$
+X_n \xrightarrow{p} X \quad \nRightarrow \quad X_n \xrightarrow{\text{a.s.}} X
+$$
+
+## 11.8 Convergence in Distribution (Weak Convergence)
+
+**Definition (convergence in distribution).** Let $X_1, X_2, \dots$ be a sequence of random variables with cumulative distribution functions $F_{X_1}, F_{X_2}, \dots$, and let $X$ be a random variable with distribution function $F_X$ (see [6 Distribution Functions](06-distribution-functions.md)). We say that $X_n$ **converges in distribution** to $X$, and write $X_n \xrightarrow{d} X$ as $n \to \infty$, if
+
+$$
+\lim_{n \to \infty} F_{X_n}(x) = F_X(x)
+$$
+
+at every point $x \in \mathbb{R}$ where $F_X$ is continuous.
+
+Requiring convergence only at continuity points of $F_X$ avoids technical mismatches at jumps.
+
+Unlike almost sure convergence and convergence in probability, convergence in distribution only compares the shapes of the distributions $F_{X_n}$ and $F_X$, not how close $X_n(\omega)$ and $X(\omega)$ are at each outcome $\omega$. The random variables do not even need to live on the same probability space.
+
+It is the weakest of the three modes of convergence, forming the hierarchy
+
+$$
+X_n \xrightarrow{\text{a.s.}} X \quad \Rightarrow \quad X_n \xrightarrow{p} X \quad \Rightarrow \quad X_n \xrightarrow{d} X
+$$
+
+None of the reverse implications hold in general, with one useful exception. When the limit is a **constant** $c \in \mathbb{R}$, convergence in distribution and convergence in probability are equivalent ($X_n \xrightarrow{d} c \iff X_n \xrightarrow{p} c$).
+
 > [!NOTE]
-> **Difference between WLLN and SLLN**
+> **Key idea**
 >
-> - **WLLN.** For large $n$, the **probability** that the sample mean is far from $\mu$ is small.
-> - **SLLN.** With probability $1$, the sample mean will **eventually** stabilize around $\mu$ and stay close to it forever.
+> At every continuity point $x$ of $F_X$, convergence in distribution says that
+>
+> $$
+> \lim_{n \to \infty} P(X_n \le x) = P(X \le x) = P(X \in (-\infty, x])
+> $$
+>
+> In other words, for such sets, the probability that $X_n$ falls in the set converges to the probability that $X$ falls in the set. This convergence is **weaker** than convergence in probability.
+
+## 11.9 Characteristic Function
+
+**Definition (characteristic function).** Let $X$ be a random variable. Its **characteristic function** $\varphi_X : \mathbb{R} \to \mathbb{C}$ is defined for every $t \in \mathbb{R}$ by
+
+$$
+\varphi_X(t) = E[e^{itX}] = E[\cos(tX)] + i E[\sin(tX)]
+$$
+
+If $X$ is continuous with density $f_X$, then $\varphi_X$ coincides with the **Fourier transform** of $f_X$,
+
+$$
+\varphi_X(t) = \int_{-\infty}^{\infty} e^{itx} f_X(x) dx
+$$
+
+For a discrete random variable with probabilities $p_k = P(X = x_k)$, the integral becomes the sum $\varphi_X(t) = \sum_k e^{itx_k} p_k$.
+
+Because $|e^{itx}| = \sqrt{\cos^2(tx) + \sin^2(tx)} = 1$ for all $t, x \in \mathbb{R}$, three immediate properties hold for **every** random variable $X$.
+
+- **Existence.** $\varphi_X(t)$ always exists and is finite for every $t \in \mathbb{R}$, unlike the moment generating function $M_X(t) = E[e^{tX}]$ (see [9 Expected Value](09-expected-value.md)), which can diverge.
+- **Value at zero.** $\varphi_X(0) = E[e^0] = 1$.
+- **Boundedness.** $|\varphi_X(t)| \le E[|e^{itX}|] = 1$ for every $t \in \mathbb{R}$.
+
+Beyond these immediate properties, the characteristic function satisfies four fundamental properties.
+
+- **Uniqueness.** $\varphi_X$ uniquely determines the distribution of $X$. If $\varphi_X(t) = \varphi_Y(t)$ for all $t \in \mathbb{R}$, then $X \stackrel{d}{=} Y$.
+- **Kac's theorem (independence).** $X$ and $Y$ are independent if and only if $\varphi_{(X, Y)}(t_1, t_2) = \varphi_X(t_1) \varphi_Y(t_2)$ for all $t_1, t_2 \in \mathbb{R}$. Setting $t_1 = t_2 = t$ gives $\varphi_{X + Y}(t) = \varphi_X(t) \varphi_Y(t)$ for independent variables.
+- **Translation and scale.** For any constants $a, b \in \mathbb{R}$, $\varphi_{aX + b}(t) = e^{itb} \varphi_X(at)$.
+- **Relation with moments.** When the $k$-th moment $E[|X|^k] < \infty$ exists, $\varphi_X^{(k)}(0) = i^k E[X^k]$.
+
+**Example (normal distribution).** If $X \sim N(\mu, \sigma^2)$, its characteristic function is
+
+$$
+\varphi_X(t) = e^{it\mu - \frac{t^2}{2}\sigma^2}
+$$
+
+In particular, for a standard normal variable $Z \sim N(0, 1)$, $\varphi_Z(t) = e^{-\frac{t^2}{2}}$.
+
+## 11.10 Lévy-Cramér Continuity Theorem
+
+**Theorem (Lévy-Cramér Continuity Theorem).** Let $X_1, X_2, \dots$ be a sequence of random variables and $X$ be a random variable, with characteristic functions $\varphi_n$ and $\varphi$ respectively. Then
+
+$$
+X_n \xrightarrow{d} X \qquad \text{if and only if} \qquad \lim_{n \to \infty} \varphi_n(t) = \varphi(t) \quad \text{for every } t \in \mathbb{R}
+$$
+
+This theorem turns convergence in distribution into an ordinary pointwise limit of functions. That is especially useful for sums of independent random variables, because the characteristic function of a sum is simply the product of the individual characteristic functions, $\varphi_{X + Y}(t) = \varphi_X(t) \varphi_Y(t)$. Instead of computing distribution functions of sums directly, we can check that their characteristic functions converge to $\varphi(t)$ for every $t \in \mathbb{R}$.
+
+## 11.11 Weak Convergence for Random Vectors
+
+The Lévy-Cramér continuity theorem lets us extend weak convergence directly to **random vectors** in $\mathbb{R}^k$ (see [8 Multivariable Distributions](08-multivariable-distributions.md)). The **characteristic function** of a random vector $X = (X_1, \dots, X_k) \in \mathbb{R}^k$ is
+
+$$
+\varphi_X(t) = E[e^{i \langle t, X \rangle}]
+$$
+
+where $t = (t_1, \dots, t_k) \in \mathbb{R}^k$ and $\langle t, X \rangle = t_1 X_1 + \dots + t_k X_k$ is the dot product of $t$ and $X$.
+
+**Definition (weak convergence for random vectors).** A sequence of random vectors $X_n \in \mathbb{R}^k$ **converges in distribution** to a random vector $X \in \mathbb{R}^k$, written $X_n \xrightarrow{d} X$ as $n \to \infty$, if
+
+$$
+\lim_{n \to \infty} \varphi_{X_n}(t) = \varphi_X(t) \qquad \text{for every } t \in \mathbb{R}^k
+$$
 
 
