@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="440" viewBox="0 0 680 440" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937">
+<title>The typewriter sequence on [0, 1]. Each blue bar shows the subinterval where X_n = 1. As the sweeps progress, the bar width P(X_n = 1) shrinks from 1 to 1/2, 1/3, 1/4, tending to 0, so X_n converges in probability to 0. Yet any fixed point omega_0 (orange dashed line) is crossed by a blue bar in every sweep, so X_n(omega_0) equals 1 infinitely often and never converges</title>
+<rect width="680" height="440" fill="white"/>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/>
+  </marker>
+  <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M0,0 L10,5 L0,10 z" fill="#2a78d6"/>
+  </marker>
+</defs>
+
+<!-- Legend -->
+<rect x="85" y="21" width="26" height="8" rx="2" fill="#2a78d6"/>
+<text x="120" y="30">Interval where Xₙ(ω) = 1 (width P(Xₙ = 1) → 0)</text>
+<line x1="85" y1="52" x2="111" y2="52" stroke="#eb6834" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="120" y="57">Fixed outcome ω₀ ∈ [0, 1] (hit once in every sweep, so Xₙ(ω₀) ↛ 0)</text>
+
+<!-- Column header -->
+<text x="562" y="82" text-anchor="middle" font-size="13" fill="#4b5563">P(Xₙ = 1)</text>
+
+<!-- Vertical guide for fixed omega_0 = 0.6 (x = 85 + 0.6 * 420 = 337) -->
+<line x1="337" y1="88" x2="337" y2="386" stroke="#eb6834" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+<!-- Baselines [0, 1] where X_n = 0 -->
+<g stroke="#e5e7eb" stroke-width="2">
+  <line x1="85" y1="100" x2="505" y2="100"/>
+  <line x1="85" y1="132" x2="505" y2="132"/>
+  <line x1="85" y1="158" x2="505" y2="158"/>
+  <line x1="85" y1="190" x2="505" y2="190"/>
+  <line x1="85" y1="216" x2="505" y2="216"/>
+  <line x1="85" y1="242" x2="505" y2="242"/>
+  <line x1="85" y1="274" x2="505" y2="274"/>
+  <line x1="85" y1="300" x2="505" y2="300"/>
+  <line x1="85" y1="326" x2="505" y2="326"/>
+  <line x1="85" y1="352" x2="505" y2="352"/>
+</g>
+
+<!-- Active intervals where X_n = 1 -->
+<g fill="#2a78d6">
+  <!-- Sweep 1 (width 1 = 420px) -->
+  <rect x="85" y="96" width="420" height="8" rx="2"/>
+  <!-- Sweep 2 (width 1/2 = 210px) -->
+  <rect x="85" y="128" width="210" height="8" rx="2"/>
+  <rect x="295" y="154" width="210" height="8" rx="2"/>
+  <!-- Sweep 3 (width 1/3 = 140px) -->
+  <rect x="85" y="186" width="140" height="8" rx="2"/>
+  <rect x="225" y="212" width="140" height="8" rx="2"/>
+  <rect x="365" y="238" width="140" height="8" rx="2"/>
+  <!-- Sweep 4 (width 1/4 = 105px) -->
+  <rect x="85" y="270" width="105" height="8" rx="2"/>
+  <rect x="190" y="296" width="105" height="8" rx="2"/>
+  <rect x="295" y="322" width="105" height="8" rx="2"/>
+  <rect x="400" y="348" width="105" height="8" rx="2"/>
+</g>
+
+<!-- Hits on omega_0 (X_1, X_3, X_5, X_9) -->
+<g fill="#eb6834" stroke="white" stroke-width="1.5">
+  <circle cx="337" cy="100" r="5"/>
+  <circle cx="337" cy="158" r="5"/>
+  <circle cx="337" cy="216" r="5"/>
+  <circle cx="337" cy="326" r="5"/>
+</g>
+
+<!-- Row labels -->
+<g text-anchor="end" font-style="italic" font-size="14">
+  <text x="72" y="105">X<tspan font-size="10" dy="3" font-style="normal">1</tspan></text>
+  <text x="72" y="137">X<tspan font-size="10" dy="3" font-style="normal">2</tspan></text>
+  <text x="72" y="163">X<tspan font-size="10" dy="3" font-style="normal">3</tspan></text>
+  <text x="72" y="195">X<tspan font-size="10" dy="3" font-style="normal">4</tspan></text>
+  <text x="72" y="221">X<tspan font-size="10" dy="3" font-style="normal">5</tspan></text>
+  <text x="72" y="247">X<tspan font-size="10" dy="3" font-style="normal">6</tspan></text>
+  <text x="72" y="279">X<tspan font-size="10" dy="3" font-style="normal">7</tspan></text>
+  <text x="72" y="305">X<tspan font-size="10" dy="3" font-style="normal">8</tspan></text>
+  <text x="72" y="331">X<tspan font-size="10" dy="3" font-style="normal">9</tspan></text>
+  <text x="72" y="357">X<tspan font-size="10" dy="3" font-style="normal">10</tspan></text>
+</g>
+
+<!-- Sweep probability labels and brackets -->
+<g stroke="#d1d5db" stroke-width="1.2" fill="none">
+  <path d="M518,128 L525,128 L525,162 L518,162"/>
+  <path d="M518,186 L525,186 L525,246 L518,246"/>
+  <path d="M518,270 L525,270 L525,356 L518,356"/>
+</g>
+<g text-anchor="middle" font-size="13" fill="#2a78d6" font-weight="bold">
+  <text x="562" y="105">1</text>
+  <text x="562" y="150">1/2</text>
+  <text x="562" y="221">1/3</text>
+  <text x="562" y="318">1/4</text>
+</g>
+<line x1="612" y1="100" x2="612" y2="352" stroke="#2a78d6" stroke-width="2" marker-end="url(#arrow-blue)"/>
+<text x="612" y="374" text-anchor="middle" font-size="13" fill="#2a78d6" font-weight="bold">→ 0</text>
+
+<!-- Bottom axis for Omega = [0, 1] -->
+<line x1="65" y1="386" x2="530" y2="386" stroke="#1f2937" stroke-width="1.5" marker-end="url(#arrow)"/>
+<g stroke="#1f2937" stroke-width="1.5">
+  <line x1="85" y1="381" x2="85" y2="391"/>
+  <line x1="295" y1="381" x2="295" y2="391"/>
+  <line x1="505" y1="381" x2="505" y2="391"/>
+</g>
+<line x1="337" y1="380" x2="337" y2="392" stroke="#eb6834" stroke-width="2"/>
+<g text-anchor="middle" font-size="13">
+  <text x="85" y="407">0</text>
+  <text x="295" y="407">1/2</text>
+  <text x="505" y="407">1</text>
+</g>
+<text x="337" y="408" text-anchor="middle" font-size="14" font-weight="bold" fill="#eb6834">ω₀</text>
+<text x="542" y="391" font-style="italic" font-size="15">Ω</text>
+<text x="337" y="429" text-anchor="middle" font-size="12" fill="#eb6834">Xₙ(ω₀) = 1, 0, 1, 0, 1, 0, 0, 0, 1, 0, ...</text>
+</svg>
