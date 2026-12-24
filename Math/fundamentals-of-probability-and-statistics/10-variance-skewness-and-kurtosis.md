@@ -34,7 +34,7 @@ In the example, $D(X) = 0$ and $D(Y) = 5$. For a fair die, the deviations from $
 
 ## 10.2 Variance
 
-A measure of dispersion must be the expected value of a quantity that is never negative, so that the deviations in opposite directions cannot cancel. The absolute value is one solution, and a square is the usual one. The **variance** uses the square of the deviations, and it is one of the most used measures of dispersion.
+A measure of dispersion must be the expected value of a quantity that is never negative, so that the deviations in opposite directions cannot cancel. The absolute value is one solution, and a square is the usual one because $|x - \mu|$ is not differentiable at $x = \mu$, whereas squaring gives a smooth function with clean algebraic properties. The **variance** uses the square of the deviations, and it is one of the most used measures of dispersion.
 
 $$
 V[X] = \sigma^2 = \mu_2 = E[(X - \mu)^2] = \int_{C_X} (x - \mu)^2 f(x) dx
@@ -53,7 +53,7 @@ Let $X$ and $Y$ be random variables with finite variances, and let $c$ be a cons
 - **Non-negativity.** $V[X] \ge 0$, because $(X - \mu)^2$ is never negative.
 - **Constants.** $V[c] = 0$, because $E[c] = c$, so the deviation $c - c$ is always $0$. In the example of 10.1, $X = 5$ is a constant, so $V[X] = 0$.
 - **Calculation formula.** $V[X] = E[X^2] - E^2[X]$, where $E^2[X] = (E[X])^2$. Linearity and the property of constants give $E[X^2 - 2\mu X + \mu^2] = E[X^2] - 2\mu E[X] + \mu^2 = E[X^2] - \mu^2$, which is the case $k = 2$ of the König–Huygens–Steiner theorem. We need only $E[X]$ and $E[X^2]$, and not the deviation of each value. For a fair die, $V[X] = \frac{91}{6} - 3.5^2 = \frac{35}{12}$.
-- **Sum and difference.** $V[X \pm Y] = V[X] + V[Y] \pm 2 Cov[X, Y]$, with the **covariance** $Cov[X, Y] = E[(X - \mu_X)(Y - \mu_Y)]$, which measures how $X$ and $Y$ vary together. It is the middle term of the square $\left((X - \mu_X) \pm (Y - \mu_Y)\right)^2$. If $X$ and $Y$ are independent, $Cov[X, Y] = E[XY] - E[X] E[Y] = 0$, so $V[X \pm Y] = V[X] + V[Y]$, and the variance of the difference is also a sum. For two independent fair dice, $V[X + Y] = \frac{35}{6}$. For $Y = X$, $Cov[X, X] = V[X]$, so $V[2X] = 4 V[X]$, which agrees with the scale property.
+- **Sum and difference.** $V[X \pm Y] = V[X] + V[Y] \pm 2 \text{Cov}[X, Y]$, with the **covariance** $\text{Cov}[X, Y] = E[(X - \mu_X)(Y - \mu_Y)]$ (see [11 Covariance and Correlation](11-covariance-and-correlation.md)), which measures how $X$ and $Y$ vary together. It is the middle term of the square $\left((X - \mu_X) \pm (Y - \mu_Y)\right)^2$. If $X$ and $Y$ are independent, $\text{Cov}[X, Y] = E[XY] - E[X] E[Y] = 0$, so $V[X \pm Y] = V[X] + V[Y]$, and the variance of the difference is also a sum. For two independent fair dice, $V[X + Y] = \frac{35}{6}$. For $Y = X$, $\text{Cov}[X, X] = V[X]$, so $V[2X] = 4 V[X]$, which agrees with the scale property.
 - **Translation.** $V[X \pm c] = V[X]$, because the mean also changes by $\pm c$, so the deviation $(X \pm c) - (\mu \pm c) = X - \mu$ does not change. A translation moves the distribution, but it does not change its dispersion.
 - **Scale.** $V[cX] = c^2 V[X]$, because the deviation $c(X - \mu)$ has the square $c^2 (X - \mu)^2$. If $X$ changes from euros to cents, with $c = 100$, the variance becomes $10000$ times larger.
 
@@ -65,7 +65,7 @@ $$
 \sigma[X] = +\sqrt{\sigma^2} = +\sqrt{E[(X - \mu)^2]}
 $$
 
-The variance squares the deviations, so its units are the square of the units of $X$. For example, if $X$ is in euros, $V[X]$ is in euros squared. The standard deviation has the same units as $X$ and its mean, so its interpretation is clearer and more intuitive.
+The variance squares the deviations, so its units are the square of the units of $X$. For example, if $X$ is in euros, $V[X]$ is in euros squared. The standard deviation has the same units as $X$ and its mean, so its interpretation is clearer and more intuitive. In algebraic work and proofs, however, always operate with variances and take the square root only at the end.
 
 In the example of 10.1, $\sigma[X] = 0$ and $\sigma[Y] = \sqrt{25} = 5$, which is the distance of each value of $Y$ from the mean. For a fair die, $\sigma[X] = \sqrt{\frac{35}{12}} \approx 1.71$.
 
@@ -76,7 +76,7 @@ Each property of the variance in 10.2.1 gives a property of the standard deviati
 - **Non-negativity.** $\sigma[X] \ge 0$. The positive square root is never negative, and it always exists, because $V[X] \ge 0$.
 - **Constants.** $\sigma[c] = +\sqrt{0} = 0$.
 - **Calculation formula.** $\sigma[X] = +\sqrt{E[X^2] - E^2[X]}$. For a fair die, $\sigma[X] = \sqrt{\frac{91}{6} - 3.5^2} \approx 1.71$.
-- **Sum and difference.** $\sigma[X \pm Y] = +\sqrt{V[X] + V[Y] \pm 2 Cov[X, Y]}$. The standard deviations do not add, even for independent variables. For two independent fair dice, $\sigma[X + Y] = \sqrt{\frac{35}{6}} \approx 2.42$, but $\sigma[X] + \sigma[Y] \approx 3.42$.
+- **Sum and difference.** $\sigma[X \pm Y] = +\sqrt{V[X] + V[Y] \pm 2 \text{Cov}[X, Y]}$. The standard deviations do not add, even for independent variables. For two independent fair dice, $\sigma[X + Y] = \sqrt{\frac{35}{6}} \approx 2.42$, but $\sigma[X] + \sigma[Y] \approx 3.42$.
 - **Translation.** $\sigma[X \pm c] = \sigma[X]$.
 - **Scale.** $\sigma[cX] = |c| \sigma[X]$, because $+\sqrt{c^2} = |c|$. If $X$ changes from euros to cents, the standard deviation becomes $100$ times larger. For $c = -1$, $\sigma[-X] = \sigma[X]$.
 
@@ -107,7 +107,7 @@ $$
 MSE(c) = V[X] + (\mu - c)^2 \ge V[X]
 $$
 
-This is the result of the Huygens–Steiner theorem in [9 Expected Value](09-expected-value.md). For a fair die, $MSE(3) = \frac{35}{12} + 0.5^2 = \frac{19}{6} \approx 3.17$, which is larger than $V[X] = \frac{35}{12} \approx 2.92$.
+This is the result of the Huygens–Steiner theorem in [9 Expected Value](09-expected-value.md). For a fair die, $MSE(3) = \frac{35}{12} + 0.5^2 = \frac{19}{6} \approx 3.17$, which is larger than $V[X] = \frac{35}{12} \approx 2.92$. In statistics, when $X$ is an estimator $\hat{\theta}$ of an unknown parameter $c = \theta$, this identity becomes the **bias–variance decomposition**, $MSE(\hat{\theta}) = V[\hat{\theta}] + (\text{Bias}(\hat{\theta}))^2$.
 
 ## 10.6 Standardization of a Random Variable
 
@@ -158,4 +158,13 @@ $$
 
 The fourth power makes all the deviations positive and gives much more weight to the large deviations, so $g_4$ is large when the tails are heavy. The division by $\sigma^4$ removes the units, so $g_4 = E[(X^\ast)^4]$ for the standardized variable.
 
-The kurtosis of a normal distribution is $3$ for every $\mu$ and $\sigma$, so the normal distribution is the reference for the types of distributions by their kurtosis. For a fair die, $\mu_4 = \frac{707}{48}$ and $\sigma^4 = \left(\frac{35}{12}\right)^2$, so $g_4 = \frac{2121}{1225} \approx 1.73$, which is smaller than $3$. For the exponential distribution, $\alpha_4 = \frac{24}{\lambda^4}$ and the König–Huygens–Steiner theorem give $\mu_4 = \frac{9}{\lambda^4}$, so $g_4 = 9$, which is larger than $3$.
+The kurtosis of a normal distribution is $3$ for every $\mu$ and $\sigma$, so it is the reference for classifying distributions by tail weight. Because of this, many textbooks and software libraries report **excess kurtosis** $g_4 - 3$ instead of $g_4$, so that a normal distribution has excess kurtosis $0$. Always check which convention is used.
+
+- **Mesokurtic** ($g_4 = 3$, excess $0$). Tails like those of the normal distribution.
+- **Leptokurtic** ($g_4 > 3$, excess $> 0$). Heavier tails (e.g., exponential, where $\alpha_4 = \frac{24}{\lambda^4}$ and König–Huygens–Steiner give $\mu_4 = \frac{9}{\lambda^4}$ and $g_4 = 9$).
+- **Platykurtic** ($g_4 < 3$, excess $< 0$). Lighter tails (e.g., fair die, where $\mu_4 = \frac{707}{48}$ and $\sigma^4 = \left(\frac{35}{12}\right)^2$ give $g_4 = \frac{2121}{1225} \approx 1.73$).
+
+> [!NOTE]
+> **Role in finance**
+>
+> In risk management, heavier tails usually increase VaR and required capital at high confidence levels, but not at every level. With equal variance, a Student's t with $5$ degrees of freedom has a larger VaR than the normal at 99% ($2.61 \sigma$ against $2.33 \sigma$) and a smaller one at 95% ($1.56 \sigma$ against $1.64 \sigma$). In option pricing, skewness and excess kurtosis relative to the normal assumption of Black–Scholes appear in the **volatility skew and smile**. Market demand for out-of-the-money puts as downside protection bids up their prices, and pricing models calibrate to that implied distribution rather than adding fat tails for prudence.

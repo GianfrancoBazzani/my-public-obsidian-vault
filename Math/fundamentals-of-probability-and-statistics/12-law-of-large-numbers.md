@@ -1,4 +1,4 @@
-# 11 Law of Large Numbers
+# 12 Law of Large Numbers
 
 The **Law of Large Numbers (LLN)** states that the average of a large number of independent, identical random trials approaches the expected value of the distribution as the sample size $n$ grows (see [9 Expected Value](09-expected-value.md)).
 
@@ -18,7 +18,7 @@ $$
 
 We want to know whether this sequence of random variables converges to a constant, what that constant is when it does, and what it means for a sequence of random variables to converge, that is, in which sense the convergence holds. The law has two main forms, the **Weak Law of Large Numbers (WLLN)** and the **Strong Law of Large Numbers (SLLN)**, which differ in the type of convergence represented by the arrow.
 
-## 11.1 Chebyshev's Inequality
+## 12.1 Chebyshev's Inequality
 
 To study how tightly a random variable concentrates around its mean, we need an upper bound on the probability of large deviations that works without knowing the exact shape of the distribution. **Chebyshev's inequality** provides this bound in a general form using a non-negative function $\varphi$, and yields the classical variance bound as a special case (see [10 Variance, Skewness and Kurtosis](10-variance-skewness-and-kurtosis.md)).
 
@@ -64,7 +64,7 @@ For any distribution with finite variance, at most $\frac{1}{4}$ ($25\%$) of the
 >
 > Chebyshev's inequality gives an **upper bound** on the probability that $X$ moves away from its mean $\mu$ by an amount $\varepsilon$. If the **variance is small**, it is unlikely that $X$ deviates from its mean $\mu$ by more than $\varepsilon$.
 
-## 11.2 Convergence in Probability
+## 12.2 Convergence in Probability
 
 **Definition (convergence in probability).** Let $X_1, X_2, \dots$ be a sequence of random variables and $X$ be a random variable on the same probability space $(\Omega, \Sigma, P)$. We say that $X_n$ **converges in probability** to $X$, and write $X_n \xrightarrow{p} X$ as $n \to \infty$, if for every $\varepsilon > 0$,
 
@@ -85,7 +85,7 @@ When the limit is a constant $\mu$ (viewed as the constant random variable $X(\o
 >
 > The probability (or measure) of the event $\lbrace |X_n - X| \ge \varepsilon \rbrace$, with $\varepsilon > 0$ fixed, **tends to zero** as $n \to \infty$.
 
-## 11.3 Weak Law of Large Numbers (WLLN)
+## 12.3 Weak Law of Large Numbers (WLLN)
 
 **Theorem (Weak Law of Large Numbers).** Let $X_1, X_2, \dots$ be i.i.d. random variables with finite expected value $\mu = E[X_i]$ and finite variance $\sigma^2 = V[X_i]$. Then the sample mean $\bar{X}_n$ converges in probability to $\mu$,
 
@@ -123,7 +123,7 @@ For a tolerance of $\varepsilon = 0.05$, the table below gives the probability t
 
 With $50$ tosses, missing the band happens almost half the time. With $100$ tosses it drops to about a third, and with $1000$ tosses it happens less than $1$ in $500$ runs. This happens not because the coin remembers past streaks, but because random fluctuations in the head count grow like $\sqrt{n}$ while the denominator grows like $n$, diluting them as $n$ increases.
 
-## 11.4 Almost Sure Convergence
+## 12.4 Almost Sure Convergence
 
 **Definition (almost sure convergence).** Let $X_1, X_2, \dots$ be a sequence of random variables and $X$ be a random variable on the same probability space $(\Omega, \Sigma, P)$. We say that $X_n$ **converges almost surely** to $X$, and write $X_n \xrightarrow{\text{a.s.}} X$ as $n \to \infty$, if
 
@@ -141,7 +141,7 @@ Notice the difference with convergence in probability. In convergence in probabi
 
 Almost sure convergence is strictly stronger than convergence in probability, because $X_n \xrightarrow{\text{a.s.}} X$ always implies $X_n \xrightarrow{p} X$, whereas the converse does not hold in general.
 
-## 11.5 Kolmogorov's Theorem
+## 12.5 Kolmogorov's Theorem
 
 **Definition (integrability).** A random variable $X$ is **integrable** if $E[|X|] < \infty$ (see [9 Expected Value](09-expected-value.md)).
 
@@ -155,7 +155,7 @@ and, in that case, $E[X_n] = \mu$.
 
 Unlike the Chebyshev proof of the WLLN, Kolmogorov's theorem does not require a finite variance $\sigma^2$. Integrability ($E[|X_n|] < \infty$) is both sufficient and necessary for $\frac{S_n}{n}$ to converge almost surely to a finite constant. Because almost sure convergence implies convergence in probability, it also gives the WLLN under integrability alone.
 
-## 11.6 Strong Law of Large Numbers (SLLN)
+## 12.6 Strong Law of Large Numbers (SLLN)
 
 Kolmogorov's theorem gives the **Strong Law of Large Numbers (SLLN)**. It states that for **almost every trajectory $\omega \in \Omega$**, the sample mean converges to the expected value $\mu$,
 
@@ -165,7 +165,7 @@ $$
 
 Here a **trajectory** is one complete realization of the sequence of trials, such as one infinite sequence of coin tosses. This provides the mathematical justification for the intuitive idea that the average of many independent observations approaches the expected value.
 
-## 11.7 Difference between WLLN and SLLN
+## 12.7 Difference between WLLN and SLLN
 
 Both laws are statements about subsets of the sample space $\Omega$, and both take $n \to \infty$, but they apply the limit in different places.
 
@@ -194,7 +194,7 @@ $$
 X_n \xrightarrow{p} X \quad \nRightarrow \quad X_n \xrightarrow{\text{a.s.}} X
 $$
 
-## 11.8 Convergence in Distribution (Weak Convergence)
+## 12.8 Convergence in Distribution (Weak Convergence)
 
 **Definition (convergence in distribution).** Let $X_1, X_2, \dots$ be a sequence of random variables with cumulative distribution functions $F_{X_1}, F_{X_2}, \dots$, and let $X$ be a random variable with distribution function $F_X$ (see [6 Distribution Functions](06-distribution-functions.md)). We say that $X_n$ **converges in distribution** to $X$, and write $X_n \xrightarrow{d} X$ as $n \to \infty$, if
 
@@ -227,7 +227,7 @@ None of the reverse implications hold in general, with one useful exception. Whe
 >
 > In other words, for such sets, the probability that $X_n$ falls in the set converges to the probability that $X$ falls in the set. This convergence is **weaker** than convergence in probability.
 
-## 11.9 Characteristic Function
+## 12.9 Characteristic Function
 
 **Definition (characteristic function).** Let $X$ be a random variable. Its **characteristic function** $\varphi_X : \mathbb{R} \to \mathbb{C}$ is defined for every $t \in \mathbb{R}$ by
 
@@ -264,7 +264,7 @@ $$
 
 In particular, for a standard normal variable $Z \sim N(0, 1)$, $\varphi_Z(t) = e^{-\frac{t^2}{2}}$.
 
-## 11.10 Lévy-Cramér Continuity Theorem
+## 12.10 Lévy-Cramér Continuity Theorem
 
 **Theorem (Lévy-Cramér Continuity Theorem).** Let $X_1, X_2, \dots$ be a sequence of random variables and $X$ be a random variable, with characteristic functions $\varphi_n$ and $\varphi$ respectively. Then
 
@@ -274,7 +274,7 @@ $$
 
 This theorem turns convergence in distribution into an ordinary pointwise limit of functions. That is especially useful for sums of independent random variables, because the characteristic function of a sum is simply the product of the individual characteristic functions, $\varphi_{X + Y}(t) = \varphi_X(t) \varphi_Y(t)$. Instead of computing distribution functions of sums directly, we can check that their characteristic functions converge to $\varphi(t)$ for every $t \in \mathbb{R}$.
 
-## 11.11 Weak Convergence for Random Vectors
+## 12.11 Weak Convergence for Random Vectors
 
 The Lévy-Cramér continuity theorem lets us extend weak convergence directly to **random vectors** in $\mathbb{R}^k$ (see [8 Multivariable Distributions](08-multivariable-distributions.md)). The **characteristic function** of a random vector $X = (X_1, \dots, X_k) \in \mathbb{R}^k$ is
 

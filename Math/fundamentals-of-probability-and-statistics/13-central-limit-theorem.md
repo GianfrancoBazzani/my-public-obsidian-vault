@@ -1,8 +1,8 @@
-# 12 Central Limit Theorem
+# 13 Central Limit Theorem
 
-The **Law of Large Numbers** tells us that the sample mean $\bar{X}_n = \frac{1}{n}\sum_{i=1}^{n} X_i$ of i.i.d. random variables approaches the expected value $\mu$ as $n \to \infty$ (see [11 Law of Large Numbers](11-law-of-large-numbers.md)). The **Central Limit Theorem (CLT)** tells us how the remaining fluctuations around $\mu$ behave: once centered and rescaled, they follow a **standard normal distribution** $N(0, 1)$, regardless of the original distribution of $X_i$.
+The **Law of Large Numbers** tells us that the sample mean $\bar{X}_n = \frac{1}{n}\sum_{i=1}^{n} X_i$ of i.i.d. random variables approaches the expected value $\mu$ as $n \to \infty$ (see [12 Law of Large Numbers](12-law-of-large-numbers.md)). The **Central Limit Theorem (CLT)** tells us how the remaining fluctuations around $\mu$ behave: once centered and rescaled, they follow a **standard normal distribution** $N(0, 1)$, regardless of the original distribution of $X_i$.
 
-## 12.1 Classical Central Limit Theorem
+## 13.1 Classical Central Limit Theorem
 
 **Theorem (Classical Central Limit Theorem).** Let $X_1, X_2, \dots$ be i.i.d. random variables with finite mean $\mu = E[X_i]$ and finite variance $0 < \sigma^2 = V[X_i] < \infty$, and let $S_n = \sum_{i=1}^{n} X_i$. Then
 
@@ -29,14 +29,14 @@ $$
 - **Standardized perturbations** $\frac{X_i - \mu}{\sigma}$ center each variable at $0$ and scale its variance to $1$ (see [10 Variance, Skewness and Kurtosis](10-variance-skewness-and-kurtosis.md)).
 - **Averaging** $\frac{1}{n}\sum_{i=1}^{n}$ lets positive and negative deviations offset one another, concentrating the mean around $0$ with typical error of order $\frac{1}{\sqrt{n}}$.
 - **Scaling by $\sqrt{n}$** magnifies those shrinking fluctuations back to variance $1$, the exact scale of the typical oscillations, where the limit neither collapses to $0$ nor blows up.
-- **Why the Gaussian emerges.** In terms of the characteristic function (see [11 Law of Large Numbers](11-law-of-large-numbers.md)), taking $n \to \infty$ causes all higher-order terms (skewness, kurtosis, and other shape details) to vanish, leaving only the Gaussian form determined by the variance.
+- **Why the Gaussian emerges.** In terms of the characteristic function (see [12 Law of Large Numbers](12-law-of-large-numbers.md)), taking $n \to \infty$ causes all higher-order terms (skewness, kurtosis, and other shape details) to vanish, leaving only the Gaussian form determined by the variance.
 
 > [!NOTE]
 > **Key idea**
 >
 > The LLN says $\bar{X}_n$ converges to $\mu$. The CLT zooms in by $\sqrt{n}$ and shows that $\sqrt{n}(\bar{X}_n - \mu)$ behaves like $N(0, \sigma^2)$ for any i.i.d. distribution with finite variance.
 
-## 12.2 Lindeberg-Feller Theorem
+## 13.2 Lindeberg-Feller Theorem
 
 The classical CLT assumes all variables share the same distribution. The **Lindeberg-Feller theorem** drops that assumption and applies to independent variables with **different distributions**, even distributions that change with $n$ (a **triangular array** $\lbrace X_{nj} : j = 1, \dots, k_n \rbrace$), as long as no single variable dominates the total variance.
 
@@ -71,11 +71,11 @@ Without the indicator $\mathbf{1}_{\lbrace |X_{nj} - E[X_{nj}]| > t \sigma_n \rb
 >
 > Identical distributions are not needed for a normal limit, only **independence** and the **Lindeberg condition**, which ensures the total variance comes from many small contributions rather than a few dominant terms.
 
-## 12.3 Multivariate Central Limit Theorem
+## 13.3 Multivariate Central Limit Theorem
 
-Another generalization extends the CLT from single random variables to **random vectors** in $\mathbb{R}^k$ (see [8 Multivariable Distributions](08-multivariable-distributions.md)), using weak convergence for random vectors (see [11 Law of Large Numbers](11-law-of-large-numbers.md)).
+Another generalization extends the CLT from single random variables to **random vectors** in $\mathbb{R}^k$ (see [8 Multivariable Distributions](08-multivariable-distributions.md)), using weak convergence for random vectors (see [12 Law of Large Numbers](12-law-of-large-numbers.md)).
 
-**Theorem (Multivariate Central Limit Theorem).** Let $\lbrace X_n \rbrace_{n=1}^{\infty}$ be a sequence of i.i.d. random vectors in $\mathbb{R}^k$ with finite mean vector $\mu = E[X_1] \in \mathbb{R}^k$ and finite covariance matrix $\Sigma = V[X_1] \in \mathbb{R}^{k \times k}$. Then
+**Theorem (Multivariate Central Limit Theorem).** Let $\lbrace X_n \rbrace_{n=1}^{\infty}$ be a sequence of i.i.d. random vectors in $\mathbb{R}^k$ with finite mean vector $\mu = E[X_1] \in \mathbb{R}^k$ and finite covariance matrix $\Sigma = V[X_1] \in \mathbb{R}^{k \times k}$ (see [11 Covariance and Correlation](11-covariance-and-correlation.md)). Then
 
 $$
 \frac{1}{\sqrt{n}} \sum_{i=1}^{n} (X_i - \mu) = \sqrt{n} (\bar{X}_n - \mu) \xrightarrow{d} N_k(0, \Sigma) \qquad \text{as } n \to \infty

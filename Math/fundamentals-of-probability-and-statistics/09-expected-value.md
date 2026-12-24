@@ -45,7 +45,7 @@ $$
 E[X] = \sum_{i=1}^{\infty} x_i p_i \qquad E[X] = \int_{-\infty}^{\infty} x f(x) dx
 $$
 
-These formulas apply only when the same series or integral with $|x_i|$ or $|x|$ in place of $x_i$ or $x$ is finite.
+These formulas apply only when the same series or integral with $|x_i|$ or $|x|$ in place of $x_i$ or $x$ is finite. Both cases unify into the Lebesgue–Stieltjes integral $E[X] = \int_{-\infty}^{\infty} x dF(x)$ using the distribution function $F$.
 
 > [!NOTE]
 > **The expected value is not the average**
@@ -115,7 +115,15 @@ $$
 \sum_i |x_i| p_i < \infty \qquad \int_{-\infty}^{\infty} |x| f(x) dx < \infty
 $$
 
-This is the condition of the formulas in the definition of the expected value. It is necessary because a series that converges, but not absolutely, can change its sum when the order of its terms changes, and $E[X]$ must not depend on the order of the values $x_i$. For example, the Cauchy distribution has $\int_{-\infty}^{\infty} |x| f(x) dx = \infty$, so it has no expected value, although its density is symmetric about its center (see [6 Distribution Functions](06-distribution-functions.md)).
+This is the condition of the formulas in the definition of the expected value. It is necessary because a series that converges, but not absolutely, can change its sum when the order of its terms changes, and $E[X]$ must not depend on the order of the values $x_i$.
+
+**Proof (positive and negative parts).** Write $X^+ = \max(0, X) \ge 0$ and $X^- = \max(0, -X) \ge 0$, so that $X = X^+ - X^-$ and $|X| = X^+ + X^-$. By definition, $E[X] = E[X^+] - E[X^-]$, which is finite if and only if both terms are finite. Both terms are non-negative, so this holds if and only if their sum $E[X^+] + E[X^-] = E[|X|]$ is finite. The same decomposition gives the triangle inequality below, because $|E[X^+] - E[X^-]| \le E[X^+] + E[X^-]$.
+
+For example, the standard Cauchy distribution $f(x) = \frac{1}{\pi(1 + x^2)}$ has no expected value, although its density is symmetric about $0$ (see [6 Distribution Functions](06-distribution-functions.md)). The positive part already diverges, and by symmetry so does the negative part, so $E[X]$ would be $\infty - \infty$.
+
+$$
+\int_{0}^{\infty} \frac{x}{\pi(1 + x^2)} dx = \left[ \frac{1}{2\pi} \ln(1 + x^2) \right]_{0}^{\infty} = \infty
+$$
 
 ### 9.3.5 Triangle Inequality
 
@@ -145,6 +153,18 @@ Unlike linearity, this property needs independence. The dependent variables in [
 
 A constant $c$ is a random variable with the single value $c$ and the probability $1$, so $E[c] = c \cdot 1 = c$. In particular, $E[\mu] = \mu$, because the mean $\mu = E[X]$ is a constant.
 
+### 9.3.8 Jensen's Inequality
+
+**Theorem (Jensen's inequality).** If $g \colon \mathbb{R} \to \mathbb{R}$ is a convex function and both $E[X]$ and $E[g(X)]$ are finite, then
+
+$$
+g(E[X]) \le E[g(X)]
+$$
+
+If $g$ is concave, the inequality reverses, so $g(E[X]) \ge E[g(X)]$.
+
+Immediate special cases include the triangle inequality $|E[X]| \le E[|X|]$ ($g(x) = |x|$), non-negativity of variance $(E[X])^2 \le E[X^2]$ ($g(x) = x^2$), and $E[\ln X] \le \ln E[X]$ for $X > 0$ (concave $g(x) = \ln x$, which explains risk aversion in expected utility; see 9.5.4). In practice, Jensen's inequality is why a nonlinear function of an expectation generally differs from the expectation of that function (e.g., convexity adjustments in derivative pricing).
+
 ## 9.4 Moments About the Origin and About the Mean
 
 A moment of order $k$ is the expected value $E[(X - c)^k]$ of a power of the deviation of $X$ from a reference point $c$. The reference point is the origin $c = 0$ or the mean $c = \mu$, which gives the two types of moments. The word moment comes from mechanics, where the moment of order $k$ of a mass $m$ at the distance $d$ from a point is $d^k m$. With the probabilities as the masses, the center of gravity is a moment of order $1$ and the moment of inertia is a moment of order $2$.
@@ -165,7 +185,7 @@ For $k = 0$, $\alpha_0 = E[1] = 1$ for every $X$, which is the total mass, and f
 
 ### 9.4.2 Laplace–Stieltjes Transform
 
-The **Laplace–Stieltjes transform** of $X$ gives all the moments about the origin from one integral and its derivatives.
+Computing $\alpha_k = \int_{C_X} x^k f(x) dx$ directly for high orders $k$ often requires repeated integration by parts. The **Laplace–Stieltjes transform** avoids this by applying an integral transform with kernel $e^{-sx}$, letting us extract all moments about the origin by differentiating one integral at $0$.
 
 $$
 \mathcal{L}\lbrace f(x) \rbrace(s) = \int_{C_X} e^{-sx} f(x) dx = E[e^{-sX}], \quad \text{Re}(s) > 0
