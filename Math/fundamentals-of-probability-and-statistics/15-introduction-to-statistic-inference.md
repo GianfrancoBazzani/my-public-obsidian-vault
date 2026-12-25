@@ -184,3 +184,63 @@ The factor $\frac{n}{n-1}$ is a correction, because $\hat{\mu}_2$ is, on average
 > **The name "sample variance"**
 >
 > Many books in English use it for $S^2$, not for $\hat{\mu}_2$. Always check if the formula divides by $n$ or by $n - 1$.
+
+## 15.11 Empirical Distribution
+
+The moments summarize the sample in a few numbers. The empirical distribution uses the whole sample to estimate $F$ itself.
+
+**Definition (empirical distribution function).** For a sample $x_1, x_2, \dots, x_n$ and each $x \in \mathbb{R}$, the **empirical distribution function** is the proportion of observations less than or equal to $x$.
+
+$$
+F_n^\ast(x) = \frac{\text{number of observations } x_i \le x}{n} = \frac{1}{n} \sum_{i=1}^{n} \mathbf{1}_{(-\infty, x]}(x_i)
+$$
+
+The **indicator function** $\mathbf{1}_{(-\infty, x]}(x_i)$ is $1$ if $x_i \le x$ and $0$ if not, so the sum counts the observations up to $x$.
+
+$F_n^\ast$ is a **step function** that increases by $\frac{1}{n}$ at each observation. If a value appears $m$ times, the step is $\frac{m}{n}$.
+
+**Example (five weights).** For $72$, $58$, $81$, $64$ and $67$ kg, each step is $\frac{1}{5} = 0.2$. At $x = 70$, $F_5^\ast(70) = \frac{3}{5} = 0.6$, because three of the five weights are at most $70$ kg.
+
+![Empirical distribution function of five weights, a step function that increases by 0.2 at 58, 64, 67, 72 and 81 kg, from 0 to 1](Attachments/empirical-distribution.svg)
+
+> [!NOTE]
+> **Key idea**
+>
+> $F(x)$ is the probability of a value of at most $x$ in the population, and $F_n^\ast(x)$ is the proportion of such values in the sample. For each $x$, this proportion is an average, so it approaches $F(x)$ as $n$ grows (see [12 Law of Large Numbers](12-law-of-large-numbers.md)).
+
+## 15.12 Glivenko-Cantelli Theorem
+
+The law of large numbers gives $F_n^\ast(x) \to F(x)$ separately for each $x$. The Glivenko-Cantelli theorem is stronger, because $F_n^\ast$ **converges uniformly** to $F$, which means that the whole function approaches $F$ at all $x$ at the same time.
+
+The distance between the two functions is the largest vertical gap between their graphs, which is the **supremum norm**.
+
+$$
+\lVert F_n^\ast - F \rVert_{L^\infty} := \sup_{x \in \mathbb{R}} |F_n^\ast(x) - F(x)|
+$$
+
+**Theorem (Glivenko-Cantelli).** Let $X_1, X_2, \dots$ be a sequence of independent random variables with common distribution $F$, and let $F_n^\ast$ be the empirical distribution function of the simple random sample $(X_1, X_2, \dots, X_n)$. Then
+
+$$
+\lim_{n \to \infty} \lVert F_n^\ast - F \rVert_{L^\infty} = 0 \qquad \text{almost surely}
+$$
+
+Here $F_n^\ast$ depends on the random variables $X_i$, so the gap is also random and has a value for each outcome $\omega$. **Almost surely** means that the gap goes to $0$ with probability $1$ (see [12 Law of Large Numbers](12-law-of-large-numbers.md)).
+
+$$
+P\left( \left\lbrace \omega : \lim_{n \to \infty} \lVert F_n^\ast - F \rVert_{L^\infty}(\omega) = 0 \right\rbrace \right) = 1
+$$
+
+**Geometric interpretation.** Take the five weights of the previous section, and suppose that the theoretical distribution is $N(70, 8^2)$. The largest gap is at $x = 67$, where
+
+$$
+\lVert F_5^\ast - F \rVert_{L^\infty} = |F_5^\ast(67) - F(67)| \approx |0.6 - 0.354| \approx 0.25
+$$
+
+![Empirical distribution function of five weights, in steps, and the curve of the theoretical distribution, with the largest vertical gap of approximately 0.25 at 67 kg](Attachments/glivenko-cantelli.svg)
+
+As $n$ grows, the steps become smaller and more numerous, and the largest gap goes to $0$.
+
+> [!NOTE]
+> **Key idea**
+>
+> For large samples, the empirical distribution is a reliable approximation of the unknown theoretical distribution $F$, with no assumption about its shape. This is why it is possible to learn a distribution from data.
