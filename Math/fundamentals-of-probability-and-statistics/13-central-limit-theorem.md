@@ -1,10 +1,10 @@
 # 13 Central Limit Theorem
 
-The **Law of Large Numbers** tells us that the sample mean $\bar{X}_n = \frac{1}{n}\sum_{i=1}^{n} X_i$ of i.i.d. random variables approaches the expected value $\mu$ as $n \to \infty$ (see [12 Law of Large Numbers](12-law-of-large-numbers.md)). The **Central Limit Theorem (CLT)** tells us how the remaining fluctuations around $\mu$ behave: once centered and rescaled, they follow a **standard normal distribution** $N(0, 1)$, regardless of the original distribution of $X_i$.
+The **Law of Large Numbers** tells us that the sample mean $\bar X_n = \frac{1}{n}\sum_{i=1}^{n} X_i$ of i.i.d. random variables approaches the expected value $\mu$ as $n \to \infty$ (see [12 Law of Large Numbers](12-law-of-large-numbers.md)). The **Central Limit Theorem (CLT)** tells us how the remaining fluctuations around $\mu$ behave: once centered and rescaled, they follow a **standard normal distribution** $N(0, 1)$, regardless of the original distribution of $X_i$.
 
 ## 13.1 Classical Central Limit Theorem
 
-**Theorem (Classical Central Limit Theorem).** Let $X_1, X_2, \dots$ be i.i.d. random variables with finite mean $\mu = E[X_i]$ and finite variance $0 < \sigma^2 = V[X_i] < \infty$, and let $S_n = \sum_{i=1}^{n} X_i$. Then
+**Theorem (Classical Central Limit Theorem).** Let $X_1, X_2, \dots$ be i.i.d. random variables with finite mean $\mu = E[X_i]$ and finite variance $0 \lt \sigma^2 = V[X_i] \lt \infty$, and let $S_n = \sum_{i=1}^{n} X_i$. Then
 
 $$
 \frac{1}{\sqrt{n}} \sum_{i=1}^{n} \frac{X_i - \mu}{\sigma} = \frac{S_n - n\mu}{\sigma\sqrt{n}} \xrightarrow{d} N(0, 1) \qquad \text{as } n \to \infty
@@ -46,10 +46,10 @@ $$
 0 < \sigma_n^2 = V\left[\sum_{j=1}^{k_n} X_{nj}\right] = \sum_{j=1}^{k_n} V[X_{nj}] < \infty
 $$
 
-If for every $t > 0$ the **Lindeberg condition** holds,
+If for every $t \gt 0$ the **Lindeberg condition** holds,
 
 $$
-\lim_{n \to \infty} \frac{1}{\sigma_n^2} \sum_{j=1}^{k_n} E\left[ |X_{nj} - E[X_{nj}]|^2 \mathbf{1}_{\lbrace |X_{nj} - E[X_{nj}]| > t \sigma_n \rbrace} \right] = 0
+\lim_{n \to \infty} \frac{1}{\sigma_n^2} \sum_{j=1}^{k_n} E\left[ |X_{nj} - E[X_{nj}]|^2 \mathbf{1}_{\lbrace |X_{nj} - E[X_{nj}]| \gt t \sigma_n \rbrace} \right] = 0
 $$
 
 then
@@ -60,7 +60,7 @@ $$
 
 ### What the Lindeberg Condition Means
 
-Without the indicator $\mathbf{1}_{\lbrace |X_{nj} - E[X_{nj}]| > t \sigma_n \rbrace}$, the sum is just $\sum_{j=1}^{k_n} V[X_{nj}] = \sigma_n^2$, so the ratio equals $1$. The indicator filters out small fluctuations and keeps only **large deviations** exceeding $t \sigma_n$ (a fixed fraction $t$ of the total standard deviation).
+Without the indicator $\mathbf 1_{\lbrace |X_{nj} - E[X_{nj}]| \gt t \sigma_n \rbrace}$, the sum is just $\sum_{j=1}^{k_n} V[X_{nj}] = \sigma_n^2$, so the ratio equals $1$. The indicator filters out small fluctuations and keeps only **large deviations** exceeding $t \sigma_n$ (a fixed fraction $t$ of the total standard deviation).
 
 - Requiring that filtered ratio to go to $0$ means that **tail jumps contribute a vanishing share of the total variance** as $n$ grows.
 - Equivalently, **no single variable dominates the sum**: the randomness is spread across many individually negligible independent terms.
@@ -86,7 +86,7 @@ where $N_k(0, \Sigma)$ denotes the $k$-dimensional multivariate normal distribut
 ### Intuition and Practical Use
 
 - The observations $X_1, X_2, \dots$ must be i.i.d. vectors, but the $k$ coordinates **inside** each vector $X_i$ do not need to be independent. Their variances sit on the diagonal of $\Sigma$ and their covariances sit off the diagonal.
-- In practice, for large $n$, the sample mean vector $\bar{X}_n = \frac{1}{n}\sum_{i=1}^{n} X_i$ can be approximated by $N_k\left(\mu, \frac{1}{n}\Sigma\right)$.
+- In practice, for large $n$, the sample mean vector $\bar X_n = \frac{1}{n}\sum_{i=1}^{n} X_i$ can be approximated by $N_k\left(\mu, \frac{1}{n}\Sigma\right)$.
 - When $k = 1$, $\Sigma = \sigma^2$, and dividing by $\sigma$ recovers the classical CLT.
 
 > [!NOTE]

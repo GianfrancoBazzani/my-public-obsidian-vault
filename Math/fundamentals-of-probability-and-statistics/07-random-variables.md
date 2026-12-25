@@ -189,7 +189,12 @@ Let $F_X(x) = \frac{x^2}{4}$ on $[0, 2]$, with $F_X = 0$ before $0$ and $F_X = 1
 - **If $y \ge 8$**, then $F_Y(y) = 1$.
 
 $$
-F_Y(y) = \begin{cases} 0 & y < -1 \\ \frac{\sqrt{1+y}}{2} & -1 \le y < 0 \\ \frac{1 + \sqrt{1+y}}{4} & 0 \le y < 8 \\ 1 & y \ge 8 \end{cases}
+F_Y(y) = \begin{cases}
+0 & y < -1 \\
+\frac{\sqrt{1+y}}{2} & -1 \le y < 0 \\
+\frac{1 + \sqrt{1+y}}{4} & 0 \le y < 8 \\
+1 & y \ge 8
+\end{cases}
 $$
 
 ### 7.8.4 Example with Infinitely Many Intervals

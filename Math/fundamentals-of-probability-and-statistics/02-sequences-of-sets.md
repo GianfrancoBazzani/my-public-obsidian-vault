@@ -18,7 +18,7 @@ f : \mathbb{N} &\to \mathbb{R} \\
 \end{aligned}
 $$
 
-We denote the full sequence by $\{a_n\}_{n \in \mathbb{N}}$. The order of the terms is important, and the same value can occur more than once.
+We denote the full sequence by $\lbrace a_n \rbrace_{n \in \mathbb{N}}$. The order of the terms is important, and the same value can occur more than once.
 
 **Examples:**
 
@@ -29,7 +29,7 @@ We denote the full sequence by $\{a_n\}_{n \in \mathbb{N}}$. The order of the te
 
 Intuitively, a sequence converges to a number $L$ when its terms get as close to $L$ as we want, and stay close, from some index on.
 
-A sequence $\{x_n\}$ of real numbers **converges** to $L \in \mathbb{R}$ if
+A sequence $\lbrace x_n \rbrace$ of real numbers **converges** to $L \in \mathbb{R}$ if
 
 $$
 \forall \varepsilon > 0 \quad \exists n_0 \in \mathbb{N} \mid \forall n \geq n_0 \quad |x_n - L| < \varepsilon
@@ -53,7 +53,7 @@ A convergent sequence has exactly one limit. Two different limits $L \neq L'$ wo
 
 **Examples:**
 
-- $x_n = \frac{1}{n}$ converges to $0$. For a given $\varepsilon > 0$ we must find $n_0$ such that $|x_n - 0| = \frac{1}{n} < \varepsilon$ for all $n \geq n_0$. Since $\frac{1}{n} < \varepsilon \iff n > \frac{1}{\varepsilon}$ and the terms get smaller as $n$ grows, any $n_0 > \frac{1}{\varepsilon}$ works.
+- $x_n = \frac{1}{n}$ converges to $0$. For a given $\varepsilon \gt 0$ we must find $n_0$ such that $|x_n - 0| = \frac{1}{n} \lt \varepsilon$ for all $n \geq n_0$. Since $\frac{1}{n} \lt \varepsilon \iff n \gt \frac{1}{\varepsilon}$ and the terms get smaller as $n$ grows, any $n_0 \gt \frac{1}{\varepsilon}$ works.
 - $x_n = (-1)^n$ diverges. The terms alternate between $-1$ and $1$, so for $\varepsilon = 1$ no $L$ has all terms from some index on within distance $1$ of it.
 - $x_n = n$ diverges. The terms grow without bound, and we write $x_n \to \infty$.
 
@@ -61,7 +61,7 @@ A convergent sequence has exactly one limit. Two different limits $L \neq L'$ wo
 
 A **subsequence** is a sequence obtained from another sequence by keeping only some of its terms, in the same order, and discarding the rest.
 
-Formally, given a sequence $\{x_n\}_{n \in \mathbb{N}}$ and a strictly increasing sequence of natural numbers $n_1 < n_2 < n_3 < \dots$, the sequence $\{x_{n_k}\}_{k \in \mathbb{N}}$ is a subsequence of $\{x_n\}_{n \in \mathbb{N}}$.
+Formally, given a sequence $\lbrace x_n \rbrace_{n \in \mathbb{N}}$ and a strictly increasing sequence of natural numbers $n_1 \lt n_2 \lt n_3 \lt \dots$, the sequence $\lbrace x_{n_k} \rbrace_{k \in \mathbb{N}}$ is a subsequence of $\lbrace x_n \rbrace_{n \in \mathbb{N}}$.
 
 The indices must be strictly increasing, so a subsequence cannot repeat a term or change the order of the terms.
 
@@ -76,13 +76,13 @@ If a sequence converges to $L$, every subsequence also converges to $L$. As a co
 
 A sequence that does not converge can still have subsequences that converge. The **inferior limit** and the **superior limit** describe the smallest and the largest values that these subsequences can approach.
 
-The inferior limit of a sequence $\{x_n\}_{n \in \mathbb{N}}$ is denoted by:
+The inferior limit of a sequence $\lbrace x_n \rbrace_{n \in \mathbb{N}}$ is denoted by:
 
 $$
 \liminf_{n \to \infty} x_n \qquad \text{or} \qquad \varliminf_{n \to \infty} x_n
 $$
 
-and the superior limit of a sequence $\{x_n\}_{n \in \mathbb{N}}$ is denoted by:
+and the superior limit of a sequence $\lbrace x_n \rbrace_{n \in \mathbb{N}}$ is denoted by:
 
 $$
 \limsup_{n \to \infty} x_n \qquad \text{or} \qquad \varlimsup_{n \to \infty} x_n
@@ -90,7 +90,7 @@ $$
 
 **Definition:**
 
-For a sequence $\{x_n\}_{n \in \mathbb{N}}$ of real numbers:
+For a sequence $\lbrace x_n \rbrace_{n \in \mathbb{N}}$ of real numbers:
 
 - The **inferior limit** is defined by:
 
@@ -101,7 +101,7 @@ $$
 or
 
 $$
-\liminf_{n \to \infty} x_n := \sup_{k \geq 1} \inf_{n \geq k} x_n = \sup \{ \inf \{ x_n : n \geq k \} : k \geq 1 \}
+\liminf_{n \to \infty} x_n := \sup_{k \geq 1} \inf_{n \geq k} x_n = \sup \lbrace \inf \lbrace x_n : n \geq k \rbrace : k \geq 1 \rbrace
 $$
 
 - The **superior limit** is defined by:
@@ -113,7 +113,7 @@ $$
 or
 
 $$
-\limsup_{n \to \infty} x_n := \inf_{k \geq 1} \sup_{n \geq k} x_n = \inf \{ \sup \{ x_n : n \geq k \} : k \geq 1 \}
+\limsup_{n \to \infty} x_n := \inf_{k \geq 1} \sup_{n \geq k} x_n = \inf \lbrace \sup \lbrace x_n : n \geq k \rbrace : k \geq 1 \rbrace
 $$
 
 How to read the definition:
@@ -157,7 +157,7 @@ Thus, a finite $k$ gives only an approximation of the inferior and the superior 
 The **power set** of a set $\Omega$ is the set of all subsets of $\Omega$:
 
 $$
-\mathcal{P}(\Omega) = \{ A \mid A \subseteq \Omega \}
+\mathcal{P}(\Omega) = \lbrace A \mid A \subseteq \Omega \rbrace
 $$
 
 It always contains $\emptyset$ and $\Omega$, and if $\Omega$ has $n$ elements, $\mathcal{P}(\Omega)$ has $2^n$ elements.
@@ -174,12 +174,12 @@ f : \mathbb{N} &\to \mathcal{P}(\Omega) \\
 \end{aligned}
 $$
 
-Each term $A_n \subseteq \Omega$ is a set, and we denote the sequence by $\{A_n\}_{n \in \mathbb{N}}$.
+Each term $A_n \subseteq \Omega$ is a set, and we denote the sequence by $\lbrace A_n \rbrace_{n \in \mathbb{N}}$.
 
 **Example:** let $A_n$ be the set
 
 $$
-A_n = \left\{ x \in \mathbb{R} : -\frac{1}{n} \leq x \leq \frac{1}{n} \right\}
+A_n = \left\lbrace x \in \mathbb{R} : -\frac{1}{n} \leq x \leq \frac{1}{n} \right\rbrace
 $$
 
 For $n = 1$ we get the real numbers in the interval $[-1, 1]$, for $n = 2$ we get $\left[ -\frac{1}{2}, \frac{1}{2} \right]$, and so on. In this case we have a sequence of **nested intervals**, where each interval contains the next one:
@@ -194,13 +194,13 @@ $$
 
 For sequences of sets, the inferior and the superior limits have the same structure as for sequences of real numbers. The intersection $\bigcap$ takes the role of $\inf$, and the union $\bigcup$ takes the role of $\sup$.
 
-The inferior limit of a sequence of sets $\{A_n\}_{n \in \mathbb{N}}$ is denoted by:
+The inferior limit of a sequence of sets $\lbrace A_n \rbrace_{n \in \mathbb{N}}$ is denoted by:
 
 $$
 \liminf_{n \to \infty} A_n \qquad \text{or} \qquad \varliminf_{n \to \infty} A_n
 $$
 
-and the superior limit of a sequence of sets $\{A_n\}_{n \in \mathbb{N}}$ is denoted by:
+and the superior limit of a sequence of sets $\lbrace A_n \rbrace_{n \in \mathbb{N}}$ is denoted by:
 
 $$
 \limsup_{n \to \infty} A_n \qquad \text{or} \qquad \varlimsup_{n \to \infty} A_n
@@ -208,7 +208,7 @@ $$
 
 **Definition:**
 
-For a sequence $\{A_n\}_{n \in \mathbb{N}}$ of subsets of $\Omega$:
+For a sequence $\lbrace A_n \rbrace_{n \in \mathbb{N}}$ of subsets of $\Omega$:
 
 - The **inferior limit** is defined by:
 
@@ -239,25 +239,25 @@ Let $\omega \in \Omega$ be arbitrary. We go through the sequence $A_1, A_2, A_3,
 - **Infinitely often (i.o.):** when $k$ grows, the tail of index $k$ leaves out more sets, but $\omega$ always belongs to some set of the tail. That is, for every $k$, $\omega$ belongs to some set of the tail of index $k$. With quantifiers:
 
 $$
-\omega \in \{A_n \text{ i.o.}\} \iff \forall k \in \mathbb{N} \ \exists n \geq k : \omega \in A_n
+\omega \in \lbrace A_n \text{ i.o.} \rbrace \iff \forall k \in \mathbb{N} \ \exists n \geq k : \omega \in A_n
 $$
 
   The elements $\omega$ that satisfy this condition belong to $A_n$ for infinitely many indices $n$, that is, "infinitely often", and they form the superior limit:
 
 $$
-\{A_n \text{ i.o.}\} = \limsup_{n \to \infty} A_n = \bigcap_{k=1}^{\infty} \bigcup_{n=k}^{\infty} A_n
+\lbrace A_n \text{ i.o.} \rbrace = \limsup_{n \to \infty} A_n = \bigcap_{k=1}^{\infty} \bigcup_{n=k}^{\infty} A_n
 $$
 
 - **Almost always (a.a.):** when $k$ grows, from some value of $k$ on, $\omega$ belongs to all the sets of the tail of index $k$. With quantifiers:
 
 $$
-\omega \in \{A_n \text{ a.a.}\} \iff \exists k \in \mathbb{N} : \omega \in A_n \ \forall n \geq k
+\omega \in \lbrace A_n \text{ a.a.} \rbrace \iff \exists k \in \mathbb{N} : \omega \in A_n \ \forall n \geq k
 $$
 
   The elements $\omega$ that satisfy this condition belong to $A_n$ for all $n$ from some index on, that is, "almost always" (eventually always), and they form the inferior limit:
 
 $$
-\{A_n \text{ a.a.}\} = \liminf_{n \to \infty} A_n = \bigcup_{k=1}^{\infty} \bigcap_{n=k}^{\infty} A_n
+\lbrace A_n \text{ a.a.} \rbrace = \liminf_{n \to \infty} A_n = \bigcup_{k=1}^{\infty} \bigcap_{n=k}^{\infty} A_n
 $$
 
 **Examples:**
@@ -265,16 +265,16 @@ $$
 - For the nested intervals $A_n = \left[ -\frac{1}{n}, \frac{1}{n} \right]$ of section 2.5, each interval contains the next one. Thus for each $k$:
 
 $$
-\bigcap_{n=k}^{\infty} A_n = \{0\} \qquad \text{and} \qquad \bigcup_{n=k}^{\infty} A_n = A_k
+\bigcap_{n=k}^{\infty} A_n = \lbrace 0 \rbrace \qquad \text{and} \qquad \bigcup_{n=k}^{\infty} A_n = A_k
 $$
 
-  The only real number that is in all the intervals is $0$, because for each $x \neq 0$ there is an $n$ with $\frac{1}{n} < |x|$. Thus
+  The only real number that is in all the intervals is $0$, because for each $x \neq 0$ there is an $n$ with $\frac{1}{n} \lt |x|$. Thus
 
 $$
-\liminf_{n \to \infty} A_n = \bigcup_{k=1}^{\infty} \{0\} = \{0\} \qquad \text{and} \qquad \limsup_{n \to \infty} A_n = \bigcap_{k=1}^{\infty} A_k = \{0\}
+\liminf_{n \to \infty} A_n = \bigcup_{k=1}^{\infty} \lbrace 0 \rbrace = \lbrace 0 \rbrace \qquad \text{and} \qquad \limsup_{n \to \infty} A_n = \bigcap_{k=1}^{\infty} A_k = \lbrace 0 \rbrace
 $$
 
-  The two limits are equal, so the sequence converges (see section 2.7) and $\lim_{n \to \infty} A_n = \{0\}$.
+  The two limits are equal, so the sequence converges (see section 2.7) and $\lim_{n \to \infty} A_n = \lbrace 0 \rbrace$.
 
 - For two sets $A$ and $B$, let $A_n = A$ if $n$ is even and $A_n = B$ if $n$ is odd. Each tail contains both $A$ and $B$, so for each $k$:
 
@@ -404,7 +404,7 @@ $$
 
 ## 2.7 Convergent Sequences of Sets
 
-A sequence of sets $\{A_n\}_{n \in \mathbb{N}}$ is **convergent** if and only if
+A sequence of sets $\lbrace A_n \rbrace_{n \in \mathbb{N}}$ is **convergent** if and only if
 
 $$
 \limsup_{n \to \infty} A_n = \liminf_{n \to \infty} A_n
@@ -419,7 +419,7 @@ $$
 
 If the inferior and the superior limits of a sequence of sets are different, we say that the sequence has **no limit**.
 
-**Example:** let $\{A_n\}_{n \in \mathbb{N}}$ be the sequence defined by
+**Example:** let $\lbrace A_n \rbrace_{n \in \mathbb{N}}$ be the sequence defined by
 
 $$
 A_n =
@@ -429,10 +429,10 @@ A_n =
 \end{cases}
 $$
 
-Each tail $A_k, A_{k+1}, A_{k+2}, \dots$ contains both $[0, 1]$ and $[1, 2]$, so the intersection of each tail is $[0, 1] \cap [1, 2] = \{1\}$. Thus the inferior limit is
+Each tail $A_k, A_{k+1}, A_{k+2}, \dots$ contains both $[0, 1]$ and $[1, 2]$, so the intersection of each tail is $[0, 1] \cap [1, 2] = \lbrace 1 \rbrace$. Thus the inferior limit is
 
 $$
-\liminf_{n \to \infty} A_n = \bigcup_{k=1}^{\infty} \bigcap_{n=k}^{\infty} A_n = \bigcap_{n=1}^{\infty} A_n \cup \bigcap_{n=2}^{\infty} A_n \cup \bigcap_{n=3}^{\infty} A_n \cup \dots = \{1\}
+\liminf_{n \to \infty} A_n = \bigcup_{k=1}^{\infty} \bigcap_{n=k}^{\infty} A_n = \bigcap_{n=1}^{\infty} A_n \cup \bigcap_{n=2}^{\infty} A_n \cup \bigcap_{n=3}^{\infty} A_n \cup \dots = \lbrace 1 \rbrace
 $$
 
 Similarly, the union of each tail is $[0, 1] \cup [1, 2] = [0, 2]$. Thus the superior limit is
@@ -441,19 +441,19 @@ $$
 \limsup_{n \to \infty} A_n = \bigcap_{k=1}^{\infty} \bigcup_{n=k}^{\infty} A_n = \bigcup_{n=1}^{\infty} A_n \cap \bigcup_{n=2}^{\infty} A_n \cap \bigcup_{n=3}^{\infty} A_n \cap \dots = [0, 2]
 $$
 
-The inferior limit $\{1\}$ and the superior limit $[0, 2]$ are different, so the sequence has no limit.
+The inferior limit $\lbrace 1 \rbrace$ and the superior limit $[0, 2]$ are different, so the sequence has no limit.
 
 ## 2.8 Monotone Sequences of Sets
 
 **Definition:**
 
-- $\{A_n\}_{n \in \mathbb{N}}$ is a **monotone increasing** sequence, written $A_n \uparrow$, if
+- $\lbrace A_n \rbrace_{n \in \mathbb{N}}$ is a **monotone increasing** sequence, written $A_n \uparrow$, if
 
 $$
 A_n \subseteq A_{n+1} \quad \forall n
 $$
 
-- $\{A_n\}_{n \in \mathbb{N}}$ is a **monotone decreasing** sequence, written $A_n \downarrow$, if
+- $\lbrace A_n \rbrace_{n \in \mathbb{N}}$ is a **monotone decreasing** sequence, written $A_n \downarrow$, if
 
 $$
 A_n \supseteq A_{n+1} \quad \forall n
@@ -477,7 +477,7 @@ $$
 
 ## 2.9 Properties of the Limits of Sequences of Sets
 
-In this section, $\varlimsup A_n$ is the superior limit and $\varliminf A_n$ is the inferior limit of $\{A_n\}_{n \in \mathbb{N}}$, and $B$ is a set.
+In this section, $\varlimsup A_n$ is the superior limit and $\varliminf A_n$ is the inferior limit of $\lbrace A_n \rbrace_{n \in \mathbb{N}}$, and $B$ is a set.
 
 **a)** The limits of a sequence can be found from the limits of its even terms $A_{2n}$ and its odd terms $A_{2n-1}$:
 
@@ -510,7 +510,7 @@ $$
 
 This follows from De Morgan's laws, because the complement changes each union into an intersection and each intersection into a union.
 
-**d)** The limits of the unions and the intersections of two sequences $\{A_n\}_{n \in \mathbb{N}}$ and $\{B_n\}_{n \in \mathbb{N}}$:
+**d)** The limits of the unions and the intersections of two sequences $\lbrace A_n \rbrace_{n \in \mathbb{N}}$ and $\lbrace B_n \rbrace_{n \in \mathbb{N}}$:
 
 $$
 \begin{aligned}
@@ -543,22 +543,22 @@ A bound is not unique. If $m$ is a lower bound of $S$, each number smaller than 
 
 **Example:** let $S = (0, 1]$.
 
-- The numbers $0$, $-1$ and $-5$ are lower bounds of $S$. The number $0.5$ is not a lower bound, because $0.2 \in S$ and $0.2 < 0.5$.
-- The numbers $1$, $2$ and $10$ are upper bounds of $S$. The number $0.9$ is not an upper bound, because $1 \in S$ and $1 > 0.9$.
+- The numbers $0$, $-1$ and $-5$ are lower bounds of $S$. The number $0.5$ is not a lower bound, because $0.2 \in S$ and $0.2 \lt 0.5$.
+- The numbers $1$, $2$ and $10$ are upper bounds of $S$. The number $0.9$ is not an upper bound, because $1 \in S$ and $1 \gt 0.9$.
 
 Thus $S$ is bounded. The set $\mathbb{N}$ is bounded below by $1$, but it is not bounded above.
 
 **Definition (bounds of a sequence of sets):**
 
-For a sequence of sets $\{A_n\}_{n \in \mathbb{N}}$, the inclusion $\subseteq$ has the function of the order $\leq$:
+For a sequence of sets $\lbrace A_n \rbrace_{n \in \mathbb{N}}$, the inclusion $\subseteq$ has the function of the order $\leq$:
 
-- A set $B$ is a **lower bound** of $\{A_n\}_{n \in \mathbb{N}}$ if
+- A set $B$ is a **lower bound** of $\lbrace A_n \rbrace_{n \in \mathbb{N}}$ if
 
 $$
 B \subseteq A_n \quad \forall n
 $$
 
-- A set $C$ is an **upper bound** of $\{A_n\}_{n \in \mathbb{N}}$ if
+- A set $C$ is an **upper bound** of $\lbrace A_n \rbrace_{n \in \mathbb{N}}$ if
 
 $$
 A_n \subseteq C \quad \forall n
@@ -573,7 +573,7 @@ The intersection $\bigcap_{n=1}^{\infty} A_n$ is a lower bound, and each lower b
 
 **Supremum of a set of numbers:** let $C$ be a non-empty set of real numbers. An upper bound of $C$ is any number $M$ such that $c \leq M$ for all $c \in C$. Suppose that $C$ has an upper bound. The **supremum** of $C$, denoted by $\sup C$, is the least of the upper bounds of $C$. If $C$ has a maximum element, the supremum is that element. If it does not, the supremum does not belong to $C$. For example, the interval $(0, 1)$ has no maximum, but its supremum is $1$. The supremum of a set of numbers is a number.
 
-**Supremum of a family of sets:** sets are compared by inclusion. An upper bound of a family of sets $(B_i)_{i \in I}$ is any set $M$ such that $B_i \subseteq M$ for all $i \in I$. The **supremum** of the family, denoted by $\sup_{i \in I} B_i$, is the least of its upper bounds, that is, the smallest set that contains each $B_i$. The supremum of a family of sets is a set, and it is equal to the union:
+**Supremum of a family of sets:** sets are compared by inclusion. An upper bound of a family of sets $(B_i) _ {i \in I}$ is any set $M$ such that $B_i \subseteq M$ for all $i \in I$. The **supremum** of the family, denoted by $\sup_{i \in I} B_i$, is the least of its upper bounds, that is, the smallest set that contains each $B_i$. The supremum of a family of sets is a set, and it is equal to the union:
 
 $$
 \sup_{i \in I} B_i = \bigcup_{i \in I} B_i
@@ -583,7 +583,7 @@ $$
 
 **Infimum of a set of numbers:** let $C$ be a non-empty set of real numbers. A lower bound of $C$ is any number $m$ such that $m \leq c$ for all $c \in C$. Suppose that $C$ has a lower bound. The **infimum** of $C$, denoted by $\inf C$, is the greatest of the lower bounds of $C$. If $C$ has a minimum element, the infimum is that element. If it does not, the infimum does not belong to $C$. For example, the interval $(0, 1)$ has no minimum, but its infimum is $0$. The infimum of a set of numbers is a number.
 
-**Infimum of a family of sets:** sets are compared by inclusion. A lower bound of a family of sets $(B_i)_{i \in I}$ is any set $L$ such that $L \subseteq B_i$ for all $i \in I$. The **infimum** of the family, denoted by $\inf_{i \in I} B_i$, is the greatest of its lower bounds, that is, the largest set that is contained in each $B_i$. The infimum of a family of sets is a set, and it is equal to the intersection:
+**Infimum of a family of sets:** sets are compared by inclusion. A lower bound of a family of sets $(B_i) _ {i \in I}$ is any set $L$ such that $L \subseteq B_i$ for all $i \in I$. The **infimum** of the family, denoted by $\inf_{i \in I} B_i$, is the greatest of its lower bounds, that is, the largest set that is contained in each $B_i$. The infimum of a family of sets is a set, and it is equal to the intersection:
 
 $$
 \inf_{i \in I} B_i = \bigcap_{i \in I} B_i

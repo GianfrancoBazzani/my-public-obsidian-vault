@@ -4,15 +4,15 @@ When two random variables (or random vectors) $X$ and $Y$ are related, observing
 
 ## 14.1 Conditional Expectation (Continuous and Discrete)
 
-Let $X \in \mathbb{R}^n$ and $Y \in \mathbb{R}^m$ be continuous random vectors with joint density $f_{(X, Y)}(x, y)$, marginal density $f_X(x)$, and conditional density $f_{Y \mid X}(y \mid x) = \frac{f_{(X, Y)}(x, y)}{f_X(x)}$ for $f_X(x) > 0$ (see [8 Multivariable Distributions](08-multivariable-distributions.md)).
+Let $X \in \mathbb{R}^n$ and $Y \in \mathbb{R}^m$ be continuous random vectors with joint density $f_{(X, Y)}(x, y)$, marginal density $f_X(x)$, and conditional density $f_{Y \mid X}(y \mid x) = \frac{f_{(X, Y)}(x, y)}{f_X(x)}$ for $f_X(x) \gt 0$ (see [8 Multivariable Distributions](08-multivariable-distributions.md)).
 
-**Definition (conditional expectation).** For an integrable function $g : \mathbb{R}^m \to \mathbb{R}$ and any $x$ with $f_X(x) > 0$, the **conditional expectation** of $g(Y)$ given $X = x$ is
+**Definition (conditional expectation).** For an integrable function $g : \mathbb{R}^m \to \mathbb{R}$ and any $x$ with $f_X(x) \gt 0$, the **conditional expectation** of $g(Y)$ given $X = x$ is
 
 $$
 E[g(Y) \mid X = x] := \int_{\mathbb{R}^m} g(y) f_{Y \mid X}(y \mid x) dy
 $$
 
-For discrete random variables with conditional PMF $p_{Y \mid X}(y \mid x) = P(Y = y \mid X = x)$ and $p_X(x) > 0$, the integral becomes a sum.
+For discrete random variables with conditional PMF $p_{Y \mid X}(y \mid x) = P(Y = y \mid X = x)$ and $p_X(x) \gt 0$, the integral becomes a sum.
 
 $$
 E[g(Y) \mid X = x] := \sum_y g(y) p_{Y \mid X}(y \mid x)
@@ -60,7 +60,7 @@ $$
 E[g(Y) \mid X] = E[g(Y)]
 $$
 
-Indeed, for almost every $x$ with $f_X(x) > 0$, substituting $f_{Y \mid X}(y \mid x) = f_Y(y)$ into the definition gives
+Indeed, for almost every $x$ with $f_X(x) \gt 0$, substituting $f_{Y \mid X}(y \mid x) = f_Y(y)$ into the definition gives
 
 $$
 E[g(Y) \mid X = x] = \int_{\mathbb{R}^m} g(y) f_{Y \mid X}(y \mid x) dy = \int_{\mathbb{R}^m} g(y) f_Y(y) dy = E[g(Y)]
@@ -95,7 +95,7 @@ Evaluating at $X$ gives the random-variable identity $E[h(X) g(Y) \mid X] = h(X)
 
 In particular, setting $g(Y) = 1$ gives $E[h(X) \mid X] = h(X)$: any function of $X$ alone is already known once $X$ is given.
 
-In stochastic processes, this is why an **adapted process** $X_t$ (whose value at time $t$ is completely determined by the information $\mathcal{F}_t$ accumulated up to time $t$) pulls out of conditional expectations given $\mathcal{F}_t$, so $E[X_t X_{t+1} \mid \mathcal{F}_t] = X_t E[X_{t+1} \mid \mathcal{F}_t]$.
+In stochastic processes, this is why an **adapted process** $X_t$ (whose value at time $t$ is completely determined by the information $\mathcal F_t$ accumulated up to time $t$) pulls out of conditional expectations given $\mathcal F_t$, so $E[X_t X_{t+1} \mid \mathcal F_t] = X_t E[X_{t+1} \mid \mathcal F_t]$.
 
 ## 14.5 Law of Iterated Expectations (Tower Property)
 
@@ -126,7 +126,7 @@ $$
 
 Two closely related forms are widely used:
 
-- **Law of total expectation (events).** For any partition $B_1, \dots, B_n$ of $\Omega$ with $P(B_i) > 0$, $E[Y] = \sum_{i=1}^{n} E[Y \mid B_i] P(B_i)$.
+- **Law of total expectation (events).** For any partition $B_1, \dots, B_n$ of $\Omega$ with $P(B_i) \gt 0$, $E[Y] = \sum_{i=1}^{n} E[Y \mid B_i] P(B_i)$.
 - **Nested (conditional) tower property.** Conditioning on a larger information set $(X, Z)$ and then averaging out $Z$ given $X$ collapses to the smaller information set.
 
 $$

@@ -4,7 +4,7 @@ Marginal distributions describe each component of a random vector on its own, bu
 
 ## 11.1 Bivariate Moments
 
-Let $(X, Y)$ be a pair of continuous random variables with joint density $f(x, y)$ (for discrete variables, replace the double integral with a double sum over the joint PMF $p(x, y)$).
+Let $(X, Y)$ be a pair of continuous random variables with joint density $f(x, y)$. For discrete variables, replace the double integral with a double sum over the joint PMF $p(x, y)$.
 
 **Definition (bivariate moments about the origin).** For $r, s \in \mathbb{N} \cup \lbrace 0 \rbrace$, the raw moment of order $(r, s)$ is
 
@@ -38,7 +38,7 @@ $$
 
 Whenever either variable has mean zero, this simplifies to $\text{Cov}[X, Y] = E[XY]$, a shortcut that appears constantly in time-series and financial models.
 
-For example, in [8 Multivariable Distributions](08-multivariable-distributions.md) ($X \sim U(0, 1)$ and $Y \mid X = x \sim U(0, x)$), we found $E[X] = \frac{1}{2}$, $E[Y] = \frac{1}{4}$, and $E[XY] = \frac{1}{6}$, so $\text{Cov}[X, Y] = \frac{1}{6} - \frac{1}{2} \cdot \frac{1}{4} = \frac{1}{24}$. It is positive because larger values of $X$ allow larger values of $Y$.
+For example, in [8 Multivariable Distributions](08-multivariable-distributions.md), where $X \sim U(0, 1)$ and $Y \mid X = x \sim U(0, x)$, we found $E[X] = \frac{1}{2}$, $E[Y] = \frac{1}{4}$, and $E[XY] = \frac{1}{6}$, so $\text{Cov}[X, Y] = \frac{1}{6} - \frac{1}{2} \cdot \frac{1}{4} = \frac{1}{24}$. It is positive because larger values of $X$ allow larger values of $Y$.
 
 ### Properties of Covariance
 
@@ -85,13 +85,22 @@ For a random vector $\mathbf{X} = (X_1, \dots, X_n)^T \in \mathbb{R}^n$, first- 
 **Mean vector.** It collects the marginal expectations.
 
 $$
-\boldsymbol{\mu} = E[\mathbf{X}] = \begin{pmatrix} E[X_1] \\ \vdots \\ E[X_n] \end{pmatrix} \in \mathbb{R}^n
+\boldsymbol{\mu} = E[\mathbf{X}] = \begin{pmatrix}
+E[X_1] \\
+\vdots \\
+E[X_n]
+\end{pmatrix} \in \mathbb{R}^n
 $$
 
 **Covariance matrix.** It is the $n \times n$ expected outer product of the centered vector with itself.
 
 $$
-\Sigma = E[(\mathbf{X} - \boldsymbol{\mu})(\mathbf{X} - \boldsymbol{\mu})^T] = \begin{pmatrix} V[X_1] & \text{Cov}[X_1, X_2] & \cdots & \text{Cov}[X_1, X_n] \\ \text{Cov}[X_2, X_1] & V[X_2] & \cdots & \text{Cov}[X_2, X_n] \\ \vdots & \vdots & \ddots & \vdots \\ \text{Cov}[X_n, X_1] & \text{Cov}[X_n, X_2] & \cdots & V[X_n] \end{pmatrix}
+\Sigma = E[(\mathbf{X} - \boldsymbol{\mu})(\mathbf{X} - \boldsymbol{\mu})^T] = \begin{pmatrix}
+V[X_1] & \text{Cov}[X_1, X_2] & \cdots & \text{Cov}[X_1, X_n] \\
+\text{Cov}[X_2, X_1] & V[X_2] & \cdots & \text{Cov}[X_2, X_n] \\
+\vdots & \vdots & \ddots & \vdots \\
+\text{Cov}[X_n, X_1] & \text{Cov}[X_n, X_2] & \cdots & V[X_n]
+\end{pmatrix}
 $$
 
 Its diagonal entries are the variances $\sigma_i^2 = V[X_i]$ and its off-diagonal entries are the covariances $\sigma_{ij} = \text{Cov}[X_i, X_j]$. Every valid covariance matrix satisfies two structural properties:
@@ -103,7 +112,7 @@ $$
 \mathbf{a}^T \Sigma \mathbf{a} = V[\mathbf{a}^T \mathbf{X}] \ge 0
 $$
 
-Replacing each entry $\sigma_{ij}$ with $\rho_{X_i, X_j} = \frac{\sigma_{ij}}{\sigma_i \sigma_j}$ gives the **correlation matrix** $R$, which has $1$s on the diagonal and is likewise symmetric and positive semidefinite.
+Replacing each entry $\sigma_{ij}$ with $\rho_{X_i, X_j} = \frac{\sigma_{ij}}{\sigma_i \sigma_j}$ gives the **correlation matrix** $R$, which has ones on the diagonal and is likewise symmetric and positive semidefinite.
 
 > [!NOTE]
 > **Practical caveats in quantitative finance**
