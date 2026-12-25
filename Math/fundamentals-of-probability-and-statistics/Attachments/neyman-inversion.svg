@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937">
+<title>Limits c1(θ) and c2(θ) of Neyman&#39;s method as two parallel increasing lines, with the band between them. The horizontal line at the observed mean 0.5 cuts c2 at θ1 = −1.46 and c1 at θ2 = 2.46, and the segment between the two points is the confidence interval for θ</title>
+<rect width="640" height="400" fill="white"/>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/>
+  </marker>
+</defs>
+
+<!-- Band -->
+<polygon points="80.0,330.0 80.0,286.8 382.4,60.0 560.0,60.0 560.0,103.2 257.6,330.0" fill="#e8f1fc"/>
+
+<!-- Axes -->
+<line x1="80.0" y1="330.0" x2="582.0" y2="330.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="80.0" y1="330.0" x2="80.0" y2="40.0" stroke="#1f2937" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="80" y="353" text-anchor="middle">−4</text>
+<line x1="140.0" y1="330.0" x2="140.0" y2="336.0" stroke="#1f2937" stroke-width="1.5"/>
+<text x="140" y="353" text-anchor="middle">−3</text>
+<line x1="200.0" y1="330.0" x2="200.0" y2="336.0" stroke="#1f2937" stroke-width="1.5"/>
+<text x="200" y="353" text-anchor="middle">−2</text>
+<line x1="260.0" y1="330.0" x2="260.0" y2="336.0" stroke="#1f2937" stroke-width="1.5"/>
+<text x="260" y="353" text-anchor="middle">−1</text>
+<line x1="320.0" y1="330.0" x2="320.0" y2="336.0" stroke="#1f2937" stroke-width="1.5"/>
+<text x="320" y="353" text-anchor="middle">0</text>
+<line x1="380.0" y1="330.0" x2="380.0" y2="336.0" stroke="#1f2937" stroke-width="1.5"/>
+<text x="380" y="353" text-anchor="middle">1</text>
+<line x1="440.0" y1="330.0" x2="440.0" y2="336.0" stroke="#1f2937" stroke-width="1.5"/>
+<text x="440" y="353" text-anchor="middle">2</text>
+<line x1="500.0" y1="330.0" x2="500.0" y2="336.0" stroke="#1f2937" stroke-width="1.5"/>
+<text x="500" y="353" text-anchor="middle">3</text>
+<line x1="560.0" y1="330.0" x2="560.0" y2="336.0" stroke="#1f2937" stroke-width="1.5"/>
+<text x="560" y="353" text-anchor="middle">4</text>
+<line x1="74.0" y1="330.0" x2="80.0" y2="330.0" stroke="#1f2937" stroke-width="1.5"/>
+<text x="68" y="335" text-anchor="end">−3</text>
+<line x1="74.0" y1="285.0" x2="80.0" y2="285.0" stroke="#1f2937" stroke-width="1.5"/>
+<text x="68" y="290" text-anchor="end">−2</text>
+<line x1="74.0" y1="240.0" x2="80.0" y2="240.0" stroke="#1f2937" stroke-width="1.5"/>
+<text x="68" y="245" text-anchor="end">−1</text>
+<line x1="74.0" y1="195.0" x2="80.0" y2="195.0" stroke="#1f2937" stroke-width="1.5"/>
+<text x="68" y="200" text-anchor="end">0</text>
+<line x1="74.0" y1="150.0" x2="80.0" y2="150.0" stroke="#1f2937" stroke-width="1.5"/>
+<text x="68" y="155" text-anchor="end">1</text>
+<line x1="74.0" y1="105.0" x2="80.0" y2="105.0" stroke="#1f2937" stroke-width="1.5"/>
+<text x="68" y="110" text-anchor="end">2</text>
+<line x1="74.0" y1="60.0" x2="80.0" y2="60.0" stroke="#1f2937" stroke-width="1.5"/>
+<text x="68" y="65" text-anchor="end">3</text>
+<text x="590" y="335" font-style="italic" font-size="15">θ</text>
+<text x="76" y="30" font-style="italic" font-size="15">t</text>
+
+<!-- Limits -->
+<line x1="80.0" y1="286.8" x2="382.4" y2="60.0" stroke="#2a78d6" stroke-width="2.5"/>
+<line x1="257.6" y1="330.0" x2="560.0" y2="103.2" stroke="#2a78d6" stroke-width="2.5"/>
+<text x="299" y="101" text-anchor="end" font-size="15"><tspan font-style="italic">c</tspan><tspan font-size="10" dy="4">2</tspan><tspan dy="-4">(θ)</tspan></text>
+<text x="365" y="274" font-size="15"><tspan font-style="italic">c</tspan><tspan font-size="10" dy="4">1</tspan><tspan dy="-4">(θ)</tspan></text>
+
+<!-- Observed value and interval -->
+<line x1="80.0" y1="172.5" x2="560.0" y2="172.5" stroke="#4b5563" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="566" y="178"><tspan font-style="italic">t</tspan> = <tspan font-style="italic">x̄</tspan></text>
+<line x1="232.4" y1="172.5" x2="232.4" y2="330.0" stroke="#4b5563" stroke-width="1.5" stroke-dasharray="2 3"/>
+<text x="224" y="318" text-anchor="end" font-size="15"><tspan font-style="italic">θ</tspan><tspan font-size="10" dy="4">1</tspan><tspan dy="-4">(t)</tspan></text>
+<line x1="467.6" y1="172.5" x2="467.6" y2="330.0" stroke="#4b5563" stroke-width="1.5" stroke-dasharray="2 3"/>
+<text x="476" y="318" text-anchor="start" font-size="15"><tspan font-style="italic">θ</tspan><tspan font-size="10" dy="4">2</tspan><tspan dy="-4">(t)</tspan></text>
+<line x1="232.4" y1="172.5" x2="467.6" y2="172.5" stroke="#eb6834" stroke-width="4"/>
+<circle cx="232.4" cy="172.5" r="5" fill="#eb6834" stroke="white" stroke-width="1.5"/>
+<circle cx="467.6" cy="172.5" r="5" fill="#eb6834" stroke="white" stroke-width="1.5"/>
+<text x="350" y="162" text-anchor="middle">confidence interval</text>
+</svg>
