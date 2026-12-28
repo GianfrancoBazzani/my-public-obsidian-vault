@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="260" viewBox="0 0 660 260" font-family="Helvetica, Arial, sans-serif" font-size="14" fill="#1f2937">
+<title>Axis of log10 β(x) from −3 to 3 with a color bar, orange for evidence for H1, gray at 0 and purple for evidence for H0. The threshold log10 κ = 0.5 separates the region where we select H1, to the left, from the region where we select H0, to the right</title>
+<rect width="660" height="260" fill="white"/>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+    <path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/>
+  </marker>
+  <linearGradient id="evidence" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#eb6834"/>
+    <stop offset="0.5" stop-color="#eeeeec"/>
+    <stop offset="1" stop-color="#4a3aa7"/>
+  </linearGradient>
+</defs>
+
+<!-- Evidence bar -->
+<text x="60" y="58">Evidence for <tspan font-style="italic">H</tspan><tspan font-size="10" dy="4">1</tspan></text>
+<text x="600" y="58" text-anchor="end">Evidence for <tspan font-style="italic">H</tspan><tspan font-size="10" dy="4">0</tspan></text>
+<rect x="60" y="70" width="540" height="40" fill="url(#evidence)"/>
+
+<!-- Threshold -->
+<line x1="375" y1="44" x2="375" y2="190" stroke="#1f2937" stroke-width="2"/>
+<text x="375" y="34" text-anchor="middle" font-size="15">log<tspan font-size="10" dy="4">10</tspan><tspan dy="-4"> <tspan font-style="italic">κ</tspan></tspan></text>
+
+<!-- Decision regions -->
+<path d="M60,122 q0,9 9,9 H206.5 q9,0 9,9 q0,-9 9,-9 H362 q9,0 9,-9" fill="none" stroke="#4b5563" stroke-width="1.5"/>
+<text x="215.5" y="160" text-anchor="middle" font-size="15">Select <tspan font-style="italic">H</tspan><tspan font-size="10" dy="4">1</tspan></text>
+<path d="M379,122 q0,9 9,9 H480.5 q9,0 9,9 q0,-9 9,-9 H591 q9,0 9,-9" fill="none" stroke="#4b5563" stroke-width="1.5"/>
+<text x="489.5" y="160" text-anchor="middle" font-size="15">Select <tspan font-style="italic">H</tspan><tspan font-size="10" dy="4">0</tspan></text>
+
+<!-- Axis -->
+<line x1="50" y1="190" x2="622" y2="190" stroke="#1f2937" stroke-width="1.5" marker-end="url(#arrow)"/>
+<line x1="60" y1="190" x2="60" y2="196" stroke="#1f2937" stroke-width="1.5"/>
+<text x="60" y="213" text-anchor="middle">−3</text>
+<line x1="150" y1="190" x2="150" y2="196" stroke="#1f2937" stroke-width="1.5"/>
+<text x="150" y="213" text-anchor="middle">−2</text>
+<line x1="240" y1="190" x2="240" y2="196" stroke="#1f2937" stroke-width="1.5"/>
+<text x="240" y="213" text-anchor="middle">−1</text>
+<line x1="330" y1="190" x2="330" y2="196" stroke="#1f2937" stroke-width="1.5"/>
+<text x="330" y="213" text-anchor="middle">0</text>
+<line x1="420" y1="190" x2="420" y2="196" stroke="#1f2937" stroke-width="1.5"/>
+<text x="420" y="213" text-anchor="middle">1</text>
+<line x1="510" y1="190" x2="510" y2="196" stroke="#1f2937" stroke-width="1.5"/>
+<text x="510" y="213" text-anchor="middle">2</text>
+<line x1="600" y1="190" x2="600" y2="196" stroke="#1f2937" stroke-width="1.5"/>
+<text x="600" y="213" text-anchor="middle">3</text>
+<text x="330" y="242" text-anchor="middle" font-size="15">log<tspan font-size="10" dy="4">10</tspan><tspan dy="-4"> <tspan font-style="italic">β</tspan>(<tspan font-style="italic">x</tspan>)</tspan></text>
+</svg>
